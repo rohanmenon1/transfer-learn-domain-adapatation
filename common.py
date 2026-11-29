@@ -20,11 +20,15 @@ from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms as T
 
 warnings.filterwarnings("ignore", message=".*still experimental.*")
-pa.jemalloc_set_decay_ms(0)
+try:
+    pa.jemalloc_set_decay_ms(0)
+except (AttributeError, NotImplementedError, Exception):
+    pass
 
 REPO = "wltjr1007/DomainNet"
 DOMAINS = ["clipart", "infograph", "painting", "quickdraw", "real", "sketch"]
 NUM_CLASSES = 345
+NUM_WORKERS = 0 if os.name == "nt" else 10
 BACKBONES = {
     "dinov3": "vit_small_patch16_dinov3.lvd1689m",
     "dino": "vit_small_patch16_224.dino",
@@ -68,7 +72,7 @@ class DomainNet(Dataset):
 
 
 def test_loader(domain, limit=0, seed=0):
-    return DataLoader(DomainNet(domain, "test", limit=limit, seed=seed), batch_size=256, num_workers=10)
+    return DataLoader(DomainNet(domain, "test", limit=limit, seed=seed), batch_size=256, num_workers=NUM_WORKERS)
 
 
 @torch.no_grad()
@@ -86,7 +90,7 @@ def accuracy(model, loader):
 def features(model, data):
     model.eval()
     with torch.autocast("cuda", torch.bfloat16):
-        f, y = zip(*[(model.forward_head(model.forward_features(x.cuda()), pre_logits=True).float(), y.cuda()) for x, y in DataLoader(data, batch_size=256, num_workers=10)])
+        f, y = zip(*[(model.forward_head(model.forward_features(x.cuda()), pre_logits=True).float(), y.cuda()) for x, y in DataLoader(data, batch_size=256, num_workers=NUM_WORKERS)])
     model.train()
     return torch.cat(f), torch.cat(y)
 
