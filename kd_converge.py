@@ -17,6 +17,7 @@ through kd_common, with the same sampling code, and the entry point is guarded s
 Output: results/converge_<name>_to-<target>.json (same fields as converge.py, plus a few extras).
 """
 import argparse
+import json
 import time
 from pathlib import Path
 
@@ -52,15 +53,23 @@ def main():
     p.add_argument("--patience", type=float, default=2)
     p.add_argument("--eval-every", type=int, default=100)
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--manifest", help="shared image manifest (JSON with domains/<d>/train and /test file lists); "
+                                      "if given, the target train and test images are read from it")
     a = p.parse_args()
     name = a.name or (Path(a.init).stem if a.init != "none" else "none")
-    out = K.RESULTS / f"converge_{name}_to-{a.target}{'' if a.seed == 0 else f'_s{a.seed}'}.json"
+    tag = "_manifest" if a.manifest else ""
+    out = K.RESULTS / f"converge_{name}_to-{a.target}{tag}{'' if a.seed == 0 else f'_s{a.seed}'}.json"
     if out.exists():
         K.log(f"exists, skipping: {out.name}")
         return
 
     torch.manual_seed(a.seed)
-    test = K.test_items(a.target, 2000, 0)
+    if a.manifest:
+        man = json.loads(Path(a.manifest).read_text())["domains"][a.target]
+        test = [(p_, int(y_)) for p_, y_ in man["test"]]
+        man_train = [(p_, int(y_)) for p_, y_ in man["train"]]
+    else:
+        test = K.test_items(a.target, 2000, 0)
     xs, ys = [], []
     for x, y in K.test_loader(test):
         xs.append(x.cuda())
@@ -69,7 +78,7 @@ def main():
 
     model = K.new_model()
     rep = K.load_init(model, a.init) if a.init != "none" else {"loaded": "dinov3 pretrained only"}
-    items = K.DomainNet(a.target, "train", per_class=a.per_class, seed=0).items
+    items = man_train if a.manifest else K.DomainNet(a.target, "train", per_class=a.per_class, seed=0).items
     eval_every = a.eval_every
     if K.SMOKE:
         items, eval_every = items[::20], 5

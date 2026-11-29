@@ -1,17 +1,18 @@
 {
  "args": {
-  "init": "models/kd-vitb_dinov3_src-clipart+quickdraw_T4_w0.5_s0.pt",
+  "init": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\models\\kd-vitb_dinov3_src-clipart+quickdraw_T4_w0.5_s0.pt",
   "name": null,
   "target": "infograph",
   "per_class": 50,
   "max_epochs": 10,
   "patience": 2,
   "eval_every": 100,
-  "seed": 0
+  "seed": 0,
+  "manifest": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\kd\\shared_manifest.json"
  },
  "name": "kd-vitb_dinov3_src-clipart+quickdraw_T4_w0.5_s0",
  "steps_per_epoch": 230,
- "plateau": 46.55,
+ "plateau": 46.7,
  "converged_at": 500,
  "curve": [
   [
@@ -20,66 +21,74 @@
   ],
   [
    100,
-   37.15
+   37.75
   ],
   [
    200,
-   40.35
+   40.2
   ],
   [
    300,
-   41.6
+   41.9
   ],
   [
    400,
-   42.95
+   43.7
   ],
   [
    500,
-   44.4
+   44.8
   ],
   [
    600,
-   44.5
+   44.9
   ],
   [
    700,
-   45.35
+   45.95
   ],
   [
    800,
-   46.35
+   46.15
   ],
   [
    900,
-   46.55
+   46.2
   ],
   [
    1000,
-   45.8
+   46.35
   ],
   [
    1100,
-   46.45
+   46.7
   ],
   [
    1200,
-   46.3
+   46.5
   ],
   [
    1300,
-   46.45
+   45.9
+  ],
+  [
+   1400,
+   46.25
+  ],
+  [
+   1500,
+   46.55
   ]
  ],
  "protocol": "converge.py (fine-tuning branch): 50/class target train, 2000 test images, warm-up 100 then constant lr, eval every 100, stop when last 2 epochs gain < 0.5 pts or 10 epochs, converged_at = first step >= 95% of plateau",
  "n_train": 14732,
  "n_test": 2000,
- "stopped_at": 1300,
+ "stopped_at": 1500,
  "init_load": {
   "loaded": 164,
   "missing": [],
   "skipped_shape": [],
   "unexpected": []
  },
- "sec": 497
+ "sec": 564
 }

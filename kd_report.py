@@ -446,12 +446,12 @@ def summary_section(R, ss_d, lodo_d, dres, pres=None, cres=None):
         c, pa = T["converged_at"], T["plateau_acc"]
         med = {t: np.median([r["converged_at"] for r in rows if r["target"] == t]) for t in D}
         order = sorted((t for t in D if not np.isnan(med[t])), key=lambda t: med[t])
-        sig = "significant" if c["p_within"] < 0.05 else "a trend, not significant at p < 0.05"
+        sig = lambda q: "significant at p < 0.05" if q < 0.05 else "a trend, not significant at p < 0.05"
         lines.append(f"- **Train on two domains, shared protocol (KD, n = {len(rows)} runs, Section 5.1):** the "
                      f"median convergence step ranges from {med[order[0]]:.0f} ({order[0]}) to "
                      f"{med[order[-1]]:.0f} ({order[-1]}). Source pairs farther from the target converge later: "
-                     f"within target ρ = {c['within']:+.2f} (p = {pval(c['p_within'])}), pooled ρ = "
-                     f"{c['pooled']:+.2f} (p = {pval(c['p_pooled'])}); {sig}. They also reach a lower best "
+                     f"within target ρ = {c['within']:+.2f} (p = {pval(c['p_within'])}; {sig(c['p_within'])}), pooled ρ = "
+                     f"{c['pooled']:+.2f} (p = {pval(c['p_pooled'])}; {sig(c['p_pooled'])}). They also reach a lower best "
                      f"accuracy (within target ρ = {pa['within']:+.2f}, p = {pval(pa['p_within'])}).")
     if pres:
         T, rows = pres
@@ -544,6 +544,8 @@ def pair_tests(rows, key, dist):
 
 
 CONVERGE_NAME = "converge_kd-vitb_dinov3_src-{}+{}_T4_w0.5_s0_to-{}"
+# Runs on the project's shared image manifest (kd_converge.py --manifest) carry this suffix in results/.
+CONVERGE_SUFFIX = "_manifest"
 
 
 def converge_rows(R):
@@ -552,7 +554,7 @@ def converge_rows(R):
         for t in D:
             if t in (a, b):
                 continue
-            r = load(R.res / f"{CONVERGE_NAME.format(a, b, t)}.json")
+            r = load(R.res / f"{CONVERGE_NAME.format(a, b, t)}{CONVERGE_SUFFIX}.json")
             if not r:
                 continue
             runs[(a, b, t)] = r
@@ -568,17 +570,22 @@ def converge_rows(R):
 def converge_section(R, out, figs):
     md = ["### 5.1 Shared convergence protocol", "",
           "Each student is adapted to each of the four other domains with the protocol shared by all methods of "
-          "the project (`converge.py`; implemented for these models as `kd_converge.py`, which reads the same "
-          "images from `DOMAINNET_ROOT`):", "",
-          "- **Target training data:** 50 images per class of the target training split (seeded sample, seed 0).",
-          "- **Test data:** 2,000 images drawn at random from the target test split (seed 0), the same for every "
-          "run on that target.",
+          "the project (`converge.py`; implemented for these models as `kd_converge.py --manifest`, which reads "
+          "the image lists of the project's shared manifest, `results/dinov3/shared_manifest.json` on the "
+          "weight-averaging branch, so every method is trained and tested on identical images):", "",
+          "- **Target training data:** 50 images per class of the target training split (seeded sample, seed 0), "
+          "as listed in the shared manifest.",
+          "- **Test data:** 2,000 images drawn at random from the target test split (seed 0), as listed in the "
+          "shared manifest; the same for every run and every method on that target.",
           "- **Fine-tuning:** AdamW (backbone lr 3e-5, head lr 1e-3, weight decay 0.05), batch 64, 224 px, "
           "linear warm-up over 100 steps, then a constant learning rate.",
           "- **Stopping:** accuracy is evaluated every 100 steps; training stops when the best accuracy of the "
           "last two epochs is less than 0.5 points above the best accuracy before them, or after 10 epochs.",
           "- **Convergence step:** the first evaluated step whose accuracy reaches 95% of the run's best "
-          "accuracy (plateau).", ""]
+          "accuracy (plateau).",
+          "- **Source models (before adaptation):** the KD students of Section 5.2, trained on 50 images per "
+          "class of each source domain with the same sampling rule, drawn from the official image lists; this "
+          "draw differs from the shared manifest's source images.", ""]
     rows, runs = converge_rows(R)
     if len(rows) < 12:
         return md + [f"Pending: {len(rows)} of 60 runs complete.", ""], None
@@ -612,8 +619,8 @@ def converge_section(R, out, figs):
                "tests as in Section 5.2):", ""]
     md += table(["Measure", "n", "Pooled ρ", "p", "Within-target ρ", "p"], trows, numeric=False)
     md += ["", "Because accuracy is evaluated every 100 steps, the convergence steps of the ten source pairs on one "
-               "target take only two or three distinct values, so the within-target correlation has little "
-               "resolution and many ties. Runs stopped by the 10-epoch cap were still improving slowly; their "
+               "target take only a few distinct values, so the within-target correlation has limited "
+               "resolution and many ties. Each run is done once (one seed). Runs stopped by the 10-epoch cap were still improving slowly; their "
                "convergence step is measured against the best accuracy reached by then.", "",
            "`converge_kd.csv` has one row per run (source pair, target, distance, convergence step, best and "
            "starting accuracy, stopping step); `converge_runs/` has the full accuracy curve of every run.", ""]

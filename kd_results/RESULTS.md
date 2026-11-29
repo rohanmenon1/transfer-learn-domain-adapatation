@@ -4,7 +4,7 @@ Adaptation speed of DINOv3 ViT-S models trained with ERM or knowledge distillati
 
 ## Summary
 
-- **Train on two domains, shared protocol (KD, n = 60 runs, Section 5.1):** the median convergence step ranges from 300 (painting) to 1200 (quickdraw). Source pairs farther from the target converge later: within target ρ = +0.48 (p = 0.058), pooled ρ = +0.57 (p = 0.115); a trend, not significant at p < 0.05. They also reach a lower best accuracy (within target ρ = -0.61, p = 0.015).
+- **Train on two domains, shared protocol (KD, n = 60 runs, Section 5.1):** the median convergence step ranges from 250 (real) to 1000 (quickdraw). Source pairs farther from the target converge later: within target ρ = +0.66 (p = 0.006; significant at p < 0.05), pooled ρ = +0.63 (p = 0.065; a trend, not significant at p < 0.05). They also reach a lower best accuracy (within target ρ = -0.59, p = 0.028).
 - **Train on two domains, earlier protocol (KD, n = 60 runs):** source pairs farther from the target take longer to converge. Within target, ρ = +0.46 (p = 0.001) for the plateau step and +0.72 (p = 0.007) for steps to 95% of final accuracy; pooled over targets, ρ = +0.54 (p = 0.149) and +0.77 (p = 0.028). On quickdraw, every source pair converges late.
 - **Single-source transfer:** KD with a ViT-B teacher differs from ERM in adaptation AUC by +0.11 points on average (higher in 68 of 90 comparisons).
 - **Leave-one-domain-out:** KD with a ViT-B teacher differs from ERM in adaptation AUC by +0.32 points (higher in 18 of 18 comparisons, from 6 models × 3 samples); KD with source-expert teachers by +0.04.
@@ -148,31 +148,32 @@ A KD student is trained on each of the 15 pairs of source domains (10 epochs ove
 
 ### 5.1 Shared convergence protocol
 
-Each student is adapted to each of the four other domains with the protocol shared by all methods of the project (`converge.py`; implemented for these models as `kd_converge.py`, which reads the same images from `DOMAINNET_ROOT`):
+Each student is adapted to each of the four other domains with the protocol shared by all methods of the project (`converge.py`; implemented for these models as `kd_converge.py --manifest`, which reads the image lists of the project's shared manifest, `results/dinov3/shared_manifest.json` on the weight-averaging branch, so every method is trained and tested on identical images):
 
-- **Target training data:** 50 images per class of the target training split (seeded sample, seed 0).
-- **Test data:** 2,000 images drawn at random from the target test split (seed 0), the same for every run on that target.
+- **Target training data:** 50 images per class of the target training split (seeded sample, seed 0), as listed in the shared manifest.
+- **Test data:** 2,000 images drawn at random from the target test split (seed 0), as listed in the shared manifest; the same for every run and every method on that target.
 - **Fine-tuning:** AdamW (backbone lr 3e-5, head lr 1e-3, weight decay 0.05), batch 64, 224 px, linear warm-up over 100 steps, then a constant learning rate.
 - **Stopping:** accuracy is evaluated every 100 steps; training stops when the best accuracy of the last two epochs is less than 0.5 points above the best accuracy before them, or after 10 epochs.
 - **Convergence step:** the first evaluated step whose accuracy reaches 95% of the run's best accuracy (plateau).
+- **Source models (before adaptation):** the KD students of Section 5.2, trained on 50 images per class of each source domain with the same sampling rule, drawn from the official image lists; this draw differs from the shared manifest's source images.
 
 | Target | n | Convergence step (median) | Range | Start accuracy (mean) | Best accuracy (mean) | Ceiling (one domain) | Runs stopped by the 10-epoch cap |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| clipart | 10 | 400 | 300–400 | 59.6 | 77.5 | 77.2 | 0 |
-| infograph | 10 | 500 | 400–600 | 31.4 | 47.4 | 43.1 | 0 |
-| painting | 10 | 300 | 200–400 | 54.9 | 72.8 | 71.7 | 0 |
-| quickdraw | 10 | 1200 | 900–1300 | 13.9 | 64.0 | 63.3 | 7 |
-| real | 10 | 300 | 200–400 | 67.8 | 82.7 | 80.3 | 0 |
-| sketch | 10 | 600 | 300–600 | 52.9 | 69.1 | 67.5 | 0 |
+| clipart | 10 | 400 | 200–400 | 59.6 | 77.7 | 77.2 | 0 |
+| infograph | 10 | 500 | 400–800 | 31.4 | 47.8 | 43.1 | 0 |
+| painting | 10 | 300 | 200–500 | 54.9 | 73.3 | 71.7 | 0 |
+| quickdraw | 10 | 1000 | 800–1500 | 14.1 | 63.9 | 63.3 | 2 |
+| real | 10 | 250 | 200–400 | 67.8 | 82.3 | 80.3 | 0 |
+| sketch | 10 | 500 | 400–700 | 52.9 | 68.6 | 67.5 | 0 |
 
 Accuracy in %. Distance of the source pair against the convergence measures (shared OTDD table, tests as in Section 5.2):
 
 | Measure | n | Pooled ρ | p | Within-target ρ | p |
 |---|---|---|---|---|---|
-| convergence step | 60 | +0.57 | 0.115 | +0.48 | 0.058 |
-| best accuracy | 60 | -0.48 | 0.188 | -0.61 | 0.015 |
+| convergence step | 60 | +0.63 | 0.065 | +0.66 | 0.006 |
+| best accuracy | 60 | -0.47 | 0.214 | -0.59 | 0.028 |
 
-Because accuracy is evaluated every 100 steps, the convergence steps of the ten source pairs on one target take only two or three distinct values, so the within-target correlation has little resolution and many ties. Runs stopped by the 10-epoch cap were still improving slowly; their convergence step is measured against the best accuracy reached by then.
+Because accuracy is evaluated every 100 steps, the convergence steps of the ten source pairs on one target take only a few distinct values, so the within-target correlation has limited resolution and many ties. Each run is done once (one seed). Runs stopped by the 10-epoch cap were still improving slowly; their convergence step is measured against the best accuracy reached by then.
 
 `converge_kd.csv` has one row per run (source pair, target, distance, convergence step, best and starting accuracy, stopping step); `converge_runs/` has the full accuracy curve of every run.
 

@@ -7,11 +7,12 @@
   "max_epochs": 10,
   "patience": 2,
   "eval_every": 100,
-  "seed": 0
+  "seed": 0,
+  "manifest": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\kd\\shared_manifest.json"
  },
  "name": "kd-vitb_dinov3_src-infograph+quickdraw_T4_w0.5_s0",
  "steps_per_epoch": 237,
- "plateau": 72.15,
+ "plateau": 72.65,
  "converged_at": 400,
  "curve": [
   [
@@ -20,19 +21,19 @@
   ],
   [
    100,
-   59.55
+   58.75
   ],
   [
    200,
-   64.35
+   64.65
   ],
   [
    300,
-   67.55
+   67.7
   ],
   [
    400,
-   68.7
+   69.5
   ],
   [
    500,
@@ -40,43 +41,43 @@
   ],
   [
    600,
-   70.45
+   70.15
   ],
   [
    700,
-   71.35
+   70.95
   ],
   [
    800,
-   71.15
+   71.7
   ],
   [
    900,
-   71.6
-  ],
-  [
-   1000,
-   72.15
-  ],
-  [
-   1100,
-   71.2
-  ],
-  [
-   1200,
-   71.95
-  ],
-  [
-   1300,
    71.85
   ],
   [
+   1000,
+   72.2
+  ],
+  [
+   1100,
+   71.55
+  ],
+  [
+   1200,
+   72.25
+  ],
+  [
+   1300,
+   71.8
+  ],
+  [
    1400,
-   71.5
+   72.35
   ],
   [
    1500,
-   71.75
+   72.65
   ]
  ],
  "protocol": "converge.py (fine-tuning branch): 50/class target train, 2000 test images, warm-up 100 then constant lr, eval every 100, stop when last 2 epochs gain < 0.5 pts or 10 epochs, converged_at = first step >= 95% of plateau",
@@ -89,5 +90,5 @@
   "skipped_shape": [],
   "unexpected": []
  },
- "sec": 479
+ "sec": 558
 }

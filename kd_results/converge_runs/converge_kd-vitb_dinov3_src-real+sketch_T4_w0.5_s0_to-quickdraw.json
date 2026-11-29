@@ -7,48 +7,49 @@
   "max_epochs": 10,
   "patience": 2,
   "eval_every": 100,
-  "seed": 0
+  "seed": 0,
+  "manifest": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\kd\\shared_manifest.json"
  },
  "name": "kd-vitb_dinov3_src-real+sketch_T4_w0.5_s0",
  "steps_per_epoch": 269,
- "plateau": 64.3,
- "converged_at": 1200,
+ "plateau": 64.5,
+ "converged_at": 1000,
  "curve": [
   [
    0,
-   15.9
+   15.75
   ],
   [
    100,
-   33.65
+   33.3
   ],
   [
    200,
-   44.7
+   45.65
   ],
   [
    300,
-   50.7
+   50.95
   ],
   [
    400,
-   54.55
+   53.95
   ],
   [
    500,
-   56.5
+   57.1
   ],
   [
    600,
-   57.2
+   57.95
   ],
   [
    700,
-   58.15
+   57.2
   ],
   [
    800,
-   59.85
+   59.95
   ],
   [
    900,
@@ -56,75 +57,75 @@
   ],
   [
    1000,
-   60.15
+   61.3
   ],
   [
    1100,
-   59.9
+   62.05
   ],
   [
    1200,
-   61.35
+   61.6
   ],
   [
    1300,
-   61.4
+   61.5
   ],
   [
    1400,
-   62.25
+   61.45
   ],
   [
    1500,
-   62.5
+   63.1
   ],
   [
    1600,
-   62.4
-  ],
-  [
-   1700,
-   62.55
-  ],
-  [
-   1800,
    63.5
   ],
   [
+   1700,
+   63.1
+  ],
+  [
+   1800,
+   62.6
+  ],
+  [
    1900,
-   63.0
+   63.4
   ],
   [
    2000,
-   63.35
-  ],
-  [
-   2100,
    62.75
   ],
   [
+   2100,
+   64.0
+  ],
+  [
    2200,
-   63.05
-  ],
-  [
-   2300,
-   63.95
-  ],
-  [
-   2400,
-   64.3
-  ],
-  [
-   2500,
-   63.2
-  ],
-  [
-   2600,
    63.25
   ],
   [
+   2300,
+   63.1
+  ],
+  [
+   2400,
+   64.5
+  ],
+  [
+   2500,
+   64.2
+  ],
+  [
+   2600,
+   63.6
+  ],
+  [
    2700,
-   63.15
+   64.05
   ]
  ],
  "protocol": "converge.py (fine-tuning branch): 50/class target train, 2000 test images, warm-up 100 then constant lr, eval every 100, stop when last 2 epochs gain < 0.5 pts or 10 epochs, converged_at = first step >= 95% of plateau",
@@ -137,5 +138,5 @@
   "skipped_shape": [],
   "unexpected": []
  },
- "sec": 1220
+ "sec": 1002
 }
