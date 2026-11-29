@@ -1,0 +1,105 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u converge.py --init ft_dinov3_painting+real_pc50_s0 --target infograph ---
+
+=================================================================
+[START] Target Adaptation: ft_dinov3_painting+real_pc50_s0 -> infograph
+=================================================================
+Loading test dataset for infograph...
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|##########| 1/1 [00:00<00:00, 1000.07it/s]
+Loaded 2000 test samples.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|##########| 3/3 [00:00<00:00, 1197.23it/s]
+Loading initialization weights from models\ft_dinov3_painting+real_pc50_s0.pt...
+Training dataset: 14732 samples (230 batches per epoch).
+[Init] Step 0 Initial Accuracy on infograph: 32.55%
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 20/230) | Step 20 | Loss: 4.5905
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 40/230) | Step 40 | Loss: 3.2943
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 60/230) | Step 60 | Loss: 3.3786
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 80/230) | Step 80 | Loss: 3.4418
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 100/230) | Step 100 | Loss: 3.3691
+--> [EVAL Step 100] infograph Test Acc: 40.40% | Peak so far: 40.40% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 120/230) | Step 120 | Loss: 3.3824
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 140/230) | Step 140 | Loss: 2.5695
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 160/230) | Step 160 | Loss: 2.1553
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 180/230) | Step 180 | Loss: 2.3932
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 200/230) | Step 200 | Loss: 2.7502
+--> [EVAL Step 200] infograph Test Acc: 42.45% | Peak so far: 42.45% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 1 (batch 220/230) | Step 220 | Loss: 2.5057
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 10/230) | Step 240 | Loss: 2.3847
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 30/230) | Step 260 | Loss: 2.5863
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 50/230) | Step 280 | Loss: 2.9013
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 70/230) | Step 300 | Loss: 2.4081
+--> [EVAL Step 300] infograph Test Acc: 44.10% | Peak so far: 44.10% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 90/230) | Step 320 | Loss: 2.3867
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 110/230) | Step 340 | Loss: 2.3990
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 130/230) | Step 360 | Loss: 2.3758
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 150/230) | Step 380 | Loss: 2.4161
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 170/230) | Step 400 | Loss: 2.2285
+--> [EVAL Step 400] infograph Test Acc: 44.70% | Peak so far: 44.70% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 190/230) | Step 420 | Loss: 2.5606
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 210/230) | Step 440 | Loss: 2.0474
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 2 (batch 230/230) | Step 460 | Loss: 2.4032
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 20/230) | Step 480 | Loss: 1.8621
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 40/230) | Step 500 | Loss: 2.1400
+--> [EVAL Step 500] infograph Test Acc: 46.05% | Peak so far: 46.05% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 60/230) | Step 520 | Loss: 1.8163
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 80/230) | Step 540 | Loss: 2.3337
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 100/230) | Step 560 | Loss: 1.6618
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 120/230) | Step 580 | Loss: 2.0163
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 140/230) | Step 600 | Loss: 2.2405
+--> [EVAL Step 600] infograph Test Acc: 46.85% | Peak so far: 46.85% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 160/230) | Step 620 | Loss: 1.8659
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 180/230) | Step 640 | Loss: 2.0117
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 200/230) | Step 660 | Loss: 2.3831
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 3 (batch 220/230) | Step 680 | Loss: 1.7068
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 10/230) | Step 700 | Loss: 1.6498
+--> [EVAL Step 700] infograph Test Acc: 46.40% | Peak so far: 46.85% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 30/230) | Step 720 | Loss: 1.8600
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 50/230) | Step 740 | Loss: 2.0321
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 70/230) | Step 760 | Loss: 1.6290
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 90/230) | Step 780 | Loss: 1.8829
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 110/230) | Step 800 | Loss: 2.1916
+--> [EVAL Step 800] infograph Test Acc: 46.70% | Peak so far: 46.85% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 130/230) | Step 820 | Loss: 1.6621
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 150/230) | Step 840 | Loss: 1.4722
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 170/230) | Step 860 | Loss: 1.7832
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 190/230) | Step 880 | Loss: 1.8901
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 210/230) | Step 900 | Loss: 2.1419
+--> [EVAL Step 900] infograph Test Acc: 47.45% | Peak so far: 47.45% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 4 (batch 230/230) | Step 920 | Loss: 1.8355
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 20/230) | Step 940 | Loss: 1.4289
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 40/230) | Step 960 | Loss: 2.0693
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 60/230) | Step 980 | Loss: 1.4222
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 80/230) | Step 1000 | Loss: 1.1706
+--> [EVAL Step 1000] infograph Test Acc: 47.05% | Peak so far: 47.45% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 100/230) | Step 1020 | Loss: 1.5750
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 120/230) | Step 1040 | Loss: 1.5119
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 140/230) | Step 1060 | Loss: 1.7678
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 160/230) | Step 1080 | Loss: 1.9482
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 180/230) | Step 1100 | Loss: 1.3801
+--> [EVAL Step 1100] infograph Test Acc: 46.60% | Peak so far: 47.45% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 200/230) | Step 1120 | Loss: 1.7921
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 5 (batch 220/230) | Step 1140 | Loss: 1.2475
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 10/230) | Step 1160 | Loss: 1.6086
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 30/230) | Step 1180 | Loss: 1.1220
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 50/230) | Step 1200 | Loss: 1.2353
+--> [EVAL Step 1200] infograph Test Acc: 47.65% | Peak so far: 47.65% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 70/230) | Step 1220 | Loss: 1.2830
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 90/230) | Step 1240 | Loss: 1.2173
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 110/230) | Step 1260 | Loss: 1.1341
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 130/230) | Step 1280 | Loss: 1.4707
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 150/230) | Step 1300 | Loss: 1.2230
+--> [EVAL Step 1300] infograph Test Acc: 46.90% | Peak so far: 47.65% (Patience window: 460 steps)
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 170/230) | Step 1320 | Loss: 1.5591
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 190/230) | Step 1340 | Loss: 1.4836
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 210/230) | Step 1360 | Loss: 1.4202
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 6 (batch 230/230) | Step 1380 | Loss: 1.5588
+[infograph from ft_dinov3_painting+real_pc50_s0] Epoch 7 (batch 20/230) | Step 1400 | Loss: 1.3494
+--> [EVAL Step 1400] infograph Test Acc: 47.05% | Peak so far: 47.65% (Patience window: 460 steps)
+Convergence condition reached at step 1400!
+[DONE] Plateau: 47.65% | 95% Converged Step: 500
+[SAVED] Final model saved to: models\converge_ft_dinov3_painting+real_pc50_s0_to-infograph.pt
+[SAVED] Results saved to: results\converge_ft_dinov3_painting+real_pc50_s0_to-infograph.json

@@ -1,0 +1,16 @@
+source_1,source_2,pair_label,epochs,total_steps,final_train_loss,final_train_accuracy,result_json
+clipart,infograph,clipart+infograph,5,2390,1.3562,71.29,ft_dinov3_clipart+infograph_pc50_s0.json
+clipart,painting,clipart+painting,5,2430,0.8758,80.83,ft_dinov3_clipart+painting_pc50_s0.json
+clipart,quickdraw,clipart+quickdraw,5,2590,1.2142,71.2,ft_dinov3_clipart+quickdraw_pc50_s0.json
+clipart,real,clipart+real,5,2580,0.6335,85.63,ft_dinov3_clipart+real_pc50_s0.json
+clipart,sketch,clipart+sketch,5,2520,0.8571,80.95,ft_dinov3_clipart+sketch_pc50_s0.json
+infograph,painting,infograph+painting,5,2335,1.5639,66.76,ft_dinov3_infograph+painting_pc50_s0.json
+infograph,quickdraw,infograph+quickdraw,5,2495,1.8801,57.6,ft_dinov3_infograph+quickdraw_pc50_s0.json
+infograph,real,infograph+real,5,2490,1.231,73.39,ft_dinov3_infograph+real_pc50_s0.json
+infograph,sketch,infograph+sketch,5,2425,1.5402,66.99,ft_dinov3_infograph+sketch_pc50_s0.json
+painting,quickdraw,painting+quickdraw,5,2535,1.3995,67.23,ft_dinov3_painting+quickdraw_pc50_s0.json
+painting,real,painting+real,5,2525,0.7897,82.33,ft_dinov3_painting+real_pc50_s0.json
+painting,sketch,painting+sketch,5,2465,1.0737,76.37,ft_dinov3_painting+sketch_pc50_s0.json
+quickdraw,real,quickdraw+real,5,2685,1.1045,73.43,ft_dinov3_quickdraw+real_pc50_s0.json
+quickdraw,sketch,quickdraw+sketch,5,2625,1.3829,67.25,ft_dinov3_quickdraw+sketch_pc50_s0.json
+real,sketch,real+sketch,5,2615,0.7963,82.0,ft_dinov3_real+sketch_pc50_s0.json

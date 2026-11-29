@@ -1,0 +1,284 @@
+{
+  "args": {
+    "backbone": "dinov3",
+    "source": [
+      "painting",
+      "sketch"
+    ],
+    "targets": [
+      "painting",
+      "sketch"
+    ],
+    "per_class": 50,
+    "epochs": 5,
+    "eval_every": 100,
+    "lr": 3e-05,
+    "head_lr": 0.001,
+    "seed": 0,
+    "experiment": "painting_sketch",
+    "source_1": "painting",
+    "source_2": "sketch"
+  },
+  "history": [
+    {
+      "step": 0,
+      "epoch": 0,
+      "train_loss": null,
+      "train_accuracy": null,
+      "painting": 0.003,
+      "sketch": 0.0025
+    },
+    {
+      "step": 100,
+      "epoch": 1,
+      "train_loss": 5.8164194345474245,
+      "train_accuracy": 0.1096875,
+      "painting": 0.266,
+      "sketch": 0.251
+    },
+    {
+      "step": 200,
+      "epoch": 1,
+      "train_loss": 5.641021635532379,
+      "train_accuracy": 0.182421875,
+      "painting": 0.303,
+      "sketch": 0.279
+    },
+    {
+      "step": 300,
+      "epoch": 1,
+      "train_loss": 5.230792276859283,
+      "train_accuracy": 0.21989583333333335,
+      "painting": 0.3755,
+      "sketch": 0.3345
+    },
+    {
+      "step": 400,
+      "epoch": 1,
+      "train_loss": 4.740148953795433,
+      "train_accuracy": 0.26578125,
+      "painting": 0.4985,
+      "sketch": 0.4295
+    },
+    {
+      "step": 493,
+      "epoch": 1,
+      "train_loss": 4.329408728810401,
+      "train_accuracy": 0.310756845841785,
+      "painting": 0.597,
+      "sketch": 0.5045
+    },
+    {
+      "step": 500,
+      "epoch": 2,
+      "train_loss": 2.1559615475790843,
+      "train_accuracy": 0.5714285714285714,
+      "painting": 0.6,
+      "sketch": 0.504
+    },
+    {
+      "step": 600,
+      "epoch": 2,
+      "train_loss": 2.604592894839349,
+      "train_accuracy": 0.49970794392523366,
+      "painting": 0.553,
+      "sketch": 0.521
+    },
+    {
+      "step": 700,
+      "epoch": 2,
+      "train_loss": 2.2824577818746152,
+      "train_accuracy": 0.5493659420289855,
+      "painting": 0.658,
+      "sketch": 0.566
+    },
+    {
+      "step": 800,
+      "epoch": 2,
+      "train_loss": 2.117797512961521,
+      "train_accuracy": 0.5710504885993485,
+      "painting": 0.6695,
+      "sketch": 0.5855
+    },
+    {
+      "step": 900,
+      "epoch": 2,
+      "train_loss": 2.0033179354609083,
+      "train_accuracy": 0.589872542997543,
+      "painting": 0.679,
+      "sketch": 0.5875
+    },
+    {
+      "step": 986,
+      "epoch": 2,
+      "train_loss": 1.9354084077277967,
+      "train_accuracy": 0.6010395537525355,
+      "painting": 0.691,
+      "sketch": 0.602
+    },
+    {
+      "step": 1000,
+      "epoch": 3,
+      "train_loss": 1.39409282377788,
+      "train_accuracy": 0.7165178571428571,
+      "painting": 0.6915,
+      "sketch": 0.5975
+    },
+    {
+      "step": 1100,
+      "epoch": 3,
+      "train_loss": 1.3717525277221412,
+      "train_accuracy": 0.6976425438596491,
+      "painting": 0.6945,
+      "sketch": 0.615
+    },
+    {
+      "step": 1200,
+      "epoch": 3,
+      "train_loss": 1.3615106405498825,
+      "train_accuracy": 0.7015917056074766,
+      "painting": 0.704,
+      "sketch": 0.6215
+    },
+    {
+      "step": 1300,
+      "epoch": 3,
+      "train_loss": 1.3417649466520662,
+      "train_accuracy": 0.706359474522293,
+      "painting": 0.701,
+      "sketch": 0.623
+    },
+    {
+      "step": 1400,
+      "epoch": 3,
+      "train_loss": 1.3315462160513596,
+      "train_accuracy": 0.7092013888888888,
+      "painting": 0.7055,
+      "sketch": 0.623
+    },
+    {
+      "step": 1479,
+      "epoch": 3,
+      "train_loss": 1.325664711046896,
+      "train_accuracy": 0.7097806795131846,
+      "painting": 0.709,
+      "sketch": 0.627
+    },
+    {
+      "step": 1500,
+      "epoch": 4,
+      "train_loss": 1.1538421398117429,
+      "train_accuracy": 0.7470238095238095,
+      "painting": 0.7085,
+      "sketch": 0.625
+    },
+    {
+      "step": 1600,
+      "epoch": 4,
+      "train_loss": 1.136259086861098,
+      "train_accuracy": 0.7484504132231405,
+      "painting": 0.709,
+      "sketch": 0.6305
+    },
+    {
+      "step": 1700,
+      "epoch": 4,
+      "train_loss": 1.1517515484563905,
+      "train_accuracy": 0.7438489819004525,
+      "painting": 0.7115,
+      "sketch": 0.6315
+    },
+    {
+      "step": 1800,
+      "epoch": 4,
+      "train_loss": 1.151602968434307,
+      "train_accuracy": 0.7457165109034268,
+      "painting": 0.7215,
+      "sketch": 0.638
+    },
+    {
+      "step": 1900,
+      "epoch": 4,
+      "train_loss": 1.1426427828727594,
+      "train_accuracy": 0.7461401425178147,
+      "painting": 0.7195,
+      "sketch": 0.6365
+    },
+    {
+      "step": 1972,
+      "epoch": 4,
+      "train_loss": 1.1394173699992183,
+      "train_accuracy": 0.7480032961460447,
+      "painting": 0.718,
+      "sketch": 0.6315
+    },
+    {
+      "step": 2000,
+      "epoch": 5,
+      "train_loss": 1.1566075384616852,
+      "train_accuracy": 0.7399553571428571,
+      "painting": 0.719,
+      "sketch": 0.634
+    },
+    {
+      "step": 2100,
+      "epoch": 5,
+      "train_loss": 1.0910266772843897,
+      "train_accuracy": 0.7623291015625,
+      "painting": 0.72,
+      "sketch": 0.6375
+    },
+    {
+      "step": 2200,
+      "epoch": 5,
+      "train_loss": 1.0828382880018468,
+      "train_accuracy": 0.76171875,
+      "painting": 0.7195,
+      "sketch": 0.6375
+    },
+    {
+      "step": 2300,
+      "epoch": 5,
+      "train_loss": 1.083275985427019,
+      "train_accuracy": 0.7612423780487805,
+      "painting": 0.7205,
+      "sketch": 0.637
+    },
+    {
+      "step": 2400,
+      "epoch": 5,
+      "train_loss": 1.076362582985486,
+      "train_accuracy": 0.7636171144859814,
+      "painting": 0.721,
+      "sketch": 0.6385
+    },
+    {
+      "step": 2465,
+      "epoch": 5,
+      "train_loss": 1.073656372922429,
+      "train_accuracy": 0.7637233772819473,
+      "painting": 0.72,
+      "sketch": 0.6375
+    }
+  ],
+  "targets_summary": {
+    "painting": {
+      "initial_accuracy": 0.003,
+      "final_accuracy": 0.72,
+      "peak_accuracy": 0.7215,
+      "converged_at_step": 986
+    },
+    "sketch": {
+      "initial_accuracy": 0.0025,
+      "final_accuracy": 0.6375,
+      "peak_accuracy": 0.6385,
+      "converged_at_step": 1100
+    }
+  },
+  "steps_per_epoch": 493,
+  "source_1": "painting",
+  "source_2": "sketch",
+  "experiment": "painting_sketch",
+  "pair_label": "painting+sketch",
+  "complete": true
+}

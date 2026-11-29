@@ -1,0 +1,164 @@
+{
+  "args": {
+    "init": "ft_dinov3_painting+sketch_pc50_s0",
+    "target": "real",
+    "per_class": 50,
+    "max_epochs": 10,
+    "patience": 2,
+    "eval_every": 100,
+    "experiment": "painting_sketch",
+    "source_1": "painting",
+    "source_2": "sketch"
+  },
+  "domain": "real",
+  "source_1": "painting",
+  "source_2": "sketch",
+  "experiment": "painting_sketch",
+  "pair_label": "painting+sketch",
+  "steps_per_epoch": 268,
+  "initial_accuracy": 70.35,
+  "final_accuracy": 82.2,
+  "peak_accuracy": 82.4,
+  "converged_at_step": 300,
+  "plateau": 82.4,
+  "converged_at": 300,
+  "curve": [
+    [
+      0,
+      70.35
+    ],
+    [
+      100,
+      75.95
+    ],
+    [
+      200,
+      78.2
+    ],
+    [
+      300,
+      80.45
+    ],
+    [
+      400,
+      80.25
+    ],
+    [
+      500,
+      80.45
+    ],
+    [
+      600,
+      81.9
+    ],
+    [
+      700,
+      81.55
+    ],
+    [
+      800,
+      82.35
+    ],
+    [
+      900,
+      82.4
+    ],
+    [
+      1000,
+      81.75
+    ],
+    [
+      1100,
+      81.2
+    ],
+    [
+      1200,
+      81.9
+    ],
+    [
+      1300,
+      81.65
+    ],
+    [
+      1400,
+      82.2
+    ]
+  ],
+  "history": [
+    {
+      "step": 0,
+      "epoch": 0.0,
+      "test_accuracy": 70.35
+    },
+    {
+      "step": 100,
+      "epoch": 0.373,
+      "test_accuracy": 75.95
+    },
+    {
+      "step": 200,
+      "epoch": 0.746,
+      "test_accuracy": 78.2
+    },
+    {
+      "step": 300,
+      "epoch": 1.119,
+      "test_accuracy": 80.45
+    },
+    {
+      "step": 400,
+      "epoch": 1.493,
+      "test_accuracy": 80.25
+    },
+    {
+      "step": 500,
+      "epoch": 1.866,
+      "test_accuracy": 80.45
+    },
+    {
+      "step": 600,
+      "epoch": 2.239,
+      "test_accuracy": 81.9
+    },
+    {
+      "step": 700,
+      "epoch": 2.612,
+      "test_accuracy": 81.55
+    },
+    {
+      "step": 800,
+      "epoch": 2.985,
+      "test_accuracy": 82.35
+    },
+    {
+      "step": 900,
+      "epoch": 3.358,
+      "test_accuracy": 82.4
+    },
+    {
+      "step": 1000,
+      "epoch": 3.731,
+      "test_accuracy": 81.75
+    },
+    {
+      "step": 1100,
+      "epoch": 4.104,
+      "test_accuracy": 81.2
+    },
+    {
+      "step": 1200,
+      "epoch": 4.478,
+      "test_accuracy": 81.9
+    },
+    {
+      "step": 1300,
+      "epoch": 4.851,
+      "test_accuracy": 81.65
+    },
+    {
+      "step": 1400,
+      "epoch": 5.224,
+      "test_accuracy": 82.2
+    }
+  ]
+}

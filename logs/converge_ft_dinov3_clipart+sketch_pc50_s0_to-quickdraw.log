@@ -1,0 +1,183 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u converge.py --init ft_dinov3_clipart+sketch_pc50_s0 --target quickdraw ---
+
+=================================================================
+[START] Target Adaptation: ft_dinov3_clipart+sketch_pc50_s0 -> quickdraw
+=================================================================
+Loading test dataset for quickdraw...
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|##########| 1/1 [00:00<00:00, 505.40it/s]
+Loaded 2000 test samples.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|##########| 3/3 [00:00<00:00, 1167.57it/s]
+Loading initialization weights from models\ft_dinov3_clipart+sketch_pc50_s0.pt...
+Training dataset: 17250 samples (269 batches per epoch).
+[Init] Step 0 Initial Accuracy on quickdraw: 18.10%
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 20/269) | Step 20 | Loss: 4.5535
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 40/269) | Step 40 | Loss: 4.0620
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 60/269) | Step 60 | Loss: 3.5047
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 80/269) | Step 80 | Loss: 2.9393
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 100/269) | Step 100 | Loss: 3.3368
+--> [EVAL Step 100] quickdraw Test Acc: 36.35% | Peak so far: 36.35% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 120/269) | Step 120 | Loss: 3.2770
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 140/269) | Step 140 | Loss: 2.8979
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 160/269) | Step 160 | Loss: 2.7749
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 180/269) | Step 180 | Loss: 2.6842
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 200/269) | Step 200 | Loss: 2.7993
+--> [EVAL Step 200] quickdraw Test Acc: 46.80% | Peak so far: 46.80% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 220/269) | Step 220 | Loss: 3.1596
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 240/269) | Step 240 | Loss: 1.9064
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 1 (batch 260/269) | Step 260 | Loss: 1.9157
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 11/269) | Step 280 | Loss: 1.9005
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 31/269) | Step 300 | Loss: 2.2370
+--> [EVAL Step 300] quickdraw Test Acc: 50.45% | Peak so far: 50.45% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 51/269) | Step 320 | Loss: 1.6815
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 71/269) | Step 340 | Loss: 1.8356
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 91/269) | Step 360 | Loss: 2.5604
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 111/269) | Step 380 | Loss: 1.6945
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 131/269) | Step 400 | Loss: 1.7591
+--> [EVAL Step 400] quickdraw Test Acc: 54.80% | Peak so far: 54.80% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 151/269) | Step 420 | Loss: 2.0836
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 171/269) | Step 440 | Loss: 2.0530
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 191/269) | Step 460 | Loss: 1.8870
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 211/269) | Step 480 | Loss: 1.9647
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 231/269) | Step 500 | Loss: 1.8033
+--> [EVAL Step 500] quickdraw Test Acc: 55.75% | Peak so far: 55.75% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 2 (batch 251/269) | Step 520 | Loss: 1.8281
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 2/269) | Step 540 | Loss: 1.7436
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 22/269) | Step 560 | Loss: 1.7188
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 42/269) | Step 580 | Loss: 1.3618
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 62/269) | Step 600 | Loss: 1.7731
+--> [EVAL Step 600] quickdraw Test Acc: 58.45% | Peak so far: 58.45% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 82/269) | Step 620 | Loss: 1.6799
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 102/269) | Step 640 | Loss: 1.4259
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 122/269) | Step 660 | Loss: 1.6578
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 142/269) | Step 680 | Loss: 1.5541
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 162/269) | Step 700 | Loss: 1.6575
+--> [EVAL Step 700] quickdraw Test Acc: 58.60% | Peak so far: 58.60% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 182/269) | Step 720 | Loss: 1.4638
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 202/269) | Step 740 | Loss: 1.6515
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 222/269) | Step 760 | Loss: 1.9134
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 242/269) | Step 780 | Loss: 1.5798
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 3 (batch 262/269) | Step 800 | Loss: 1.4974
+--> [EVAL Step 800] quickdraw Test Acc: 59.40% | Peak so far: 59.40% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 13/269) | Step 820 | Loss: 1.5825
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 33/269) | Step 840 | Loss: 1.7571
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 53/269) | Step 860 | Loss: 1.2390
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 73/269) | Step 880 | Loss: 1.4661
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 93/269) | Step 900 | Loss: 1.1804
+--> [EVAL Step 900] quickdraw Test Acc: 60.55% | Peak so far: 60.55% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 113/269) | Step 920 | Loss: 1.6744
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 133/269) | Step 940 | Loss: 1.4106
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 153/269) | Step 960 | Loss: 1.5305
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 173/269) | Step 980 | Loss: 1.4774
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 193/269) | Step 1000 | Loss: 1.2040
+--> [EVAL Step 1000] quickdraw Test Acc: 60.90% | Peak so far: 60.90% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 213/269) | Step 1020 | Loss: 1.3380
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 233/269) | Step 1040 | Loss: 1.6125
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 4 (batch 253/269) | Step 1060 | Loss: 1.3459
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 4/269) | Step 1080 | Loss: 1.5561
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 24/269) | Step 1100 | Loss: 1.3138
+--> [EVAL Step 1100] quickdraw Test Acc: 61.55% | Peak so far: 61.55% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 44/269) | Step 1120 | Loss: 1.8837
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 64/269) | Step 1140 | Loss: 1.4321
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 84/269) | Step 1160 | Loss: 1.2438
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 104/269) | Step 1180 | Loss: 1.3504
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 124/269) | Step 1200 | Loss: 1.5593
+--> [EVAL Step 1200] quickdraw Test Acc: 61.90% | Peak so far: 61.90% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 144/269) | Step 1220 | Loss: 1.4497
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 164/269) | Step 1240 | Loss: 1.4559
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 184/269) | Step 1260 | Loss: 1.3845
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 204/269) | Step 1280 | Loss: 1.3252
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 224/269) | Step 1300 | Loss: 1.3232
+--> [EVAL Step 1300] quickdraw Test Acc: 62.40% | Peak so far: 62.40% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 244/269) | Step 1320 | Loss: 1.1509
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 5 (batch 264/269) | Step 1340 | Loss: 1.4408
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 15/269) | Step 1360 | Loss: 1.1695
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 35/269) | Step 1380 | Loss: 1.4801
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 55/269) | Step 1400 | Loss: 1.0494
+--> [EVAL Step 1400] quickdraw Test Acc: 61.85% | Peak so far: 62.40% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 75/269) | Step 1420 | Loss: 1.1720
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 95/269) | Step 1440 | Loss: 0.9938
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 115/269) | Step 1460 | Loss: 1.4311
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 135/269) | Step 1480 | Loss: 1.1348
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 155/269) | Step 1500 | Loss: 1.2320
+--> [EVAL Step 1500] quickdraw Test Acc: 62.75% | Peak so far: 62.75% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 175/269) | Step 1520 | Loss: 1.3229
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 195/269) | Step 1540 | Loss: 1.0571
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 215/269) | Step 1560 | Loss: 1.4929
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 235/269) | Step 1580 | Loss: 1.2065
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 6 (batch 255/269) | Step 1600 | Loss: 1.2885
+--> [EVAL Step 1600] quickdraw Test Acc: 63.50% | Peak so far: 63.50% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 6/269) | Step 1620 | Loss: 1.0573
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 26/269) | Step 1640 | Loss: 1.1368
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 46/269) | Step 1660 | Loss: 0.8562
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 66/269) | Step 1680 | Loss: 0.9145
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 86/269) | Step 1700 | Loss: 1.0746
+--> [EVAL Step 1700] quickdraw Test Acc: 62.65% | Peak so far: 63.50% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 106/269) | Step 1720 | Loss: 1.4401
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 126/269) | Step 1740 | Loss: 1.0575
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 146/269) | Step 1760 | Loss: 1.0819
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 166/269) | Step 1780 | Loss: 0.8492
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 186/269) | Step 1800 | Loss: 1.6463
+--> [EVAL Step 1800] quickdraw Test Acc: 63.50% | Peak so far: 63.50% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 206/269) | Step 1820 | Loss: 1.0843
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 226/269) | Step 1840 | Loss: 1.3224
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 246/269) | Step 1860 | Loss: 1.0168
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 7 (batch 266/269) | Step 1880 | Loss: 1.0812
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 17/269) | Step 1900 | Loss: 1.2089
+--> [EVAL Step 1900] quickdraw Test Acc: 63.55% | Peak so far: 63.55% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 37/269) | Step 1920 | Loss: 0.7701
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 57/269) | Step 1940 | Loss: 1.1957
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 77/269) | Step 1960 | Loss: 0.9484
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 97/269) | Step 1980 | Loss: 1.1161
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 117/269) | Step 2000 | Loss: 0.8921
+--> [EVAL Step 2000] quickdraw Test Acc: 63.40% | Peak so far: 63.55% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 137/269) | Step 2020 | Loss: 1.2373
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 157/269) | Step 2040 | Loss: 1.0799
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 177/269) | Step 2060 | Loss: 1.0057
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 197/269) | Step 2080 | Loss: 1.2147
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 217/269) | Step 2100 | Loss: 0.8180
+--> [EVAL Step 2100] quickdraw Test Acc: 64.15% | Peak so far: 64.15% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 237/269) | Step 2120 | Loss: 0.9825
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 8 (batch 257/269) | Step 2140 | Loss: 0.9866
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 8/269) | Step 2160 | Loss: 0.8482
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 28/269) | Step 2180 | Loss: 0.9617
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 48/269) | Step 2200 | Loss: 0.7551
+--> [EVAL Step 2200] quickdraw Test Acc: 64.20% | Peak so far: 64.20% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 68/269) | Step 2220 | Loss: 0.8179
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 88/269) | Step 2240 | Loss: 1.2211
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 108/269) | Step 2260 | Loss: 1.1558
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 128/269) | Step 2280 | Loss: 0.9512
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 148/269) | Step 2300 | Loss: 1.1610
+--> [EVAL Step 2300] quickdraw Test Acc: 64.35% | Peak so far: 64.35% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 168/269) | Step 2320 | Loss: 1.0954
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 188/269) | Step 2340 | Loss: 1.1067
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 208/269) | Step 2360 | Loss: 0.8912
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 228/269) | Step 2380 | Loss: 1.2473
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 248/269) | Step 2400 | Loss: 1.0578
+--> [EVAL Step 2400] quickdraw Test Acc: 64.00% | Peak so far: 64.35% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 9 (batch 268/269) | Step 2420 | Loss: 0.8805
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 19/269) | Step 2440 | Loss: 1.1642
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 39/269) | Step 2460 | Loss: 1.2273
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 59/269) | Step 2480 | Loss: 0.8085
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 79/269) | Step 2500 | Loss: 1.0148
+--> [EVAL Step 2500] quickdraw Test Acc: 64.25% | Peak so far: 64.35% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 99/269) | Step 2520 | Loss: 0.9198
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 119/269) | Step 2540 | Loss: 0.8392
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 139/269) | Step 2560 | Loss: 0.7956
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 159/269) | Step 2580 | Loss: 0.9216
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 179/269) | Step 2600 | Loss: 0.9917
+--> [EVAL Step 2600] quickdraw Test Acc: 64.05% | Peak so far: 64.35% (Patience window: 538 steps)
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 199/269) | Step 2620 | Loss: 1.3748
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 219/269) | Step 2640 | Loss: 0.9130
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 239/269) | Step 2660 | Loss: 0.8231
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 10 (batch 259/269) | Step 2680 | Loss: 0.7761
+[quickdraw from ft_dinov3_clipart+sketch_pc50_s0] Epoch 11 (batch 10/269) | Step 2700 | Loss: 0.8178
+--> [EVAL Step 2700] quickdraw Test Acc: 65.20% | Peak so far: 65.20% (Patience window: 538 steps)
+Convergence condition reached at step 2700!
+[DONE] Plateau: 65.20% | 95% Converged Step: 1300
+[SAVED] Final model saved to: models\converge_ft_dinov3_clipart+sketch_pc50_s0_to-quickdraw.pt
+[SAVED] Results saved to: results\converge_ft_dinov3_clipart+sketch_pc50_s0_to-quickdraw.json

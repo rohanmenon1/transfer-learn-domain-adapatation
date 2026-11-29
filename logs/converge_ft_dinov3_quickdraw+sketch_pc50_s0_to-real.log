@@ -1,0 +1,111 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u converge.py --init ft_dinov3_quickdraw+sketch_pc50_s0 --target real ---
+
+=================================================================
+[START] Target Adaptation: ft_dinov3_quickdraw+sketch_pc50_s0 -> real
+=================================================================
+Loading test dataset for real...
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|##########| 1/1 [00:00<00:00, 1000.07it/s]
+Loaded 2000 test samples.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|##########| 3/3 [00:00<00:00, 1497.79it/s]
+Loading initialization weights from models\ft_dinov3_quickdraw+sketch_pc50_s0.pt...
+Training dataset: 17164 samples (268 batches per epoch).
+[Init] Step 0 Initial Accuracy on real: 62.30%
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 20/268) | Step 20 | Loss: 2.2648
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 40/268) | Step 40 | Loss: 2.0085
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 60/268) | Step 60 | Loss: 1.7989
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 80/268) | Step 80 | Loss: 1.3050
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 100/268) | Step 100 | Loss: 1.6854
+--> [EVAL Step 100] real Test Acc: 70.60% | Peak so far: 70.60% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 120/268) | Step 120 | Loss: 1.3319
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 140/268) | Step 140 | Loss: 1.3747
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 160/268) | Step 160 | Loss: 1.3848
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 180/268) | Step 180 | Loss: 0.9552
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 200/268) | Step 200 | Loss: 1.4526
+--> [EVAL Step 200] real Test Acc: 74.60% | Peak so far: 74.60% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 220/268) | Step 220 | Loss: 1.1424
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 240/268) | Step 240 | Loss: 1.1527
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 1 (batch 260/268) | Step 260 | Loss: 0.6441
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 12/268) | Step 280 | Loss: 1.0088
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 32/268) | Step 300 | Loss: 0.6009
+--> [EVAL Step 300] real Test Acc: 77.30% | Peak so far: 77.30% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 52/268) | Step 320 | Loss: 0.7161
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 72/268) | Step 340 | Loss: 0.9051
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 92/268) | Step 360 | Loss: 1.1721
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 112/268) | Step 380 | Loss: 0.6413
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 132/268) | Step 400 | Loss: 0.8212
+--> [EVAL Step 400] real Test Acc: 78.60% | Peak so far: 78.60% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 152/268) | Step 420 | Loss: 0.8143
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 172/268) | Step 440 | Loss: 0.6313
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 192/268) | Step 460 | Loss: 0.9281
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 212/268) | Step 480 | Loss: 1.0510
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 232/268) | Step 500 | Loss: 0.6104
+--> [EVAL Step 500] real Test Acc: 79.25% | Peak so far: 79.25% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 2 (batch 252/268) | Step 520 | Loss: 0.5814
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 4/268) | Step 540 | Loss: 0.5611
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 24/268) | Step 560 | Loss: 0.5517
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 44/268) | Step 580 | Loss: 0.4887
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 64/268) | Step 600 | Loss: 0.3921
+--> [EVAL Step 600] real Test Acc: 80.05% | Peak so far: 80.05% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 84/268) | Step 620 | Loss: 0.3694
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 104/268) | Step 640 | Loss: 0.5594
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 124/268) | Step 660 | Loss: 0.5144
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 144/268) | Step 680 | Loss: 0.4959
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 164/268) | Step 700 | Loss: 0.4490
+--> [EVAL Step 700] real Test Acc: 79.95% | Peak so far: 80.05% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 184/268) | Step 720 | Loss: 0.6009
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 204/268) | Step 740 | Loss: 0.4587
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 224/268) | Step 760 | Loss: 0.7190
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 244/268) | Step 780 | Loss: 0.7326
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 3 (batch 264/268) | Step 800 | Loss: 0.5480
+--> [EVAL Step 800] real Test Acc: 81.35% | Peak so far: 81.35% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 16/268) | Step 820 | Loss: 0.2809
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 36/268) | Step 840 | Loss: 0.3855
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 56/268) | Step 860 | Loss: 0.2510
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 76/268) | Step 880 | Loss: 0.4200
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 96/268) | Step 900 | Loss: 0.4204
+--> [EVAL Step 900] real Test Acc: 81.40% | Peak so far: 81.40% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 116/268) | Step 920 | Loss: 0.6128
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 136/268) | Step 940 | Loss: 0.4934
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 156/268) | Step 960 | Loss: 0.5413
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 176/268) | Step 980 | Loss: 0.4097
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 196/268) | Step 1000 | Loss: 0.4641
+--> [EVAL Step 1000] real Test Acc: 80.85% | Peak so far: 81.40% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 216/268) | Step 1020 | Loss: 0.7055
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 236/268) | Step 1040 | Loss: 0.4717
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 4 (batch 256/268) | Step 1060 | Loss: 0.5949
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 8/268) | Step 1080 | Loss: 0.4716
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 28/268) | Step 1100 | Loss: 0.1904
+--> [EVAL Step 1100] real Test Acc: 81.25% | Peak so far: 81.40% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 48/268) | Step 1120 | Loss: 0.4005
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 68/268) | Step 1140 | Loss: 0.3347
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 88/268) | Step 1160 | Loss: 0.3191
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 108/268) | Step 1180 | Loss: 0.3039
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 128/268) | Step 1200 | Loss: 0.5881
+--> [EVAL Step 1200] real Test Acc: 81.75% | Peak so far: 81.75% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 148/268) | Step 1220 | Loss: 0.3800
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 168/268) | Step 1240 | Loss: 0.5753
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 188/268) | Step 1260 | Loss: 0.2631
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 208/268) | Step 1280 | Loss: 0.2878
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 228/268) | Step 1300 | Loss: 0.2831
+--> [EVAL Step 1300] real Test Acc: 81.45% | Peak so far: 81.75% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 248/268) | Step 1320 | Loss: 0.3749
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 5 (batch 268/268) | Step 1340 | Loss: 0.2748
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 20/268) | Step 1360 | Loss: 0.2091
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 40/268) | Step 1380 | Loss: 0.2885
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 60/268) | Step 1400 | Loss: 0.2168
+--> [EVAL Step 1400] real Test Acc: 81.85% | Peak so far: 81.85% (Patience window: 536 steps)
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 80/268) | Step 1420 | Loss: 0.1786
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 100/268) | Step 1440 | Loss: 0.3468
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 120/268) | Step 1460 | Loss: 0.3940
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 140/268) | Step 1480 | Loss: 0.2417
+[real from ft_dinov3_quickdraw+sketch_pc50_s0] Epoch 6 (batch 160/268) | Step 1500 | Loss: 0.2316
+--> [EVAL Step 1500] real Test Acc: 81.80% | Peak so far: 81.85% (Patience window: 536 steps)
+Convergence condition reached at step 1500!
+[DONE] Plateau: 81.85% | 95% Converged Step: 400
+[SAVED] Final model saved to: models\converge_ft_dinov3_quickdraw+sketch_pc50_s0_to-real.pt
+[SAVED] Results saved to: results\converge_ft_dinov3_quickdraw+sketch_pc50_s0_to-real.json

@@ -1,0 +1,190 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u finetune.py --source real sketch --targets real sketch --epochs 5 ---
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|##########| 3/3 [00:00<00:00, 999.83it/s]
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|##########| 3/3 [00:00<00:00, 1174.77it/s]
+
+=================================================================
+[START] Fine-Tuning Pair: real+sketch | Targets: ['real', 'sketch']
+=================================================================
+Dataset: 33529 samples across 2 sources (523 batches/epoch).
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|##########| 1/1 [00:00<00:00, 1000.07it/s]
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|##########| 1/1 [00:00<00:00, 999.83it/s]
+Evaluating step 0 baseline accuracies across target domains...
+[Init] Step 0 Baselines: real: 0.25% | sketch: 0.25%
+[real+sketch] Epoch 1/5 (batch 20/523) | Step 20 | Loss: 5.8404 (Avg: 5.8427) | Train Acc: 6.25%
+[real+sketch] Epoch 1/5 (batch 40/523) | Step 40 | Loss: 5.8301 (Avg: 5.8395) | Train Acc: 8.91%
+[real+sketch] Epoch 1/5 (batch 60/523) | Step 60 | Loss: 5.8169 (Avg: 5.8343) | Train Acc: 11.25%
+[real+sketch] Epoch 1/5 (batch 80/523) | Step 80 | Loss: 5.7817 (Avg: 5.8262) | Train Acc: 13.12%
+[real+sketch] Epoch 1/5 (batch 100/523) | Step 100 | Loss: 5.7384 (Avg: 5.8139) | Train Acc: 15.28%
+--> [EVAL Step 100] real: 32.60% | sketch: 25.25%
+[real+sketch] Epoch 1/5 (batch 120/523) | Step 120 | Loss: 5.6771 (Avg: 5.7954) | Train Acc: 17.23%
+[real+sketch] Epoch 1/5 (batch 140/523) | Step 140 | Loss: 5.5589 (Avg: 5.7684) | Train Acc: 19.68%
+[real+sketch] Epoch 1/5 (batch 160/523) | Step 160 | Loss: 5.3793 (Avg: 5.7333) | Train Acc: 21.26%
+[real+sketch] Epoch 1/5 (batch 180/523) | Step 180 | Loss: 5.1887 (Avg: 5.6887) | Train Acc: 22.56%
+[real+sketch] Epoch 1/5 (batch 200/523) | Step 200 | Loss: 4.9596 (Avg: 5.6278) | Train Acc: 24.15%
+--> [EVAL Step 200] real: 37.50% | sketch: 29.15%
+[real+sketch] Epoch 1/5 (batch 220/523) | Step 220 | Loss: 4.6434 (Avg: 5.5563) | Train Acc: 25.25%
+[real+sketch] Epoch 1/5 (batch 240/523) | Step 240 | Loss: 4.3587 (Avg: 5.4735) | Train Acc: 25.95%
+[real+sketch] Epoch 1/5 (batch 260/523) | Step 260 | Loss: 4.2846 (Avg: 5.3848) | Train Acc: 26.52%
+[real+sketch] Epoch 1/5 (batch 280/523) | Step 280 | Loss: 3.9828 (Avg: 5.2902) | Train Acc: 27.01%
+[real+sketch] Epoch 1/5 (batch 300/523) | Step 300 | Loss: 3.7447 (Avg: 5.1843) | Train Acc: 27.77%
+--> [EVAL Step 300] real: 44.55% | sketch: 36.05%
+[real+sketch] Epoch 1/5 (batch 320/523) | Step 320 | Loss: 3.3665 (Avg: 5.0776) | Train Acc: 28.73%
+[real+sketch] Epoch 1/5 (batch 340/523) | Step 340 | Loss: 3.1788 (Avg: 4.9663) | Train Acc: 29.63%
+[real+sketch] Epoch 1/5 (batch 360/523) | Step 360 | Loss: 3.0680 (Avg: 4.8604) | Train Acc: 30.53%
+[real+sketch] Epoch 1/5 (batch 380/523) | Step 380 | Loss: 2.7856 (Avg: 4.7571) | Train Acc: 31.20%
+[real+sketch] Epoch 1/5 (batch 400/523) | Step 400 | Loss: 2.3303 (Avg: 4.6528) | Train Acc: 32.21%
+--> [EVAL Step 400] real: 58.10% | sketch: 44.20%
+[real+sketch] Epoch 1/5 (batch 420/523) | Step 420 | Loss: 2.0644 (Avg: 4.5492) | Train Acc: 33.22%
+[real+sketch] Epoch 1/5 (batch 440/523) | Step 440 | Loss: 2.4674 (Avg: 4.4493) | Train Acc: 34.19%
+[real+sketch] Epoch 1/5 (batch 460/523) | Step 460 | Loss: 2.0452 (Avg: 4.3554) | Train Acc: 35.12%
+[real+sketch] Epoch 1/5 (batch 480/523) | Step 480 | Loss: 2.3959 (Avg: 4.2606) | Train Acc: 36.12%
+[real+sketch] Epoch 1/5 (batch 500/523) | Step 500 | Loss: 1.8722 (Avg: 4.1746) | Train Acc: 36.94%
+--> [EVAL Step 500] real: 66.75% | sketch: 51.10%
+[real+sketch] Epoch 1/5 (batch 520/523) | Step 520 | Loss: 1.8556 (Avg: 4.0886) | Train Acc: 37.90%
+--> [Epoch 1 Complete] Step 523 | real: 68.90% | sketch: 52.50%
+[CHECKPOINT] Saved epoch 1 state to models\ft_dinov3_real+sketch_pc50_s0_last.pt
+[real+sketch] Epoch 2/5 (batch 17/523) | Step 540 | Loss: 1.3926 (Avg: 1.6741) | Train Acc: 67.19%
+[real+sketch] Epoch 2/5 (batch 37/523) | Step 560 | Loss: 1.5558 (Avg: 1.7255) | Train Acc: 65.67%
+[real+sketch] Epoch 2/5 (batch 57/523) | Step 580 | Loss: 2.2537 (Avg: 1.7165) | Train Acc: 65.35%
+[real+sketch] Epoch 2/5 (batch 77/523) | Step 600 | Loss: 1.7696 (Avg: 1.6981) | Train Acc: 65.48%
+--> [EVAL Step 600] real: 71.10% | sketch: 56.10%
+[real+sketch] Epoch 2/5 (batch 97/523) | Step 620 | Loss: 2.0393 (Avg: 1.6747) | Train Acc: 65.82%
+[real+sketch] Epoch 2/5 (batch 117/523) | Step 640 | Loss: 1.7573 (Avg: 1.6607) | Train Acc: 65.97%
+[real+sketch] Epoch 2/5 (batch 137/523) | Step 660 | Loss: 1.3689 (Avg: 1.6416) | Train Acc: 66.40%
+[real+sketch] Epoch 2/5 (batch 157/523) | Step 680 | Loss: 1.6448 (Avg: 1.6271) | Train Acc: 66.58%
+[real+sketch] Epoch 2/5 (batch 177/523) | Step 700 | Loss: 1.3805 (Avg: 1.6144) | Train Acc: 66.63%
+--> [EVAL Step 700] real: 74.70% | sketch: 58.65%
+[real+sketch] Epoch 2/5 (batch 197/523) | Step 720 | Loss: 1.2651 (Avg: 1.5902) | Train Acc: 67.11%
+[real+sketch] Epoch 2/5 (batch 217/523) | Step 740 | Loss: 1.4065 (Avg: 1.5721) | Train Acc: 67.53%
+[real+sketch] Epoch 2/5 (batch 237/523) | Step 760 | Loss: 1.5104 (Avg: 1.5613) | Train Acc: 67.58%
+[real+sketch] Epoch 2/5 (batch 257/523) | Step 780 | Loss: 1.2421 (Avg: 1.5434) | Train Acc: 67.85%
+[real+sketch] Epoch 2/5 (batch 277/523) | Step 800 | Loss: 1.6292 (Avg: 1.5318) | Train Acc: 68.04%
+--> [EVAL Step 800] real: 75.40% | sketch: 60.40%
+[real+sketch] Epoch 2/5 (batch 297/523) | Step 820 | Loss: 1.2356 (Avg: 1.5182) | Train Acc: 68.32%
+[real+sketch] Epoch 2/5 (batch 317/523) | Step 840 | Loss: 1.0709 (Avg: 1.5048) | Train Acc: 68.53%
+[real+sketch] Epoch 2/5 (batch 337/523) | Step 860 | Loss: 1.4018 (Avg: 1.4950) | Train Acc: 68.67%
+[real+sketch] Epoch 2/5 (batch 357/523) | Step 880 | Loss: 1.2913 (Avg: 1.4838) | Train Acc: 68.81%
+[real+sketch] Epoch 2/5 (batch 377/523) | Step 900 | Loss: 1.3263 (Avg: 1.4743) | Train Acc: 68.97%
+--> [EVAL Step 900] real: 76.80% | sketch: 60.85%
+[real+sketch] Epoch 2/5 (batch 397/523) | Step 920 | Loss: 1.3291 (Avg: 1.4669) | Train Acc: 69.09%
+[real+sketch] Epoch 2/5 (batch 417/523) | Step 940 | Loss: 1.2183 (Avg: 1.4572) | Train Acc: 69.19%
+[real+sketch] Epoch 2/5 (batch 437/523) | Step 960 | Loss: 1.4144 (Avg: 1.4493) | Train Acc: 69.34%
+[real+sketch] Epoch 2/5 (batch 457/523) | Step 980 | Loss: 1.3953 (Avg: 1.4373) | Train Acc: 69.59%
+[real+sketch] Epoch 2/5 (batch 477/523) | Step 1000 | Loss: 1.3242 (Avg: 1.4260) | Train Acc: 69.77%
+--> [EVAL Step 1000] real: 78.30% | sketch: 61.65%
+[real+sketch] Epoch 2/5 (batch 497/523) | Step 1020 | Loss: 1.3680 (Avg: 1.4180) | Train Acc: 69.83%
+[real+sketch] Epoch 2/5 (batch 517/523) | Step 1040 | Loss: 1.1120 (Avg: 1.4115) | Train Acc: 69.92%
+--> [Epoch 2 Complete] Step 1046 | real: 78.60% | sketch: 62.05%
+[CHECKPOINT] Saved epoch 2 state to models\ft_dinov3_real+sketch_pc50_s0_last.pt
+[real+sketch] Epoch 3/5 (batch 14/523) | Step 1060 | Loss: 1.0096 (Avg: 1.0038) | Train Acc: 78.35%
+[real+sketch] Epoch 3/5 (batch 34/523) | Step 1080 | Loss: 0.8326 (Avg: 1.0292) | Train Acc: 76.93%
+[real+sketch] Epoch 3/5 (batch 54/523) | Step 1100 | Loss: 1.1216 (Avg: 1.0228) | Train Acc: 77.49%
+--> [EVAL Step 1100] real: 78.30% | sketch: 62.95%
+[real+sketch] Epoch 3/5 (batch 74/523) | Step 1120 | Loss: 0.9275 (Avg: 1.0263) | Train Acc: 77.36%
+[real+sketch] Epoch 3/5 (batch 94/523) | Step 1140 | Loss: 0.9430 (Avg: 1.0181) | Train Acc: 77.34%
+[real+sketch] Epoch 3/5 (batch 114/523) | Step 1160 | Loss: 0.9818 (Avg: 1.0153) | Train Acc: 77.40%
+[real+sketch] Epoch 3/5 (batch 134/523) | Step 1180 | Loss: 1.1706 (Avg: 1.0164) | Train Acc: 77.39%
+[real+sketch] Epoch 3/5 (batch 154/523) | Step 1200 | Loss: 1.1476 (Avg: 1.0238) | Train Acc: 77.18%
+--> [EVAL Step 1200] real: 78.50% | sketch: 63.15%
+[real+sketch] Epoch 3/5 (batch 174/523) | Step 1220 | Loss: 0.8536 (Avg: 1.0232) | Train Acc: 77.02%
+[real+sketch] Epoch 3/5 (batch 194/523) | Step 1240 | Loss: 1.2098 (Avg: 1.0220) | Train Acc: 76.92%
+[real+sketch] Epoch 3/5 (batch 214/523) | Step 1260 | Loss: 0.9056 (Avg: 1.0186) | Train Acc: 77.03%
+[real+sketch] Epoch 3/5 (batch 234/523) | Step 1280 | Loss: 0.7414 (Avg: 1.0161) | Train Acc: 77.16%
+[real+sketch] Epoch 3/5 (batch 254/523) | Step 1300 | Loss: 0.9486 (Avg: 1.0202) | Train Acc: 77.04%
+--> [EVAL Step 1300] real: 78.90% | sketch: 63.35%
+[real+sketch] Epoch 3/5 (batch 274/523) | Step 1320 | Loss: 1.6109 (Avg: 1.0246) | Train Acc: 76.88%
+[real+sketch] Epoch 3/5 (batch 294/523) | Step 1340 | Loss: 0.7578 (Avg: 1.0261) | Train Acc: 76.94%
+[real+sketch] Epoch 3/5 (batch 314/523) | Step 1360 | Loss: 0.7141 (Avg: 1.0245) | Train Acc: 77.03%
+[real+sketch] Epoch 3/5 (batch 334/523) | Step 1380 | Loss: 0.7043 (Avg: 1.0217) | Train Acc: 77.08%
+[real+sketch] Epoch 3/5 (batch 354/523) | Step 1400 | Loss: 0.8313 (Avg: 1.0192) | Train Acc: 77.07%
+--> [EVAL Step 1400] real: 79.45% | sketch: 63.70%
+[real+sketch] Epoch 3/5 (batch 374/523) | Step 1420 | Loss: 0.8778 (Avg: 1.0151) | Train Acc: 77.12%
+[real+sketch] Epoch 3/5 (batch 394/523) | Step 1440 | Loss: 1.0498 (Avg: 1.0086) | Train Acc: 77.27%
+[real+sketch] Epoch 3/5 (batch 414/523) | Step 1460 | Loss: 0.8964 (Avg: 1.0057) | Train Acc: 77.40%
+[real+sketch] Epoch 3/5 (batch 434/523) | Step 1480 | Loss: 1.0686 (Avg: 1.0026) | Train Acc: 77.48%
+[real+sketch] Epoch 3/5 (batch 454/523) | Step 1500 | Loss: 0.7547 (Avg: 1.0021) | Train Acc: 77.51%
+--> [EVAL Step 1500] real: 79.70% | sketch: 64.50%
+[real+sketch] Epoch 3/5 (batch 474/523) | Step 1520 | Loss: 0.8628 (Avg: 1.0001) | Train Acc: 77.56%
+[real+sketch] Epoch 3/5 (batch 494/523) | Step 1540 | Loss: 1.3163 (Avg: 1.0011) | Train Acc: 77.59%
+[real+sketch] Epoch 3/5 (batch 514/523) | Step 1560 | Loss: 0.8833 (Avg: 0.9991) | Train Acc: 77.57%
+--> [Epoch 3 Complete] Step 1569 | real: 79.80% | sketch: 65.60%
+[CHECKPOINT] Saved epoch 3 state to models\ft_dinov3_real+sketch_pc50_s0_last.pt
+[real+sketch] Epoch 4/5 (batch 11/523) | Step 1580 | Loss: 0.5774 (Avg: 0.8031) | Train Acc: 82.53%
+[real+sketch] Epoch 4/5 (batch 31/523) | Step 1600 | Loss: 0.9884 (Avg: 0.8439) | Train Acc: 80.34%
+--> [EVAL Step 1600] real: 80.00% | sketch: 65.60%
+[real+sketch] Epoch 4/5 (batch 51/523) | Step 1620 | Loss: 1.0752 (Avg: 0.8539) | Train Acc: 80.48%
+[real+sketch] Epoch 4/5 (batch 71/523) | Step 1640 | Loss: 0.7531 (Avg: 0.8396) | Train Acc: 80.85%
+[real+sketch] Epoch 4/5 (batch 91/523) | Step 1660 | Loss: 1.0116 (Avg: 0.8343) | Train Acc: 81.11%
+[real+sketch] Epoch 4/5 (batch 111/523) | Step 1680 | Loss: 0.9944 (Avg: 0.8443) | Train Acc: 80.86%
+[real+sketch] Epoch 4/5 (batch 131/523) | Step 1700 | Loss: 0.4932 (Avg: 0.8516) | Train Acc: 80.57%
+--> [EVAL Step 1700] real: 79.60% | sketch: 64.75%
+[real+sketch] Epoch 4/5 (batch 151/523) | Step 1720 | Loss: 0.8039 (Avg: 0.8502) | Train Acc: 80.65%
+[real+sketch] Epoch 4/5 (batch 171/523) | Step 1740 | Loss: 0.8956 (Avg: 0.8454) | Train Acc: 80.85%
+[real+sketch] Epoch 4/5 (batch 191/523) | Step 1760 | Loss: 0.9075 (Avg: 0.8443) | Train Acc: 80.79%
+[real+sketch] Epoch 4/5 (batch 211/523) | Step 1780 | Loss: 0.6358 (Avg: 0.8452) | Train Acc: 80.81%
+[real+sketch] Epoch 4/5 (batch 231/523) | Step 1800 | Loss: 0.8974 (Avg: 0.8426) | Train Acc: 80.98%
+--> [EVAL Step 1800] real: 80.30% | sketch: 65.10%
+[real+sketch] Epoch 4/5 (batch 251/523) | Step 1820 | Loss: 0.9041 (Avg: 0.8450) | Train Acc: 80.87%
+[real+sketch] Epoch 4/5 (batch 271/523) | Step 1840 | Loss: 0.7561 (Avg: 0.8423) | Train Acc: 80.97%
+[real+sketch] Epoch 4/5 (batch 291/523) | Step 1860 | Loss: 1.3624 (Avg: 0.8455) | Train Acc: 80.85%
+[real+sketch] Epoch 4/5 (batch 311/523) | Step 1880 | Loss: 0.8364 (Avg: 0.8422) | Train Acc: 80.90%
+[real+sketch] Epoch 4/5 (batch 331/523) | Step 1900 | Loss: 0.5412 (Avg: 0.8428) | Train Acc: 80.94%
+--> [EVAL Step 1900] real: 80.00% | sketch: 65.50%
+[real+sketch] Epoch 4/5 (batch 351/523) | Step 1920 | Loss: 0.9748 (Avg: 0.8423) | Train Acc: 80.88%
+[real+sketch] Epoch 4/5 (batch 371/523) | Step 1940 | Loss: 0.9326 (Avg: 0.8396) | Train Acc: 80.96%
+[real+sketch] Epoch 4/5 (batch 391/523) | Step 1960 | Loss: 0.5934 (Avg: 0.8397) | Train Acc: 80.99%
+[real+sketch] Epoch 4/5 (batch 411/523) | Step 1980 | Loss: 1.0232 (Avg: 0.8415) | Train Acc: 80.92%
+[real+sketch] Epoch 4/5 (batch 431/523) | Step 2000 | Loss: 0.9053 (Avg: 0.8447) | Train Acc: 80.83%
+--> [EVAL Step 2000] real: 80.30% | sketch: 65.55%
+[real+sketch] Epoch 4/5 (batch 451/523) | Step 2020 | Loss: 0.7881 (Avg: 0.8460) | Train Acc: 80.85%
+[real+sketch] Epoch 4/5 (batch 471/523) | Step 2040 | Loss: 0.6616 (Avg: 0.8488) | Train Acc: 80.79%
+[real+sketch] Epoch 4/5 (batch 491/523) | Step 2060 | Loss: 0.9762 (Avg: 0.8511) | Train Acc: 80.74%
+[real+sketch] Epoch 4/5 (batch 511/523) | Step 2080 | Loss: 0.8818 (Avg: 0.8512) | Train Acc: 80.75%
+--> [Epoch 4 Complete] Step 2092 | real: 80.55% | sketch: 66.40%
+[CHECKPOINT] Saved epoch 4 state to models\ft_dinov3_real+sketch_pc50_s0_last.pt
+[real+sketch] Epoch 5/5 (batch 8/523) | Step 2100 | Loss: 0.5717 (Avg: 0.7334) | Train Acc: 84.57%
+--> [EVAL Step 2100] real: 80.55% | sketch: 66.50%
+[real+sketch] Epoch 5/5 (batch 28/523) | Step 2120 | Loss: 1.0404 (Avg: 0.7596) | Train Acc: 83.26%
+[real+sketch] Epoch 5/5 (batch 48/523) | Step 2140 | Loss: 0.6445 (Avg: 0.7430) | Train Acc: 83.20%
+[real+sketch] Epoch 5/5 (batch 68/523) | Step 2160 | Loss: 0.8225 (Avg: 0.7517) | Train Acc: 83.30%
+[real+sketch] Epoch 5/5 (batch 88/523) | Step 2180 | Loss: 1.0548 (Avg: 0.7692) | Train Acc: 83.08%
+[real+sketch] Epoch 5/5 (batch 108/523) | Step 2200 | Loss: 0.7164 (Avg: 0.7721) | Train Acc: 82.93%
+--> [EVAL Step 2200] real: 81.10% | sketch: 66.35%
+[real+sketch] Epoch 5/5 (batch 128/523) | Step 2220 | Loss: 1.0060 (Avg: 0.7718) | Train Acc: 82.81%
+[real+sketch] Epoch 5/5 (batch 148/523) | Step 2240 | Loss: 0.6145 (Avg: 0.7788) | Train Acc: 82.51%
+[real+sketch] Epoch 5/5 (batch 168/523) | Step 2260 | Loss: 0.8383 (Avg: 0.7785) | Train Acc: 82.38%
+[real+sketch] Epoch 5/5 (batch 188/523) | Step 2280 | Loss: 0.7696 (Avg: 0.7774) | Train Acc: 82.31%
+[real+sketch] Epoch 5/5 (batch 208/523) | Step 2300 | Loss: 0.7323 (Avg: 0.7728) | Train Acc: 82.35%
+--> [EVAL Step 2300] real: 80.80% | sketch: 66.25%
+[real+sketch] Epoch 5/5 (batch 228/523) | Step 2320 | Loss: 1.1184 (Avg: 0.7738) | Train Acc: 82.36%
+[real+sketch] Epoch 5/5 (batch 248/523) | Step 2340 | Loss: 0.6855 (Avg: 0.7826) | Train Acc: 82.14%
+[real+sketch] Epoch 5/5 (batch 268/523) | Step 2360 | Loss: 0.9427 (Avg: 0.7886) | Train Acc: 82.06%
+[real+sketch] Epoch 5/5 (batch 288/523) | Step 2380 | Loss: 0.8961 (Avg: 0.7882) | Train Acc: 82.08%
+[real+sketch] Epoch 5/5 (batch 308/523) | Step 2400 | Loss: 0.7758 (Avg: 0.7874) | Train Acc: 82.12%
+--> [EVAL Step 2400] real: 81.00% | sketch: 66.05%
+[real+sketch] Epoch 5/5 (batch 328/523) | Step 2420 | Loss: 0.8048 (Avg: 0.7904) | Train Acc: 82.00%
+[real+sketch] Epoch 5/5 (batch 348/523) | Step 2440 | Loss: 0.8260 (Avg: 0.7931) | Train Acc: 81.93%
+[real+sketch] Epoch 5/5 (batch 368/523) | Step 2460 | Loss: 0.8839 (Avg: 0.7923) | Train Acc: 81.98%
+[real+sketch] Epoch 5/5 (batch 388/523) | Step 2480 | Loss: 0.8085 (Avg: 0.7914) | Train Acc: 81.99%
+[real+sketch] Epoch 5/5 (batch 408/523) | Step 2500 | Loss: 0.6535 (Avg: 0.7932) | Train Acc: 81.97%
+--> [EVAL Step 2500] real: 80.75% | sketch: 66.20%
+[real+sketch] Epoch 5/5 (batch 428/523) | Step 2520 | Loss: 0.6203 (Avg: 0.7942) | Train Acc: 81.94%
+[real+sketch] Epoch 5/5 (batch 448/523) | Step 2540 | Loss: 0.6979 (Avg: 0.7938) | Train Acc: 82.01%
+[real+sketch] Epoch 5/5 (batch 468/523) | Step 2560 | Loss: 0.5962 (Avg: 0.7955) | Train Acc: 82.01%
+[real+sketch] Epoch 5/5 (batch 488/523) | Step 2580 | Loss: 0.8269 (Avg: 0.7987) | Train Acc: 81.94%
+[real+sketch] Epoch 5/5 (batch 508/523) | Step 2600 | Loss: 0.6964 (Avg: 0.7967) | Train Acc: 81.97%
+--> [EVAL Step 2600] real: 80.75% | sketch: 66.10%
+--> [Epoch 5 Complete] Step 2615 | real: 80.90% | sketch: 66.10%
+[CHECKPOINT] Saved epoch 5 state to models\ft_dinov3_real+sketch_pc50_s0_last.pt
+
+[SAVED] Final pair model saved to: models\ft_dinov3_real+sketch_pc50_s0.pt
+[SAVED] Results saved to: results\ft_dinov3_real+sketch_pc50_s0.json
