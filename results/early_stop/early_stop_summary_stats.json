@@ -1,0 +1,93 @@
+[
+  {
+    "target": "clipart",
+    "ft_init_acc": 58.42,
+    "maml_init_acc": 0.29,
+    "ft_peak_acc": 77.62,
+    "maml_peak_acc": 76.84,
+    "ft_stop_step": 1590.0,
+    "maml_stop_step": 1772.8,
+    "ft_step_to_95": 336.3,
+    "maml_step_to_95": 668.2,
+    "stop_step_speedup": 1.11,
+    "step_to_95_speedup": 1.99
+  },
+  {
+    "target": "infograph",
+    "ft_init_acc": 31.79,
+    "maml_init_acc": 0.14,
+    "ft_peak_acc": 47.42,
+    "maml_peak_acc": 46.04,
+    "ft_stop_step": 1380.0,
+    "maml_stop_step": 1753.0,
+    "ft_step_to_95": 486.1,
+    "maml_step_to_95": 856.3,
+    "stop_step_speedup": 1.27,
+    "step_to_95_speedup": 1.76
+  },
+  {
+    "target": "painting",
+    "ft_init_acc": 54.9,
+    "maml_init_acc": 0.47,
+    "ft_peak_acc": 72.88,
+    "maml_peak_acc": 72.51,
+    "ft_stop_step": 1390.0,
+    "maml_stop_step": 1763.6,
+    "ft_step_to_95": 291.0,
+    "maml_step_to_95": 628.6,
+    "stop_step_speedup": 1.27,
+    "step_to_95_speedup": 2.16
+  },
+  {
+    "target": "quickdraw",
+    "ft_init_acc": 13.42,
+    "maml_init_acc": 0.49,
+    "ft_peak_acc": 64.53,
+    "maml_peak_acc": 63.94,
+    "ft_stop_step": 2470.0,
+    "maml_stop_step": 2404.2,
+    "ft_step_to_95": 1164.2,
+    "maml_step_to_95": 1164.7,
+    "stop_step_speedup": 0.97,
+    "step_to_95_speedup": 1.0
+  },
+  {
+    "target": "real",
+    "ft_init_acc": 67.41,
+    "maml_init_acc": 0.28,
+    "ft_peak_acc": 82.08,
+    "maml_peak_acc": 80.63,
+    "ft_stop_step": 1480.0,
+    "maml_stop_step": 2055.2,
+    "ft_step_to_95": 259.4,
+    "maml_step_to_95": 644.1,
+    "stop_step_speedup": 1.39,
+    "step_to_95_speedup": 2.48
+  },
+  {
+    "target": "sketch",
+    "ft_init_acc": 52.18,
+    "maml_init_acc": 0.18,
+    "ft_peak_acc": 68.74,
+    "maml_peak_acc": 68.02,
+    "ft_stop_step": 1740.0,
+    "maml_stop_step": 2178.0,
+    "ft_step_to_95": 527.0,
+    "maml_step_to_95": 954.6,
+    "stop_step_speedup": 1.25,
+    "step_to_95_speedup": 1.81
+  },
+  {
+    "target": "OVERALL",
+    "ft_init_acc": 46.35,
+    "maml_init_acc": 0.31,
+    "ft_peak_acc": 68.88,
+    "maml_peak_acc": 68.0,
+    "ft_stop_step": 1675.0,
+    "maml_stop_step": 1987.8,
+    "ft_step_to_95": 510.7,
+    "maml_step_to_95": 819.4,
+    "stop_step_speedup": 1.19,
+    "step_to_95_speedup": 1.6
+  }
+]
