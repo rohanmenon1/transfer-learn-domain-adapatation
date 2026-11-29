@@ -1,4 +1,3 @@
-results/
 models/
-logs/
 __pycache__/
+*.pt
