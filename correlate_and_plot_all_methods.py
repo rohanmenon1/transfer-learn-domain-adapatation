@@ -176,10 +176,10 @@ def plot_quad(df: pd.DataFrame, out_path: Path, dpi: int = 250):
     fig, axes = plt.subplots(2, 2, figsize=(16, 13))
 
     methods_cfg = [
-        ("fine-tuning", "Fine-Tuning", "#1f77b4", "o", axes[0, 0]),
-        ("maml", "MAML", "#d62728", "s", axes[0, 1]),
-        ("kd-erm", "Knowledge Distillation (KD)", "#2ca02c", "D", axes[1, 0]),
-        ("weight_averaging", "Weight Averaging", "#9467bd", "^", axes[1, 1]),
+        ("fine-tuning", "Fine-Tuning", "#0072B2", "o", axes[0, 0]),
+        ("maml", "MAML", "#CC79A7", "s", axes[0, 1]),
+        ("kd-erm", "Knowledge Distillation (KD)", "#E69F00", "D", axes[1, 0]),
+        ("weight_averaging", "Weight Averaging", "#009E73", "^", axes[1, 1]),
     ]
 
     all_x = df["joint_otdd"].values
@@ -259,11 +259,11 @@ def main():
     df.to_csv(args.out_csv, index=False)
     print(f"Saved combined CSV to: {args.out_csv}")
 
-    # Standalone plots
-    plot_single(df, "fine-tuning", "Fine-Tuning", "#1f77b4", "o", args.out_dir / "ft_convergence_vs_distance.png", args.dpi)
-    plot_single(df, "maml", "MAML", "#d62728", "s", args.out_dir / "maml_convergence_vs_distance.png", args.dpi)
-    plot_single(df, "kd-erm", "Knowledge Distillation (KD)", "#2ca02c", "D", args.out_dir / "kd_convergence_vs_distance.png", args.dpi)
-    plot_single(df, "weight_averaging", "Weight Averaging", "#9467bd", "^", args.out_dir / "weight_averaging_convergence_vs_distance.png", args.dpi)
+    # Standalone plots (Okabe-Ito colorblind-accessible palette)
+    plot_single(df, "fine-tuning", "Fine-Tuning", "#0072B2", "o", args.out_dir / "ft_convergence_vs_distance.png", args.dpi)
+    plot_single(df, "maml", "MAML", "#CC79A7", "s", args.out_dir / "maml_convergence_vs_distance.png", args.dpi)
+    plot_single(df, "kd-erm", "Knowledge Distillation (KD)", "#E69F00", "D", args.out_dir / "kd_convergence_vs_distance.png", args.dpi)
+    plot_single(df, "weight_averaging", "Weight Averaging", "#009E73", "^", args.out_dir / "weight_averaging_convergence_vs_distance.png", args.dpi)
 
     # 4-method comparison grid
     plot_quad(df, args.out_dir / "all_methods_convergence_vs_distance.png", args.dpi)

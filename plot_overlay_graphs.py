@@ -43,11 +43,12 @@ def plot_methods_overlaid(df: pd.DataFrame, out_path: Path, dpi: int = 250):
     """Overlays all 4 adaptation methods on a single plot: Distance vs Stop Step."""
     fig, ax = plt.subplots(figsize=(10.5, 7.5))
 
+    # Color-blind safe Okabe-Ito palette with redundant shape & line-style encoding
     configs = [
-        ("fine-tuning", "Fine-Tuning", "#1f77b4", "o", 0.65),
-        ("kd-erm", "Knowledge Distillation (KD)", "#2ca02c", "D", 0.65),
-        ("weight_averaging", "Weight Averaging", "#9467bd", "^", 0.65),
-        ("maml", "MAML", "#d62728", "s", 0.60),
+        ("fine-tuning", "Fine-Tuning", "#0072B2", "o", "-", 0.70),           # Blue
+        ("kd-erm", "Knowledge Distillation (KD)", "#E69F00", "D", "--", 0.70),# Orange
+        ("weight_averaging", "Weight Averaging", "#009E73", "^", "-.", 0.70), # Bluish Green / Teal
+        ("maml", "MAML", "#CC79A7", "s", ":", 0.65),                         # Reddish Purple
     ]
 
     all_x = df["joint_otdd"].values
@@ -55,7 +56,7 @@ def plot_methods_overlaid(df: pd.DataFrame, out_path: Path, dpi: int = 250):
 
     x_seq = np.linspace(all_x.min(), all_x.max(), 150)
 
-    for method_key, label, color, marker, alpha in configs:
+    for method_key, label, color, marker, linestyle, alpha in configs:
         sub = df[df["method"] == method_key].copy()
         x = sub["joint_otdd"].values
         y = sub["stop_step"].values
@@ -88,7 +89,8 @@ def plot_methods_overlaid(df: pd.DataFrame, out_path: Path, dpi: int = 250):
         ax.plot(
             x_seq, y_pred,
             color=color,
-            linewidth=2.5,
+            linestyle=linestyle,
+            linewidth=2.6,
             label=f"{label} (r = {r_val:.2f}, {p_str})",
             zorder=4,
         )
@@ -116,12 +118,13 @@ def plot_distance_metrics_overlaid(df: pd.DataFrame, out_path: Path, dpi: int = 
     """Overlays the various distance metrics against time to convergence."""
     fig, ax = plt.subplots(figsize=(10.5, 7.5))
 
+    # Color-blind safe Okabe-Ito palette with distinct markers and linestyles
     metric_configs = [
-        ("joint_otdd", "Joint OTDD", "#1f77b4", "o"),
-        ("mean_otdd", "Mean OTDD", "#ff7f0e", "s"),
-        ("min_otdd", "Min Source OTDD", "#2ca02c", "^"),
-        ("max_otdd", "Max Source OTDD", "#d62728", "v"),
-        ("harmonic_otdd", "Harmonic Mean OTDD", "#9467bd", "D"),
+        ("joint_otdd", "Joint OTDD", "#0072B2", "o", "-"),          # Blue
+        ("mean_otdd", "Mean OTDD", "#E69F00", "s", "--"),           # Orange
+        ("min_otdd", "Min Source OTDD", "#009E73", "^", "-."),      # Bluish Green
+        ("max_otdd", "Max Source OTDD", "#D55E00", "v", ":"),       # Vermilion
+        ("harmonic_otdd", "Harmonic Mean OTDD", "#CC79A7", "D", (0, (3, 1, 1, 1))), # Reddish Purple
     ]
 
     # For a clean representation across all pairs, aggregate stop_step across methods for each pair-target
@@ -136,10 +139,10 @@ def plot_distance_metrics_overlaid(df: pd.DataFrame, out_path: Path, dpi: int = 
 
     y = pair_avg["stop_step"].values
 
-    all_dists = np.concatenate([pair_avg[col].values for col, _, _, _ in metric_configs])
+    all_dists = np.concatenate([pair_avg[col].values for col, _, _, _, _ in metric_configs])
     d_min, d_max = all_dists.min(), all_dists.max()
 
-    for col, label, color, marker in metric_configs:
+    for col, label, color, marker, linestyle in metric_configs:
         x = pair_avg[col].values
 
         # Scatter
@@ -170,7 +173,8 @@ def plot_distance_metrics_overlaid(df: pd.DataFrame, out_path: Path, dpi: int = 
         ax.plot(
             x_seq, y_pred,
             color=color,
-            linewidth=2.2,
+            linestyle=linestyle,
+            linewidth=2.4,
             label=f"{label} (r = {r_val:.2f}, {p_str})",
             zorder=4,
         )
@@ -198,21 +202,22 @@ def plot_single_method_distance_metrics_overlaid(df: pd.DataFrame, method: str, 
     """Overlays the various distance metrics against time to convergence for a specific method."""
     fig, ax = plt.subplots(figsize=(10.5, 7.5))
 
+    # Color-blind safe Okabe-Ito palette with distinct markers and linestyles
     metric_configs = [
-        ("joint_otdd", "Joint OTDD", "#1f77b4", "o"),
-        ("mean_otdd", "Mean OTDD", "#ff7f0e", "s"),
-        ("min_otdd", "Min Source OTDD", "#2ca02c", "^"),
-        ("max_otdd", "Max Source OTDD", "#d62728", "v"),
-        ("harmonic_otdd", "Harmonic Mean OTDD", "#9467bd", "D"),
+        ("joint_otdd", "Joint OTDD", "#0072B2", "o", "-"),          # Blue
+        ("mean_otdd", "Mean OTDD", "#E69F00", "s", "--"),           # Orange
+        ("min_otdd", "Min Source OTDD", "#009E73", "^", "-."),      # Bluish Green
+        ("max_otdd", "Max Source OTDD", "#D55E00", "v", ":"),       # Vermilion
+        ("harmonic_otdd", "Harmonic Mean OTDD", "#CC79A7", "D", (0, (3, 1, 1, 1))), # Reddish Purple
     ]
 
     sub = df[df["method"] == method].copy()
     y = sub["stop_step"].values
 
-    all_dists = np.concatenate([sub[col].values for col, _, _, _ in metric_configs])
+    all_dists = np.concatenate([sub[col].values for col, _, _, _, _ in metric_configs])
     d_min, d_max = all_dists.min(), all_dists.max()
 
-    for col, label, color, marker in metric_configs:
+    for col, label, color, marker, linestyle in metric_configs:
         x = sub[col].values
 
         ax.scatter(
@@ -241,7 +246,8 @@ def plot_single_method_distance_metrics_overlaid(df: pd.DataFrame, method: str, 
         ax.plot(
             x_seq, y_pred,
             color=color,
-            linewidth=2.2,
+            linestyle=linestyle,
+            linewidth=2.4,
             label=f"{label} (r = {r_val:.2f}, {p_str})",
             zorder=4,
         )

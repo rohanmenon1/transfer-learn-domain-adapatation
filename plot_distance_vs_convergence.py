@@ -93,8 +93,8 @@ def plot_side_by_side(df: pd.DataFrame, out_path: Path, dpi: int = 250):
     fig, axes = plt.subplots(1, 2, figsize=(15, 6.5))
 
     configs = [
-        ("fine-tuning", "Fine-Tuning", "#1f77b4", "o", axes[0]),
-        ("maml", "MAML", "#d62728", "s", axes[1]),
+        ("fine-tuning", "Fine-Tuning", "#0072B2", "o", axes[0]),
+        ("maml", "MAML", "#CC79A7", "s", axes[1]),
     ]
 
     all_x = df["joint_otdd"].values
@@ -174,11 +174,11 @@ def main():
 
     # 1. Standalone Fine-Tuning
     ft_path = args.out_dir / "ft_convergence_vs_distance.png"
-    plot_single_method(df, "fine-tuning", "Fine-Tuning", "#1f77b4", "o", ft_path, args.dpi)
+    plot_single_method(df, "fine-tuning", "Fine-Tuning", "#0072B2", "o", ft_path, args.dpi)
 
     # 2. Standalone MAML
     maml_path = args.out_dir / "maml_convergence_vs_distance.png"
-    plot_single_method(df, "maml", "MAML", "#d62728", "s", maml_path, args.dpi)
+    plot_single_method(df, "maml", "MAML", "#CC79A7", "s", maml_path, args.dpi)
 
     # 3. Side-by-side 1x2 comparative figure
     sbs_path = args.out_dir / "ft_and_maml_convergence_vs_distance.png"
