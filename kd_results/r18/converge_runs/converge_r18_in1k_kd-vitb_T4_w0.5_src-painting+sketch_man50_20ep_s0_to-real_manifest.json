@@ -1,0 +1,89 @@
+{
+ "args": {
+  "init": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\models\\r18_in1k_kd-vitb_T4_w0.5_src-painting+sketch_man50_20ep_s0.pt",
+  "name": null,
+  "target": "real",
+  "per_class": 50,
+  "max_epochs": 10,
+  "patience": 2,
+  "eval_every": 100,
+  "seed": 0,
+  "manifest": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\kd\\shared_manifest.json"
+ },
+ "name": "r18_in1k_kd-vitb_T4_w0.5_src-painting+sketch_man50_20ep_s0",
+ "steps_per_epoch": 268,
+ "plateau": 68.7,
+ "converged_at": 400,
+ "curve": [
+  [
+   0,
+   51.8
+  ],
+  [
+   100,
+   58.85
+  ],
+  [
+   200,
+   62.0
+  ],
+  [
+   300,
+   63.9
+  ],
+  [
+   400,
+   65.6
+  ],
+  [
+   500,
+   65.8
+  ],
+  [
+   600,
+   65.45
+  ],
+  [
+   700,
+   66.45
+  ],
+  [
+   800,
+   68.7
+  ],
+  [
+   900,
+   67.2
+  ],
+  [
+   1000,
+   68.3
+  ],
+  [
+   1100,
+   68.25
+  ],
+  [
+   1200,
+   68.15
+  ],
+  [
+   1300,
+   68.55
+  ],
+  [
+   1400,
+   68.5
+  ]
+ ],
+ "protocol": "converge.py (fine-tuning branch): 50/class target train, 2000 test images, warm-up 100 then constant lr, eval every 100, stop when last 2 epochs gain < 0.5 pts or 10 epochs, converged_at = first step >= 95% of plateau",
+ "model": "torchvision resnet18",
+ "n_train": 17164,
+ "n_test": 2000,
+ "stopped_at": 1400,
+ "init_load": {
+  "loaded": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\models\\r18_in1k_kd-vitb_T4_w0.5_src-painting+sketch_man50_20ep_s0.pt",
+  "strict": true
+ },
+ "sec": 286
+}

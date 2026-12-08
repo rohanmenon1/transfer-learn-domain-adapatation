@@ -1,0 +1,117 @@
+{
+ "args": {
+  "init": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\models\\r18_in1k_kd-vitb_T4_w0.5_src-infograph+sketch_man50_20ep_s0.pt",
+  "name": null,
+  "target": "real",
+  "per_class": 50,
+  "max_epochs": 10,
+  "patience": 2,
+  "eval_every": 100,
+  "seed": 0,
+  "manifest": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\kd\\shared_manifest.json"
+ },
+ "name": "r18_in1k_kd-vitb_T4_w0.5_src-infograph+sketch_man50_20ep_s0",
+ "steps_per_epoch": 268,
+ "plateau": 68.15,
+ "converged_at": 800,
+ "curve": [
+  [
+   0,
+   46.55
+  ],
+  [
+   100,
+   54.8
+  ],
+  [
+   200,
+   59.25
+  ],
+  [
+   300,
+   61.25
+  ],
+  [
+   400,
+   62.7
+  ],
+  [
+   500,
+   64.7
+  ],
+  [
+   600,
+   64.2
+  ],
+  [
+   700,
+   63.55
+  ],
+  [
+   800,
+   66.0
+  ],
+  [
+   900,
+   64.85
+  ],
+  [
+   1000,
+   66.3
+  ],
+  [
+   1100,
+   66.8
+  ],
+  [
+   1200,
+   67.2
+  ],
+  [
+   1300,
+   66.05
+  ],
+  [
+   1400,
+   66.75
+  ],
+  [
+   1500,
+   67.7
+  ],
+  [
+   1600,
+   66.55
+  ],
+  [
+   1700,
+   67.05
+  ],
+  [
+   1800,
+   67.25
+  ],
+  [
+   1900,
+   66.6
+  ],
+  [
+   2000,
+   67.45
+  ],
+  [
+   2100,
+   68.15
+  ]
+ ],
+ "protocol": "converge.py (fine-tuning branch): 50/class target train, 2000 test images, warm-up 100 then constant lr, eval every 100, stop when last 2 epochs gain < 0.5 pts or 10 epochs, converged_at = first step >= 95% of plateau",
+ "model": "torchvision resnet18",
+ "n_train": 17164,
+ "n_test": 2000,
+ "stopped_at": 2100,
+ "init_load": {
+  "loaded": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\models\\r18_in1k_kd-vitb_T4_w0.5_src-infograph+sketch_man50_20ep_s0.pt",
+  "strict": true
+ },
+ "sec": 410
+}

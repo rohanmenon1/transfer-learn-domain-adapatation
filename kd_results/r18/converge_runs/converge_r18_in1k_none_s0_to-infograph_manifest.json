@@ -1,0 +1,104 @@
+{
+ "args": {
+  "init": "none",
+  "name": null,
+  "target": "infograph",
+  "per_class": 50,
+  "max_epochs": 10,
+  "patience": 2,
+  "eval_every": 100,
+  "seed": 0,
+  "manifest": "C:\\Users\\Total\\Downloads\\kd_domainnet\\transfer-learn-domain-adapatation\\kd\\shared_manifest.json"
+ },
+ "name": "r18_in1k_none_s0",
+ "steps_per_epoch": 230,
+ "plateau": 27.3,
+ "converged_at": 900,
+ "curve": [
+  [
+   0,
+   0.25
+  ],
+  [
+   100,
+   2.35
+  ],
+  [
+   200,
+   10.15
+  ],
+  [
+   300,
+   15.4
+  ],
+  [
+   400,
+   19.05
+  ],
+  [
+   500,
+   21.75
+  ],
+  [
+   600,
+   22.1
+  ],
+  [
+   700,
+   24.5
+  ],
+  [
+   800,
+   25.0
+  ],
+  [
+   900,
+   26.1
+  ],
+  [
+   1000,
+   26.25
+  ],
+  [
+   1100,
+   26.5
+  ],
+  [
+   1200,
+   26.1
+  ],
+  [
+   1300,
+   27.05
+  ],
+  [
+   1400,
+   25.65
+  ],
+  [
+   1500,
+   26.6
+  ],
+  [
+   1600,
+   26.85
+  ],
+  [
+   1700,
+   27.3
+  ],
+  [
+   1800,
+   27.0
+  ]
+ ],
+ "protocol": "converge.py (fine-tuning branch): 50/class target train, 2000 test images, warm-up 100 then constant lr, eval every 100, stop when last 2 epochs gain < 0.5 pts or 10 epochs, converged_at = first step >= 95% of plateau",
+ "model": "torchvision resnet18",
+ "n_train": 14732,
+ "n_test": 2000,
+ "stopped_at": 1800,
+ "init_load": {
+  "loaded": "ImageNet resnet18 + fresh head (models/resnet18_in1k_init_s0.pt)"
+ },
+ "sec": 489
+}
