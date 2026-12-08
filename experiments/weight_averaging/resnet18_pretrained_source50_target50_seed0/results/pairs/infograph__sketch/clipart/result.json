@@ -1,0 +1,146 @@
+{
+  "job": {
+    "version": "domainnet-shared-v1",
+    "identity": {
+      "sources": [
+        "infograph",
+        "sketch"
+      ],
+      "source_sha256": [
+        "9373ccb68beb144b4eaf0a9a8e7324264489fe1a575c2f4cfb00e2a073190e49",
+        "7d507dbf2ebf49c53b8fd109d137643a76d61074cb4a2624de86c0557f3d4868"
+      ],
+      "manifest_sha256": "bb4f055490231ce42342d18990fa8ec12b9972d09600c358507d1175c48e3aea",
+      "batchnorm_policy": "mean_float_parameters_and_running_stats_max_integer_batch_counter",
+      "target": "clipart",
+      "average_sha256": "a3bf0b7631f6a88de9dc4cfbed8c1dda66d4a2ff753aa3d3bdf79b3188fe58ea"
+    },
+    "settings": {
+      "batch_size": 64,
+      "image_size": 224,
+      "backbone_lr": 3e-05,
+      "head_lr": 0.001,
+      "weight_decay": 0.05,
+      "warmup_steps": 100,
+      "eval_every": 100,
+      "max_epochs": 10,
+      "patience_epochs": 2,
+      "min_gain_points": 0.5,
+      "relative_threshold": 0.95,
+      "precision": "float16",
+      "drop_last": true,
+      "amp_initial_scale": 1024.0
+    },
+    "seed": 0,
+    "source": false,
+    "device": "cuda",
+    "torch_version": "2.14.1+cu130",
+    "train_hash": "92a48c6d780fb2aae663310f67b4ad2b10ed234a6b27e59c3015444306f7e945",
+    "test_hash": "bb2b8c2e42db53619183e53b6059a8ee6985e656af978fc6e869cab55319725d"
+  },
+  "steps": 2200,
+  "steps_per_epoch": 248,
+  "n_train": 15911,
+  "n_test": 2000,
+  "elapsed_seconds": 1229.4131172900015,
+  "best_accuracy": 63.95,
+  "threshold_accuracy": 60.7525,
+  "converged_at": 1000,
+  "stopped_by": "plateau",
+  "plateau_confirmed": true,
+  "budget_censored": false,
+  "curve": [
+    [
+      0,
+      37.25
+    ],
+    [
+      100,
+      46.0
+    ],
+    [
+      200,
+      51.3
+    ],
+    [
+      300,
+      55.2
+    ],
+    [
+      400,
+      58.45
+    ],
+    [
+      500,
+      57.9
+    ],
+    [
+      600,
+      59.8
+    ],
+    [
+      700,
+      60.6
+    ],
+    [
+      800,
+      60.75
+    ],
+    [
+      900,
+      60.7
+    ],
+    [
+      1000,
+      62.35
+    ],
+    [
+      1100,
+      62.3
+    ],
+    [
+      1200,
+      61.15
+    ],
+    [
+      1300,
+      61.75
+    ],
+    [
+      1400,
+      63.15
+    ],
+    [
+      1500,
+      62.65
+    ],
+    [
+      1600,
+      63.05
+    ],
+    [
+      1700,
+      63.8
+    ],
+    [
+      1800,
+      62.75
+    ],
+    [
+      1900,
+      63.9
+    ],
+    [
+      2000,
+      62.25
+    ],
+    [
+      2100,
+      63.95
+    ],
+    [
+      2200,
+      63.0
+    ]
+  ]
+}

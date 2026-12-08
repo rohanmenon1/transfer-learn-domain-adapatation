@@ -1,0 +1,39 @@
+{
+  "version": "domainnet-shared-v1",
+  "identity": {
+    "sources": [
+      "quickdraw",
+      "sketch"
+    ],
+    "source_sha256": [
+      "b2ca8e6fe9b761eac8b0d7b2e5b6b76ca46b87e896f3ee1cd86bcd628bfb8294",
+      "7d507dbf2ebf49c53b8fd109d137643a76d61074cb4a2624de86c0557f3d4868"
+    ],
+    "manifest_sha256": "bb4f055490231ce42342d18990fa8ec12b9972d09600c358507d1175c48e3aea",
+    "batchnorm_policy": "mean_float_parameters_and_running_stats_max_integer_batch_counter",
+    "target": "real",
+    "average_sha256": "5896563698d9abbf4cfc9ab5a78a6c2bc19cd84b40a0360020f91e1d5e1cf03d"
+  },
+  "settings": {
+    "batch_size": 64,
+    "image_size": 224,
+    "backbone_lr": 3e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.05,
+    "warmup_steps": 100,
+    "eval_every": 100,
+    "max_epochs": 10,
+    "patience_epochs": 2,
+    "min_gain_points": 0.5,
+    "relative_threshold": 0.95,
+    "precision": "float16",
+    "drop_last": true,
+    "amp_initial_scale": 1024.0
+  },
+  "seed": 0,
+  "source": false,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "train_hash": "e69ce32565e11c88c0fd4030bfe1c79f07c792ea1fa795c88abc5cd60ccd59fd",
+  "test_hash": "23ad370f03494bd25d8f1d20a11102fe0d65b57217edc6a650abe1bd02fa7953"
+}

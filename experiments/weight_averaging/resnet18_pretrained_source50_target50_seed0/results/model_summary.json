@@ -1,0 +1,9 @@
+{
+  "model": "torchvision/resnet18",
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "backbone_parameters": 11176512,
+  "classifier_parameters": 176985,
+  "total_parameters": 11353497,
+  "initial_sha256": "2d4325abeb52c61e83ed4831b5abbe2a3152d22410e11eceb71c443aa035e0b7",
+  "batchnorm_policy": "mean_float_parameters_and_running_stats_max_integer_batch_counter"
+}

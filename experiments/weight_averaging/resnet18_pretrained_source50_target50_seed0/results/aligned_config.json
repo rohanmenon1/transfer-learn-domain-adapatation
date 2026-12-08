@@ -1,0 +1,29 @@
+{
+  "version": "domainnet-shared-v1",
+  "manifest_sha256": "bb4f055490231ce42342d18990fa8ec12b9972d09600c358507d1175c48e3aea",
+  "seed": 0,
+  "source_epochs": 10,
+  "settings": {
+    "batch_size": 64,
+    "image_size": 224,
+    "backbone_lr": 3e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.05,
+    "warmup_steps": 100,
+    "eval_every": 100,
+    "max_epochs": 10,
+    "patience_epochs": 2,
+    "min_gain_points": 0.5,
+    "relative_threshold": 0.95,
+    "precision": "float16",
+    "drop_last": true,
+    "amp_initial_scale": 1024.0
+  },
+  "model": "torchvision/resnet18",
+  "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "batchnorm_averaging": "mean_float_parameters_and_running_stats_max_integer_batch_counter",
+  "pooling": "avg",
+  "classes": 345,
+  "source_selection": "final_fixed_epoch_weights_without_test_selection"
+}
