@@ -45,7 +45,7 @@ def threshold(target, frac=THRESHOLD_FRAC):
 
 
 # ---------------------------------------------------------------- training recipe (same as finetune.py)
-STUDENT = "dinov3"
+STUDENT = "resnet10"
 PER_CLASS, SAMPLE_SEED, VIEW_SEED, BIG = 50, 0, 0, 10_000_000
 BATCH, EVAL_BATCH = 64, 256
 EXPERT_EPOCHS = 10   # single-domain training, as in finetune.py
@@ -162,7 +162,7 @@ def new_model(pretrained=True, name=None):
 
 
 def load_init(model, path):
-    """Loads any DINOv3 ViT-S state dict (plain, or nested under model/state_dict). Keys with a different shape
+    """Loads any checkpoint state dict (plain, or nested under model/state_dict). Keys with a different shape
     (e.g. another head) are skipped and keep their fresh init. Returns a short report."""
     sd = torch.load(path, map_location="cpu", weights_only=False)
     if isinstance(sd, dict):
@@ -178,7 +178,7 @@ def load_init(model, path):
     rep = {"loaded": len(sd), "missing": list(res.missing_keys), "skipped_shape": skipped,
            "unexpected": list(res.unexpected_keys)}
     if len(rep["missing"]) > 2:
-        raise RuntimeError(f"init {path} does not look like a DINOv3 ViT-S checkpoint: {rep['missing'][:5]}")
+        raise RuntimeError(f"init {path} does not look like a compatible checkpoint: {rep['missing'][:5]}")
     return rep
 
 

@@ -34,47 +34,48 @@ import kd_common as K
 from kd_common import DOMAINS
 from kd_losses import LOSSES
 
-VITB = "vit_base_patch16_dinov3.lvd1689m"
+TEACHER = "resnet18.a1_in1k"
+VITB = TEACHER  # backward compatibility alias
 
 
 # ---------------------------------------------------------------- names (match the result files)
 def expert_name(d, seed=0):
-    return f"expert_dinov3_{d}_s{seed}"
+    return f"expert_resnet10_{d}_s{seed}"
 
 
 def src_teacher_name(d, seed=0):
-    return f"teacher-vitb_dinov3_src-{d}_s{seed}"
+    return f"teacher-resnet18_resnet10_src-{d}_s{seed}"
 
 
 def src_student_name(d, seed=0):
-    return f"kd-kd-vitb_dinov3_src-{d}_s{seed}"
+    return f"kd-kd-resnet18_resnet10_src-{d}_s{seed}"
 
 
 def sweep_student_name(d, T, wkd, seed=0):
-    return f"kdsweep-vitb_dinov3_src-{d}_T{T:g}_w{wkd:g}_s{seed}"
+    return f"kdsweep-resnet18_resnet10_src-{d}_T{T:g}_w{wkd:g}_s{seed}"
 
 
 def pair_student_name(doms, T, wkd, seed=0):
     a, b = sorted(doms)
-    return f"kd-vitb_dinov3_src-{a}+{b}_T{T:g}_w{wkd:g}_s{seed}"
+    return f"kd-resnet18_resnet10_src-{a}+{b}_T{T:g}_w{wkd:g}_s{seed}"
 
 
 def all6_name(seed=0):
-    return f"erm_dinov3_all6_10ep_s{seed}"
+    return f"erm_resnet10_all6_10ep_s{seed}"
 
 
 def lodo_teacher_name(target, seed=0):
-    return f"teacher-vitb_dinov3_lodo-{target}_5k_s{seed}"
+    return f"teacher-resnet18_resnet10_lodo-{target}_5k_s{seed}"
 
 
 def lodo_student_name(method, teacher, target, seed=0):
     pre = "erm" if method == "erm" else f"kd-{method}-{teacher}"
-    return f"{pre}_dinov3_lodo-{target}_5k_s{seed}"
+    return f"{pre}_resnet10_lodo-{target}_5k_s{seed}"
 
 
 # ---------------------------------------------------------------- teachers
 def frozen_vitb(path):
-    tm = K.new_model(pretrained=False, name=VITB)
+    tm = K.new_model(pretrained=False, name=TEACHER)
     K.load_init(tm, path)
     tm.eval().requires_grad_(False)
 
@@ -251,7 +252,7 @@ def job_lodo_student(a):
     torch.manual_seed(a.seed)
     _, dom = K.train_items()
     teacher = None
-    if a.teacher == "vitb":
+    if a.teacher in ("vitb", "resnet18"):
         teacher = frozen_vitb(K.MODELS / f"{lodo_teacher_name(a.target)}.pt")
     elif a.teacher == "experts":
         teacher = source_experts_teacher(a.target, dom)
@@ -270,7 +271,7 @@ if __name__ == "__main__":
     p.add_argument("--domains", nargs=2, choices=DOMAINS, help="the two training domains (pair-student)")
     p.add_argument("--target", choices=DOMAINS, help="held-out domain (leave-one-out jobs)")
     p.add_argument("--method", default="erm", choices=list(LOSSES))
-    p.add_argument("--teacher", default="none", choices=["none", "vitb", "experts"])
+    p.add_argument("--teacher", default="none", choices=["none", "vitb", "resnet18", "experts"])
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--accum", type=int, default=1, help="gradient accumulation steps (ViT-B on 8 GB: 2)")
     p.add_argument("--T", type=float, default=1.0, help="KD temperature (src-student, pair-student)")

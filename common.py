@@ -37,6 +37,9 @@ BACKBONES = {
     "resnet50": "resnet50.tv_in1k",
     "resnet18": "resnet18.a1_in1k",
     "resnet-18": "resnet18.a1_in1k",
+    "resnet10": "resnet10t",
+    "resnet10t": "resnet10t",
+    "resnet-10": "resnet10t",
 }
 
 BICUBIC = T.InterpolationMode.BICUBIC
@@ -57,6 +60,19 @@ def backbone(name, num_classes=0, pretrained=True):
     return timm.create_model(BACKBONES[name], pretrained=pretrained, num_classes=num_classes).cuda()
 
 
+_PARQUET_FILES = {}
+
+
+def get_parquet_files(split):
+    if split not in _PARQUET_FILES:
+        try:
+            d = snapshot_download(HF_REPO, repo_type="dataset", allow_patterns=f"data/{split}-*", local_files_only=True)
+        except Exception:
+            d = snapshot_download(HF_REPO, repo_type="dataset", allow_patterns=f"data/{split}-*")
+        _PARQUET_FILES[split] = sorted(str(f) for f in Path(d).glob(f"data/{split}-*.parquet"))
+    return _PARQUET_FILES[split]
+
+
 class DomainNet(Dataset):
     def __init__(self, domain, split, train=False, per_class=0, limit=0, seed=0):
         txt_path = ROOT / f"{domain}_{split}.txt"
@@ -72,7 +88,7 @@ class DomainNet(Dataset):
             if limit:
                 items = random.Random(seed).sample(items, limit)
         else:
-            files = sorted(str(f) for f in Path(snapshot_download(HF_REPO, repo_type="dataset", allow_patterns=f"data/{split}-*")).glob(f"data/{split}-*.parquet"))
+            files = get_parquet_files(split)
             table = pq.read_table(files, columns=["image", "label"], filters=[("domain", "=", DOMAINS.index(domain))])
             labels = table["label"].to_pylist()
             idx = list(range(len(labels)))

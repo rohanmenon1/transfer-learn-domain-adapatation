@@ -111,7 +111,7 @@ def linear_probe_head(model, items, l2=1e-4):
 def run_seed(a, seed, X, Y):
     torch.manual_seed(seed)
     model = K.new_model()
-    rep = K.load_init(model, a.init) if a.init != "dinov3" else {"loaded": "dinov3 pretrained only"}
+    rep = K.load_init(model, a.init) if a.init not in ("dinov3", "resnet10", "resnet18", "none") else {"loaded": f"{K.STUDENT} pretrained only"}
     sh = shots(a.target, a.k, seed)
     if a.lpft:
         rep["lpft_train_acc"] = linear_probe_head(model, sh)
@@ -143,7 +143,7 @@ def run_seed(a, seed, X, Y):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--init", required=True, help="checkpoint path, or 'dinov3' for the pretrained backbone only")
+    p.add_argument("--init", required=True, help="checkpoint path, or 'resnet10'/'dinov3' for the pretrained backbone only")
     p.add_argument("--name", help="label used in the output file name (default: checkpoint stem)")
     p.add_argument("--target", required=True, choices=K.DOMAINS)
     p.add_argument("--k", type=int, default=10)
@@ -153,7 +153,7 @@ def main():
     p.add_argument("--lpft", action="store_true", help="fit the linear head on the shots first (LP-FT, Kumar et al. 2022)")
     p.add_argument("--tag", default="v2", help="suffix of the output file name")
     a = p.parse_args()
-    name = a.name or (Path(a.init).stem if a.init != "dinov3" else "dinov3")
+    name = a.name or (Path(a.init).stem if a.init not in ("dinov3", "resnet10", "resnet18", "none") else K.STUDENT)
     out = K.RESULTS / f"adapt_{name}_to-{a.target}_k{a.k}{'_' + a.tag if a.tag else ''}.json"
     res = K.load_json(out, {}) or {}
     if res.get("complete"):

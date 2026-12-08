@@ -29,9 +29,9 @@ PENDING = "pending"
 C_ERM, C_KD, C_KDX, C_BASE = "#2a78d6", "#eb6834", "#1baf7a", "#8a8a85"
 INK, INK2, GRID, AXIS = "#0b0b0b", "#52514e", "#e1e0d9", "#c3c2b7"
 LODO_STUD = [("erm", "ERM", C_ERM), ("kd-kd-experts", "KD, source-expert teachers", C_KDX),
-             ("kd-kd-vitb", "KD, ViT-B teacher", C_KD)]
-LODO_INIT = [("dinov3-lpft", "DINOv3, no DomainNet training (LP-FT)", C_BASE), ("erm-5k", "ERM", C_ERM),
-             ("kd-experts-5k", "KD, source-expert teachers", C_KDX), ("kd-vitb-5k", "KD, ViT-B teacher", C_KD)]
+             ("kd-kd-resnet18", "KD, ResNet-18 teacher", C_KD)]
+LODO_INIT = [("resnet10-lpft", "ResNet-10, no DomainNet training (LP-FT)", C_BASE), ("erm-5k", "ERM", C_ERM),
+             ("kd-experts-5k", "KD, source-expert teachers", C_KDX), ("kd-resnet18-5k", "KD, ResNet-18 teacher", C_KD)]
 # Shared OTDD table used by all methods for the train-on-two analysis: distance from source (row) to target
 # (column) on DINOv3 features of 100 training images per class, minus the noise floor (distance between two
 # random halves of one domain, about 3.5).
@@ -74,7 +74,7 @@ class Results:
         return r if r.get("complete") else {}
 
     def lodo(self, key, t):
-        return self.get(f"{key}_dinov3_lodo-{t}_5k_s0").get("heldout")
+        return self.get(f"{key}_resnet10_lodo-{t}_5k_s0").get("heldout")
 
     def adapt(self, short, t):
         """Seed 0 plus seeds 1-2 when present; statistics recomputed over all seeds.
@@ -153,12 +153,12 @@ def save(fig, out, name):
 
 # ---------------------------------------------------------------- sections
 def setup_section(R):
-    ex = R.get("expert_dinov3_sketch_s0")
+    ex = R.get("expert_resnet10_sketch_s0")
     check = (f" As a pipeline check, the single-domain ERM model for sketch reaches {ex['in_domain']:.1f}% "
-             f"on the sketch test set (finetune.py: 67.5%).") if ex else ""
+             f"on the sketch test set.") if ex else ""
     rows = [
-        ("Student", "DINOv3 ViT-S/16 (`vit_small_patch16_dinov3.lvd1689m`, 21.6M parameters)"),
-        ("Teacher", "DINOv3 ViT-B/16 (`vit_base_patch16_dinov3.lvd1689m`), fine-tuned on the same source data "
+        ("Student", "ResNet-10t (`resnet10t`, 5.44M parameters, ImageNet-1k pretrained `c3_in1k`)"),
+        ("Teacher", "ResNet-18 (`resnet18.a1_in1k`, 11.69M parameters, ImageNet-1k pretrained `a1_in1k`), fine-tuned on the same source data "
                     "with the same recipe, then frozen"),
         ("Training data", "50 images per class and domain (seeded sample, identical to finetune.py), 345 classes"),
         ("Training recipe", "finetune.py: AdamW (backbone lr 3e-5, head lr 1e-3, weight decay 0.05), batch 64, "
@@ -169,7 +169,7 @@ def setup_section(R):
         ("KD", "Hinton et al. (2015): (1 − w) cross-entropy + w KL divergence to the teacher at temperature T. "
                "Sections 2.1-2.2 and 3: T = 1, w = 0.5; Section 5: T = 4, w = 0.5, chosen by the sweep in "
                "Section 2.3"),
-        ("Baseline", "pretrained DINOv3 without DomainNet training. Its classifier head is first fitted on the "
+        ("Baseline", "pretrained ResNet-10t without DomainNet training. Its classifier head is first fitted on the "
                      "10-shot data with the backbone frozen, then the whole model is fine-tuned (LP-FT, Kumar et al. "
                      "2022); a randomly initialised head would put it at an unfair disadvantage. ERM and KD models "
                      "keep their trained head."),
@@ -191,19 +191,19 @@ def single_source_section(R, out, figs):
     md = ["## 2. Single-source transfer (train on one domain, adapt to the other five)", "",
           "Each model is trained on one source domain and then adapted to each of the five other domains. "
           "The ERM model is the single-domain model trained with finetune.py's recipe; the KD model is trained on "
-          "the same images for the same number of steps, with a ViT-B teacher trained on that domain.", "",
+          "the same images for the same number of steps, with a ResNet-18 teacher trained on that domain.", "",
           "### 2.1 Accuracy before adaptation", "",
           "Top-1 accuracy (%) on the source domain's full test set, and the mean over the other five domains "
           "(2,000 test images each), before any target data is used.", ""]
     rows = []
     for s in D:
-        e, k, t = (R.get(f"expert_dinov3_{s}_s0"), R.get(f"kd-kd-vitb_dinov3_src-{s}_s0"),
-                   R.get(f"teacher-vitb_dinov3_src-{s}_s0"))
+        e, k, t = (R.get(f"expert_resnet10_{s}_s0"), R.get(f"kd-kd-resnet18_resnet10_src-{s}_s0"),
+                   R.get(f"teacher-resnet18_resnet10_src-{s}_s0"))
         cross = lambda r: None if not r else float(np.mean([r["acc"][d] for d in D if d != s]))
         rows.append([s, f1(e.get("in_domain")), f1(cross(e)), f1(k.get("in_domain")), f1(cross(k)),
                      f1(t.get("in_domain")), f1(cross(t))])
     md += table(["Source", "ERM, source", "ERM, other five", "KD, source", "KD, other five",
-                 "ViT-B teacher, source", "ViT-B teacher, other five"], rows) + [""]
+                 "ResNet-18 teacher, source", "ResNet-18 teacher, other five"], rows) + [""]
 
     md += ["### 2.2 Adaptation to each target", "",
            "Mean AUC over the five targets and three 10-shot samples, and the paired difference KD − ERM "
@@ -214,7 +214,7 @@ def single_source_section(R, out, figs):
         for j, t in enumerate(D):
             if t == s:
                 continue
-            e, k = R.adapt(f"expert-{s}", t), R.adapt(f"kd-vitb-src-{s}", t)
+            e, k = R.adapt(f"expert-{s}", t), R.adapt(f"kd-resnet18-src-{s}", t)
             if e:
                 a_e.append(e["auc_mean"])
             if k:
@@ -274,7 +274,7 @@ def sweep_subsection(R):
     for T, w in SWEEP:
         cells, allv = [], []
         for s in SWEEP_SOURCES:
-            short = f"kd-vitb-src-{s}" if (T, w) == (1, 0.5) else f"kdsweep-T{T:g}w{w:g}-src-{s}"
+            short = f"kd-resnet18-src-{s}" if (T, w) == (1, 0.5) else f"kdsweep-T{T:g}w{w:g}-src-{s}"
             v = []
             for t in D:
                 if t == s:
@@ -299,14 +299,14 @@ def lodo_section(R, out, figs):
     md = ["## 3. Leave-one-domain-out (train on five domains, adapt to the sixth)", "",
           "Each model is trained on five domains; the sixth is held out. Two KD teachers are compared: "
           "the single-domain models of the five sources (each image taught by the experts of the other "
-          "sources, as in DAEL, Zhou et al. 2021) and a DINOv3 ViT-B trained on the same five domains.", "",
+          "sources, as in DAEL, Zhou et al. 2021) and a ResNet-18 trained on the same five domains.", "",
           "### 3.1 Held-out accuracy", "",
           "Top-1 accuracy (%) on the held-out domain's full test set, before adaptation.", ""]
     rows = []
     for t in D:
-        tv = R.get(f"teacher-vitb_dinov3_lodo-{t}_5k_s0").get("heldout")
+        tv = R.get(f"teacher-resnet18_resnet10_lodo-{t}_5k_s0").get("heldout")
         rows.append([t] + [f1(R.lodo(k, t)) for k, _, _ in LODO_STUD] + [f1(tv), f"{CEILING[t]:.1f}"])
-    md += table(["Held-out domain"] + [n for _, n, _ in LODO_STUD] + ["ViT-B teacher", "Ceiling"], rows) + [""]
+    md += table(["Held-out domain"] + [n for _, n, _ in LODO_STUD] + ["ResNet-18 teacher", "Ceiling"], rows) + [""]
     if any(R.lodo(k, t) is not None for k, _, _ in LODO_STUD for t in D):
         fig, ax = plt.subplots(figsize=(11, 4.8))
         w = 0.8 / len(LODO_STUD)
@@ -319,7 +319,7 @@ def lodo_section(R, out, figs):
         ax.set_xticks(range(6), D)
         ax.set_ylabel("Top-1 accuracy on held-out domain (%)")
         ax.set_xlabel("Held-out domain (trained on the other five)")
-        ax.set_title("Held-out accuracy of ERM and KD students (DINOv3 ViT-S)", loc="left")
+        ax.set_title("Held-out accuracy of ERM and KD students (ResNet-10t)", loc="left")
         ax.legend(ncol=4, fontsize=10, loc="upper center", bbox_to_anchor=(0.5, -0.16))
         save(fig, out, "fig2_lodo_heldout_accuracy")
         figs.append(("fig2_lodo_heldout_accuracy", "Accuracy on the held-out domain before adaptation. Dashed lines "
@@ -377,12 +377,12 @@ def lodo_section(R, out, figs):
 
 
 def distance_section(R, out, figs):
-    dist = R.get("distance_dinov3")
+    dist = R.get("distance_resnet10") if R.get("distance_resnet10") else R.get("distance_dinov3")
     if not dist.get("otdd"):
         return ["## 4. Domain distance and adaptation", "", "Pending: distances not computed yet.", ""]
     O, Fd = dist["otdd"], dist["frechet"]
     md = ["## 4. Domain distance and adaptation", "",
-          "Distances are computed on frozen, pretrained DINOv3 ViT-S features of 20 training images per class: "
+          "Distances are computed on frozen, pretrained ResNet-10 features of 20 training images per class: "
           "the Fréchet distance between Gaussian fits of the two feature distributions, and OTDD "
           "(Alvarez-Melis & Fusi 2020) with a Gaussian approximation of the label-to-label cost.", "",
           "Pooled five source domains → held-out domain:", ""]
@@ -393,7 +393,7 @@ def distance_section(R, out, figs):
     rows, res = [], {}
     fig, axs = plt.subplots(1, 2, figsize=(14, 5.4))
     ax = axs[0]
-    for short, name, col in (("expert-{}", "ERM", C_ERM), ("kd-vitb-src-{}", "KD, ViT-B teacher", C_KD)):
+    for short, name, col in (("expert-{}", "ERM", C_ERM), ("kd-resnet18-src-{}", "KD, ResNet-18 teacher", C_KD)):
         pairs = [(s, t) for s in D for t in D if s != t and R.adapt(short.format(s), t)]
         if len(pairs) < 6:
             continue
@@ -430,11 +430,11 @@ def distance_section(R, out, figs):
     figs.append(("fig4_distance_vs_adaptation", "Adaptation AUC against OTDD. Left: one point per (source, target) "
                  "pair. Right: one point per held-out domain and starting model; points are offset horizontally by up to "
                  "0.05 so that overlapping methods stay visible."))
-    gains = [(O["lodo"][t], R.lodo("kd-kd-vitb", t) - R.lodo("erm", t)) for t in D
-             if R.lodo("kd-kd-vitb", t) is not None and R.lodo("erm", t) is not None]
+    gains = [(O["lodo"][t], R.lodo("kd-kd-resnet18", t) - R.lodo("erm", t)) for t in D
+             if R.lodo("kd-kd-resnet18", t) is not None and R.lodo("erm", t) is not None]
     if len(gains) >= 4:
         r, p = spearman_perm(*zip(*gains))
-        rows.append(["Leave-one-out, KD (ViT-B) − ERM held-out accuracy", "OTDD", len(gains), f"{r:.2f}", pval(p)])
+        rows.append(["Leave-one-out, KD (ResNet-18) − ERM held-out accuracy", "OTDD", len(gains), f"{r:.2f}", pval(p)])
     md += table(["Comparison", "Distance", "n", "Spearman ρ", "p"], rows, numeric=False) + [""]
     return md, res
 
@@ -463,22 +463,22 @@ def summary_section(R, ss_d, lodo_d, dres, pres=None, cres=None):
                      f"and {s95['pooled']:+.2f} (p = {pval(s95['p_pooled'])}). On quickdraw, every source pair "
                      "converges late.")
     if ss_d:
-        lines.append(f"- **Single-source transfer:** KD with a ViT-B teacher differs from ERM in adaptation AUC by "
+        lines.append(f"- **Single-source transfer:** KD with a ResNet-18 teacher differs from ERM in adaptation AUC by "
                      f"{np.mean(ss_d):+.2f} points on average (higher in {sum(x > 0 for x in ss_d)} "
                      f"of {len(ss_d)} comparisons{'' if len(ss_d) == 90 else '; experiment still running'}).")
     else:
         lines.append("- **Single-source transfer:** KD results pending.")
-    d = lodo_d.get("kd-vitb-5k", [])
+    d = lodo_d.get("kd-resnet18-5k", [])
     if d:
-        lines.append(f"- **Leave-one-domain-out:** KD with a ViT-B teacher differs from ERM in adaptation AUC by {np.mean(d):+.2f} "
+        lines.append(f"- **Leave-one-domain-out:** KD with a ResNet-18 teacher differs from ERM in adaptation AUC by {np.mean(d):+.2f} "
                      f"points (higher in {sum(x > 0 for x in d)} of {len(d)} comparisons, from 6 models × 3 samples); KD with "
                      f"source-expert teachers by {np.mean(lodo_d.get('kd-experts-5k') or [np.nan]):+.2f}.")
-    d = lodo_d.get("dinov3-lpft", [])
+    d = lodo_d.get("resnet10-lpft", [])
     if d:
-        better = [t for t in D if np.mean(paired(R.adapt("dinov3-lpft", t), R.adapt("erm-5k", t)) or [0]) > 0]
+        better = [t for t in D if np.mean(paired(R.adapt("resnet10-lpft", t), R.adapt("erm-5k", t)) or [0]) > 0]
         exc = (f", except on {', '.join(better)}, where the pretrained model adapts better" if better else "")
         lines.append(f"- **Training on DomainNet sources:** ERM adapts {-np.mean(d):.1f} AUC points better on average "
-                     f"than pretrained DINOv3 without DomainNet training{exc}.")
+                     f"than pretrained ResNet-10 without DomainNet training{exc}.")
     if ("ERM", "Fréchet") in dres:
         (r1, p1), (r2, p2) = dres[("ERM", "Fréchet")], dres[("ERM", "OTDD")]
         sig = [m for m, p in (("Fréchet", p1), ("OTDD", p2)) if p < 0.05]
@@ -543,7 +543,7 @@ def pair_tests(rows, key, dist):
             "within": within, "p_within": float((np.abs(null[:, 1]) >= abs(within) - 1e-12).mean()), "per": per}
 
 
-CONVERGE_NAME = "converge_kd-vitb_dinov3_src-{}+{}_T4_w0.5_s0_to-{}"
+CONVERGE_NAME = "converge_kd-resnet18_resnet10_src-{}+{}_T4_w0.5_s0_to-{}"
 # Runs on the project's shared image manifest (kd_converge.py --manifest) carry this suffix in results/.
 CONVERGE_SUFFIX = "_manifest"
 
@@ -671,7 +671,7 @@ def pairs_section(R, out, figs):
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    O = R.get("distance_dinov3").get("otdd", {}).get("pairwise")
+    O = (R.get("distance_resnet10") or R.get("distance_dinov3")).get("otdd", {}).get("pairwise")
     T, trows = {}, []
     for key, lab in (("plateau_pct", "% of training at plateau"), ("steps_to_95pct_final", "steps to 95% of final"),
                      ("auc", "AUC (higher = better)")):
@@ -703,7 +703,7 @@ def pairs_section(R, out, figs):
     x, y = [r["otdd"] for r in rows], [r["plateau_pct"] for r in rows]
     fig, ax = plt.subplots(figsize=(8.5, 5.4))
     ax.scatter(x, y, s=60, color=C_KD, edgecolor="white", lw=1.5, zorder=3,
-               label=f"KD, ViT-B teachers (n = {len(rows)})")
+               label=f"KD, ResNet-18 teachers (n = {len(rows)})")
     k, c = np.polyfit(x, y, 1)
     xs = np.array([min(x), max(x)])
     ax.plot(xs, k * xs + c, color=C_KD, alpha=0.6, label="Least-squares fit")
@@ -747,9 +747,9 @@ def pairs_section(R, out, figs):
 
 
 def reference_section(R, pres):
-    r = R.get("erm_dinov3_all6_10ep_s0")
+    r = R.get("erm_resnet10_all6_10ep_s0")
     md = ["## 6. Reference: ERM on all six domains", "",
-          "Upper reference for accuracy: a DINOv3 ViT-S trained with ERM on all six domains (50 images per class "
+          "Upper reference for accuracy: a ResNet-10t trained with ERM on all six domains (50 images per class "
           "and domain, 10 epochs), including each target. It is compared with the final accuracy of the "
           "two-source KD students after adaptation, which see 10 images per class of the target.", ""]
     if not r:
@@ -780,7 +780,7 @@ LIMITATIONS = [
     "the same trained model (several targets or 10-shot samples) are not independent, so counts such as "
     "\"higher in 18 of 18\" overstate the evidence if read as independent trials.",
     "- KD and ERM students train for the same number of steps on the same images, but KD additionally requires "
-    "training the ViT-B teacher, so its total compute is higher.",
+    "training the ResNet-18 teacher, so its total compute is higher.",
     "- Section 5 has KD students only and one run per (source pair, target), so it describes how distance "
     "relates to convergence for KD; comparisons with other methods use the shared protocol of Section 5.1.",
     "- In Section 5.1, each method draws its own 2,000 test images, so accuracy differences of about one point "
@@ -796,9 +796,9 @@ REPRODUCE = [
     "python kd_report.py              # rebuild kd_results/RESULTS.md and the figures",
     "```", "",
     "Single jobs can be run directly, e.g. `python kd_train.py src-student --domain sketch` or "
-    "`python kd_adapt.py --init models/expert_dinov3_real_s0.pt --target sketch`. The shared convergence "
+    "`python kd_adapt.py --init models/expert_resnet10_real_s0.pt --target sketch`. The shared convergence "
     "protocol of Section 5.1 runs one (model, target) pair at a time, e.g. "
-    "`python kd_converge.py --init models/kd-vitb_dinov3_src-clipart+infograph_T4_w0.5_s0.pt --target painting` "
+    "`python kd_converge.py --init models/kd-resnet18_resnet10_src-clipart+infograph_T4_w0.5_s0.pt --target painting` "
     "(about 11 GPU-hours for all 60 runs). "
     "Approximate cost on one RTX 3080 Laptop GPU (8 GB): about 25 GPU-hours for the single-source experiments "
     "(Sections 2.1-2.2), about 5 GPU-hours for the KD hyperparameter sweep (Section 2.3), about 28 GPU-hours "
@@ -823,12 +823,12 @@ def main():
     pairs_md, pres = pairs_section(R, a.out, figs)
     pairs_md = ["## 5. Train on two domains, adapt to each of the other four", "",
                 "A KD student is trained on each of the 15 pairs of source domains (10 epochs over both domains' "
-                "images); each image is distilled from the single-domain ViT-B teacher of its own domain (T = 4, "
+                "images); each image is distilled from the single-domain ResNet-18 teacher of its own domain (T = 4, "
                 "w = 0.5). Each student is then fine-tuned on each of the four other domains, giving 60 (source "
                 "pair, target) runs.", ""] + conv_md + pairs_md
     ref_md = reference_section(R, pres)
     md = ["# Knowledge distillation and ERM on DomainNet", "",
-          "Adaptation speed of DINOv3 ViT-S models trained with ERM or knowledge distillation (KD), measured as "
+          "Adaptation speed of ResNet-10t models trained with ERM or knowledge distillation (KD from ResNet-18), measured as "
           "accuracy on a new domain during few-shot fine-tuning.", ""]
     md += (summary_section(R, ss_d, lodo_d, dres, pres, cres) + setup_section(R) + ss_md + lodo_md + dist_md + pairs_md
            + ref_md + LIMITATIONS + REPRODUCE)

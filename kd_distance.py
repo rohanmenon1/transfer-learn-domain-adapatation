@@ -21,10 +21,8 @@ from scipy import linalg
 import kd_common as K
 from kd_common import DOMAINS
 
-PER_CLASS = 20
-
-
-N_OT = 2000
+PER_CLASS = 2 if K.SMOKE else 20
+N_OT = 100 if K.SMOKE else 2000
 
 
 def otdd(fa, ya, fb, yb, seed=0):
@@ -100,8 +98,8 @@ def main():
         o_lodo[t] = round(otdd(np.concatenate([feats[d][0] for d in src]), np.concatenate([feats[d][1] for d in src]),
                                *feats[t]), 2)
     K.log(f"lodo OTDD: {o_lodo}")
-    K.save_json(K.RESULTS / "distance_dinov3.json", {
-        "kind": "distance", "features": "DINOv3 ViT-S pretrained (384-d), 20 imgs/class of each train sample",
+    K.save_json(K.RESULTS / f"distance_{K.STUDENT}.json", {
+        "kind": "distance", "features": f"{K.STUDENT} pretrained (512-d), 20 imgs/class of each train sample",
         "frechet": {"pairwise": pair, "lodo": lodo}, "otdd": {"pairwise": o_pair, "lodo": o_lodo, "n_points": N_OT},
         "per_class": PER_CLASS, "sec": round(time.time() - t0), "complete": True})
 

@@ -26,7 +26,7 @@ TARGETS = ["sketch", "quickdraw", "painting", "infograph", "clipart", "real"]
 # expected minutes per job kind on an RTX 3080 Laptop GPU (8 GB); rescaled by measured times at run time
 EST = {"distance": 5, "expert": 25, "src-teacher": 30, "src-student": 20, "pair-student": 38, "all6-erm": 120,
        "lodo-teacher": 60, "lodo-student": 45, "adapt": 6, "adapt12": 11}
-TEACHER_ACCUM = 2  # ViT-B teacher: batch 64 as 2 x 32 to fit in 8 GB
+TEACHER_ACCUM = 1  # ResNet-18 fits easily in memory
 MAX_ATTEMPTS = 3   # transient out-of-memory errors usually succeed on a retry
 SWEEP_SOURCES = ["clipart", "sketch"]
 SWEEP_CONFIGS = [(2.0, 0.5), (4.0, 0.5), (2.0, 0.9), (4.0, 0.9)]  # (temperature, KD weight)
@@ -53,44 +53,44 @@ def jobs_list(smoke, res_dir, models_dir):
                 f"adapt_{short}_to-{t}_k10_v2_s12.json", needs, script="kd_adapt.py")
 
     def lodo_student(method, teacher, t, needs):
-        n = f"{'erm' if method == 'erm' else f'kd-{method}-{teacher}'}_dinov3_lodo-{t}_5k_s0"
+        n = f"{'erm' if method == 'erm' else f'kd-{method}-{teacher}'}_resnet10_lodo-{t}_5k_s0"
         add(n, "lodo-student", ["--method", method, "--teacher", teacher, "--target", t], n + ".json", needs)
         return n
 
     ck = lambda n: str(models_dir / f"{n}.pt")
     # 1. domain distances and single-domain ERM models (finetune.py recipe)
-    add("distance_dinov3", "distance", [], "distance_dinov3.json", script="kd_distance.py")
+    add("distance_resnet10", "distance", [], "distance_resnet10.json", script="kd_distance.py")
     for d in DOMAINS:
-        add(f"expert_dinov3_{d}_s0", "expert", ["--domain", d], f"expert_dinov3_{d}_s0.json")
-    # 2. train on one domain, adapt to each of the other five: ERM and KD (ViT-B teacher)
+        add(f"expert_resnet10_{d}_s0", "expert", ["--domain", d], f"expert_resnet10_{d}_s0.json")
+    # 2. train on one domain, adapt to each of the other five: ERM and KD (ResNet-18 teacher)
     for s_ in sources:
-        tn, sn = f"teacher-vitb_dinov3_src-{s_}_s0", f"kd-kd-vitb_dinov3_src-{s_}_s0"
+        tn, sn = f"teacher-resnet18_resnet10_src-{s_}_s0", f"kd-kd-resnet18_resnet10_src-{s_}_s0"
         add(tn, "src-teacher", ["--domain", s_, "--accum", str(TEACHER_ACCUM)], tn + ".json")
         add(sn, "src-student", ["--domain", s_], sn + ".json", [tn])
     for s_ in sources:
-        ex, sn = f"expert_dinov3_{s_}_s0", f"kd-kd-vitb_dinov3_src-{s_}_s0"
+        ex, sn = f"expert_resnet10_{s_}_s0", f"kd-kd-resnet18_resnet10_src-{s_}_s0"
         for t in DOMAINS:
             if t != s_:
                 adapt(f"expert-{s_}", ck(ex), t, [ex])
-                adapt(f"kd-vitb-src-{s_}", ck(sn), t, [sn])
-    # 3. baseline without DomainNet training: pretrained DINOv3, linear probe then fine-tune (LP-FT)
+                adapt(f"kd-resnet18-src-{s_}", ck(sn), t, [sn])
+    # 3. baseline without DomainNet training: pretrained ResNet-10, linear probe then fine-tune (LP-FT)
     for t in targets:
-        adapt("dinov3-lpft", "dinov3", t, [], lpft=True)
+        adapt("resnet10-lpft", "resnet10", t, [], lpft=True)
     # 4. leave one domain out (train on the other five)
     for t in targets:
         erm = lodo_student("erm", "none", t, [])
         adapt("erm-5k", ck(erm), t, [erm])
-        n = lodo_student("kd", "experts", t, [f"expert_dinov3_{d}_s0" for d in DOMAINS if d != t])
+        n = lodo_student("kd", "experts", t, [f"expert_resnet10_{d}_s0" for d in DOMAINS if d != t])
         adapt("kd-experts-5k", ck(n), t, [n])
-        tn = f"teacher-vitb_dinov3_lodo-{t}_5k_s0"
+        tn = f"teacher-resnet18_resnet10_lodo-{t}_5k_s0"
         add(tn, "lodo-teacher", ["--target", t, "--accum", str(TEACHER_ACCUM)], tn + ".json")
-        n = lodo_student("kd", "vitb", t, [tn])
-        adapt("kd-vitb-5k", ck(n), t, [n])
+        n = lodo_student("kd", "resnet18", t, [tn])
+        adapt("kd-resnet18-5k", ck(n), t, [n])
     # 5. KD hyperparameter sweep: temperature x KD weight, two source domains, adaptation seed 0
     for s_ in (["sketch"] if smoke else SWEEP_SOURCES):
-        tn = f"teacher-vitb_dinov3_src-{s_}_s0"
+        tn = f"teacher-resnet18_resnet10_src-{s_}_s0"
         for T, w in SWEEP_CONFIGS:
-            sn = f"kdsweep-vitb_dinov3_src-{s_}_T{T:g}_w{w:g}_s0"
+            sn = f"kdsweep-resnet18_resnet10_src-{s_}_T{T:g}_w{w:g}_s0"
             add(sn, "src-student", ["--domain", s_, "--T", str(T), "--wkd", str(w)], sn + ".json", [tn])
             for t in DOMAINS:
                 if t != s_:
@@ -99,14 +99,14 @@ def jobs_list(smoke, res_dir, models_dir):
     T, w = PAIR_CONFIG
     pairs = [("clipart", "sketch")] if smoke else list(itertools.combinations(DOMAINS, 2))
     for a_, b_ in pairs:
-        sn = f"kd-vitb_dinov3_src-{a_}+{b_}_T{T:g}_w{w:g}_s0"
+        sn = f"kd-resnet18_resnet10_src-{a_}+{b_}_T{T:g}_w{w:g}_s0"
         add(sn, "pair-student", ["--domains", a_, b_, "--T", str(T), "--wkd", str(w)], sn + ".json",
-            [f"teacher-vitb_dinov3_src-{a_}_s0", f"teacher-vitb_dinov3_src-{b_}_s0"])
+            [f"teacher-resnet18_resnet10_src-{a_}_s0", f"teacher-resnet18_resnet10_src-{b_}_s0"])
         for t in DOMAINS:
             if t not in (a_, b_):
                 adapt(f"kd2-T{T:g}w{w:g}-src-{a_}+{b_}", ck(sn), t, [sn], extra_seeds=False)
     # 7. quality reference: ERM on all six domains
-    add("erm_dinov3_all6_10ep_s0", "all6-erm", [], "erm_dinov3_all6_10ep_s0.json")
+    add("erm_resnet10_all6_10ep_s0", "all6-erm", [], "erm_resnet10_all6_10ep_s0.json")
     return J
 
 

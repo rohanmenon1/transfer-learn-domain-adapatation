@@ -77,7 +77,7 @@ def main():
     X, Y = torch.cat(xs), torch.cat(ys)
 
     model = K.new_model()
-    rep = K.load_init(model, a.init) if a.init != "none" else {"loaded": "dinov3 pretrained only"}
+    rep = K.load_init(model, a.init) if a.init != "none" else {"loaded": f"{K.STUDENT} pretrained only"}
     items = man_train if a.manifest else K.DomainNet(a.target, "train", per_class=a.per_class, seed=0).items
     eval_every = a.eval_every
     if K.SMOKE:
