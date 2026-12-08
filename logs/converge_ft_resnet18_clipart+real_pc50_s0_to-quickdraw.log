@@ -1,0 +1,183 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u converge.py --backbone resnet18 --init ft_resnet18_clipart+real_pc50_s0 --target quickdraw --per-class 50 --patience 2 ---
+
+=================================================================
+[START] Target Adaptation: ft_resnet18_clipart+real_pc50_s0 -> quickdraw (backbone: resnet18)
+=================================================================
+Loading test dataset for quickdraw...
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 676.17it/s]
+Loaded 2000 test samples.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1182.38it/s]
+Loading initialization weights from models\ft_resnet18_clipart+real_pc50_s0.pt...
+Training dataset: 17250 samples (269 batches per epoch).
+[Init] Step 0 Initial Accuracy on quickdraw: 4.70%
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 20/269) | Step 20 | Loss: 5.0982
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 40/269) | Step 40 | Loss: 4.9654
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 60/269) | Step 60 | Loss: 5.0760
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 80/269) | Step 80 | Loss: 4.9633
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 100/269) | Step 100 | Loss: 4.9927
+--> [EVAL Step 100] quickdraw Test Acc: 7.80% | Peak so far: 7.80% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 120/269) | Step 120 | Loss: 5.3543
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 140/269) | Step 140 | Loss: 4.8600
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 160/269) | Step 160 | Loss: 4.5163
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 180/269) | Step 180 | Loss: 4.6802
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 200/269) | Step 200 | Loss: 4.5735
+--> [EVAL Step 200] quickdraw Test Acc: 14.15% | Peak so far: 14.15% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 220/269) | Step 220 | Loss: 4.7946
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 240/269) | Step 240 | Loss: 4.3892
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 1 (batch 260/269) | Step 260 | Loss: 4.2845
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 11/269) | Step 280 | Loss: 4.2413
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 31/269) | Step 300 | Loss: 4.1088
+--> [EVAL Step 300] quickdraw Test Acc: 17.90% | Peak so far: 17.90% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 51/269) | Step 320 | Loss: 4.2343
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 71/269) | Step 340 | Loss: 4.0151
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 91/269) | Step 360 | Loss: 3.9799
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 111/269) | Step 380 | Loss: 3.6576
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 131/269) | Step 400 | Loss: 3.8672
+--> [EVAL Step 400] quickdraw Test Acc: 22.85% | Peak so far: 22.85% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 151/269) | Step 420 | Loss: 3.9421
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 171/269) | Step 440 | Loss: 3.7715
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 191/269) | Step 460 | Loss: 3.5311
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 211/269) | Step 480 | Loss: 3.7921
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 231/269) | Step 500 | Loss: 3.6596
+--> [EVAL Step 500] quickdraw Test Acc: 26.70% | Peak so far: 26.70% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 2 (batch 251/269) | Step 520 | Loss: 3.2079
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 2/269) | Step 540 | Loss: 3.5905
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 22/269) | Step 560 | Loss: 3.0657
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 42/269) | Step 580 | Loss: 3.3434
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 62/269) | Step 600 | Loss: 3.4894
+--> [EVAL Step 600] quickdraw Test Acc: 28.15% | Peak so far: 28.15% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 82/269) | Step 620 | Loss: 3.2310
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 102/269) | Step 640 | Loss: 3.4978
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 122/269) | Step 660 | Loss: 2.9506
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 142/269) | Step 680 | Loss: 3.0536
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 162/269) | Step 700 | Loss: 3.3774
+--> [EVAL Step 700] quickdraw Test Acc: 31.65% | Peak so far: 31.65% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 182/269) | Step 720 | Loss: 3.4650
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 202/269) | Step 740 | Loss: 3.0547
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 222/269) | Step 760 | Loss: 3.4689
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 242/269) | Step 780 | Loss: 3.0449
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 3 (batch 262/269) | Step 800 | Loss: 3.1296
+--> [EVAL Step 800] quickdraw Test Acc: 33.45% | Peak so far: 33.45% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 13/269) | Step 820 | Loss: 3.0487
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 33/269) | Step 840 | Loss: 3.3364
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 53/269) | Step 860 | Loss: 2.7498
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 73/269) | Step 880 | Loss: 2.9926
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 93/269) | Step 900 | Loss: 2.9480
+--> [EVAL Step 900] quickdraw Test Acc: 34.40% | Peak so far: 34.40% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 113/269) | Step 920 | Loss: 3.4311
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 133/269) | Step 940 | Loss: 2.8685
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 153/269) | Step 960 | Loss: 2.9838
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 173/269) | Step 980 | Loss: 2.8969
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 193/269) | Step 1000 | Loss: 2.8281
+--> [EVAL Step 1000] quickdraw Test Acc: 35.30% | Peak so far: 35.30% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 213/269) | Step 1020 | Loss: 2.8609
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 233/269) | Step 1040 | Loss: 3.0698
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 4 (batch 253/269) | Step 1060 | Loss: 2.7538
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 4/269) | Step 1080 | Loss: 2.8114
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 24/269) | Step 1100 | Loss: 2.6284
+--> [EVAL Step 1100] quickdraw Test Acc: 36.75% | Peak so far: 36.75% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 44/269) | Step 1120 | Loss: 2.6852
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 64/269) | Step 1140 | Loss: 2.6766
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 84/269) | Step 1160 | Loss: 2.8813
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 104/269) | Step 1180 | Loss: 2.6846
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 124/269) | Step 1200 | Loss: 2.3413
+--> [EVAL Step 1200] quickdraw Test Acc: 39.30% | Peak so far: 39.30% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 144/269) | Step 1220 | Loss: 2.8465
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 164/269) | Step 1240 | Loss: 2.8680
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 184/269) | Step 1260 | Loss: 2.9946
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 204/269) | Step 1280 | Loss: 2.6170
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 224/269) | Step 1300 | Loss: 2.3397
+--> [EVAL Step 1300] quickdraw Test Acc: 39.25% | Peak so far: 39.30% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 244/269) | Step 1320 | Loss: 2.5877
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 5 (batch 264/269) | Step 1340 | Loss: 2.2339
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 15/269) | Step 1360 | Loss: 2.2230
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 35/269) | Step 1380 | Loss: 2.9952
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 55/269) | Step 1400 | Loss: 2.9174
+--> [EVAL Step 1400] quickdraw Test Acc: 40.85% | Peak so far: 40.85% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 75/269) | Step 1420 | Loss: 2.9734
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 95/269) | Step 1440 | Loss: 2.7812
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 115/269) | Step 1460 | Loss: 2.8333
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 135/269) | Step 1480 | Loss: 2.3835
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 155/269) | Step 1500 | Loss: 2.6256
+--> [EVAL Step 1500] quickdraw Test Acc: 41.40% | Peak so far: 41.40% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 175/269) | Step 1520 | Loss: 2.6849
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 195/269) | Step 1540 | Loss: 2.5112
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 215/269) | Step 1560 | Loss: 2.4819
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 235/269) | Step 1580 | Loss: 2.5195
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 6 (batch 255/269) | Step 1600 | Loss: 2.7143
+--> [EVAL Step 1600] quickdraw Test Acc: 41.55% | Peak so far: 41.55% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 6/269) | Step 1620 | Loss: 2.2134
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 26/269) | Step 1640 | Loss: 1.9765
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 46/269) | Step 1660 | Loss: 2.3810
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 66/269) | Step 1680 | Loss: 2.1406
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 86/269) | Step 1700 | Loss: 2.0847
+--> [EVAL Step 1700] quickdraw Test Acc: 43.30% | Peak so far: 43.30% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 106/269) | Step 1720 | Loss: 2.1457
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 126/269) | Step 1740 | Loss: 2.5539
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 146/269) | Step 1760 | Loss: 1.9715
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 166/269) | Step 1780 | Loss: 2.2920
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 186/269) | Step 1800 | Loss: 2.4127
+--> [EVAL Step 1800] quickdraw Test Acc: 43.30% | Peak so far: 43.30% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 206/269) | Step 1820 | Loss: 2.5487
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 226/269) | Step 1840 | Loss: 2.3975
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 246/269) | Step 1860 | Loss: 2.3716
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 7 (batch 266/269) | Step 1880 | Loss: 2.4084
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 17/269) | Step 1900 | Loss: 2.8414
+--> [EVAL Step 1900] quickdraw Test Acc: 44.50% | Peak so far: 44.50% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 37/269) | Step 1920 | Loss: 2.3701
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 57/269) | Step 1940 | Loss: 1.8782
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 77/269) | Step 1960 | Loss: 1.9557
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 97/269) | Step 1980 | Loss: 2.3991
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 117/269) | Step 2000 | Loss: 1.8473
+--> [EVAL Step 2000] quickdraw Test Acc: 43.30% | Peak so far: 44.50% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 137/269) | Step 2020 | Loss: 2.1936
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 157/269) | Step 2040 | Loss: 2.3112
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 177/269) | Step 2060 | Loss: 2.0269
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 197/269) | Step 2080 | Loss: 2.6891
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 217/269) | Step 2100 | Loss: 2.0336
+--> [EVAL Step 2100] quickdraw Test Acc: 44.90% | Peak so far: 44.90% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 237/269) | Step 2120 | Loss: 2.4653
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 8 (batch 257/269) | Step 2140 | Loss: 2.2449
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 8/269) | Step 2160 | Loss: 2.2785
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 28/269) | Step 2180 | Loss: 1.6736
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 48/269) | Step 2200 | Loss: 2.1754
+--> [EVAL Step 2200] quickdraw Test Acc: 45.70% | Peak so far: 45.70% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 68/269) | Step 2220 | Loss: 1.8987
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 88/269) | Step 2240 | Loss: 1.8020
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 108/269) | Step 2260 | Loss: 2.0796
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 128/269) | Step 2280 | Loss: 2.1144
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 148/269) | Step 2300 | Loss: 2.0660
+--> [EVAL Step 2300] quickdraw Test Acc: 46.35% | Peak so far: 46.35% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 168/269) | Step 2320 | Loss: 1.9329
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 188/269) | Step 2340 | Loss: 2.2901
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 208/269) | Step 2360 | Loss: 2.4094
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 228/269) | Step 2380 | Loss: 1.9433
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 248/269) | Step 2400 | Loss: 2.2872
+--> [EVAL Step 2400] quickdraw Test Acc: 46.75% | Peak so far: 46.75% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 9 (batch 268/269) | Step 2420 | Loss: 2.2442
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 19/269) | Step 2440 | Loss: 2.0714
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 39/269) | Step 2460 | Loss: 2.0632
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 59/269) | Step 2480 | Loss: 2.0043
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 79/269) | Step 2500 | Loss: 1.7106
+--> [EVAL Step 2500] quickdraw Test Acc: 46.75% | Peak so far: 46.75% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 99/269) | Step 2520 | Loss: 1.7754
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 119/269) | Step 2540 | Loss: 2.4245
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 139/269) | Step 2560 | Loss: 2.1833
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 159/269) | Step 2580 | Loss: 1.9774
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 179/269) | Step 2600 | Loss: 1.9565
+--> [EVAL Step 2600] quickdraw Test Acc: 47.65% | Peak so far: 47.65% (Patience window: 538 steps)
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 199/269) | Step 2620 | Loss: 2.0467
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 219/269) | Step 2640 | Loss: 2.1725
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 239/269) | Step 2660 | Loss: 2.0680
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 10 (batch 259/269) | Step 2680 | Loss: 1.9533
+[quickdraw from ft_resnet18_clipart+real_pc50_s0] Epoch 11 (batch 10/269) | Step 2700 | Loss: 1.8075
+--> [EVAL Step 2700] quickdraw Test Acc: 47.95% | Peak so far: 47.95% (Patience window: 538 steps)
+Convergence condition reached at step 2700!
+[DONE] Plateau: 47.95% | 95% Converged Step: 2200
+[SAVED] Final model saved to: models\converge_ft_resnet18_clipart+real_pc50_s0_to-quickdraw.pt
+[SAVED] Results saved to: results\converge_ft_resnet18_clipart+real_pc50_s0_to-quickdraw.json

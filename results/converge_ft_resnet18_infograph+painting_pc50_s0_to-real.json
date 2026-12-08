@@ -1,0 +1,220 @@
+{
+  "args": {
+    "backbone": "resnet18",
+    "init": "ft_resnet18_infograph+painting_pc50_s0",
+    "target": "real",
+    "per_class": 50,
+    "max_epochs": 10,
+    "patience": 2.0,
+    "eval_every": 100,
+    "experiment": "infograph_painting",
+    "source_1": "infograph",
+    "source_2": "painting"
+  },
+  "backbone": "resnet18",
+  "domain": "real",
+  "source_1": "infograph",
+  "source_2": "painting",
+  "experiment": "infograph_painting",
+  "pair_label": "infograph+painting",
+  "steps_per_epoch": 268,
+  "initial_accuracy": 48.75,
+  "final_accuracy": 70.55,
+  "peak_accuracy": 70.55,
+  "converged_at_step": 800,
+  "plateau": 70.55,
+  "converged_at": 800,
+  "curve": [
+    [
+      0,
+      48.75
+    ],
+    [
+      100,
+      55.1
+    ],
+    [
+      200,
+      60.05
+    ],
+    [
+      300,
+      62.4
+    ],
+    [
+      400,
+      63.25
+    ],
+    [
+      500,
+      65.35
+    ],
+    [
+      600,
+      66.05
+    ],
+    [
+      700,
+      66.5
+    ],
+    [
+      800,
+      67.45
+    ],
+    [
+      900,
+      67.85
+    ],
+    [
+      1000,
+      67.75
+    ],
+    [
+      1100,
+      69.5
+    ],
+    [
+      1200,
+      69.3
+    ],
+    [
+      1300,
+      68.8
+    ],
+    [
+      1400,
+      70.2
+    ],
+    [
+      1500,
+      69.35
+    ],
+    [
+      1600,
+      69.3
+    ],
+    [
+      1700,
+      69.6
+    ],
+    [
+      1800,
+      70.35
+    ],
+    [
+      1900,
+      70.2
+    ],
+    [
+      2000,
+      70.55
+    ]
+  ],
+  "history": [
+    {
+      "step": 0,
+      "epoch": 0.0,
+      "test_accuracy": 48.75
+    },
+    {
+      "step": 100,
+      "epoch": 0.373,
+      "test_accuracy": 55.1
+    },
+    {
+      "step": 200,
+      "epoch": 0.746,
+      "test_accuracy": 60.05
+    },
+    {
+      "step": 300,
+      "epoch": 1.119,
+      "test_accuracy": 62.4
+    },
+    {
+      "step": 400,
+      "epoch": 1.493,
+      "test_accuracy": 63.25
+    },
+    {
+      "step": 500,
+      "epoch": 1.866,
+      "test_accuracy": 65.35
+    },
+    {
+      "step": 600,
+      "epoch": 2.239,
+      "test_accuracy": 66.05
+    },
+    {
+      "step": 700,
+      "epoch": 2.612,
+      "test_accuracy": 66.5
+    },
+    {
+      "step": 800,
+      "epoch": 2.985,
+      "test_accuracy": 67.45
+    },
+    {
+      "step": 900,
+      "epoch": 3.358,
+      "test_accuracy": 67.85
+    },
+    {
+      "step": 1000,
+      "epoch": 3.731,
+      "test_accuracy": 67.75
+    },
+    {
+      "step": 1100,
+      "epoch": 4.104,
+      "test_accuracy": 69.5
+    },
+    {
+      "step": 1200,
+      "epoch": 4.478,
+      "test_accuracy": 69.3
+    },
+    {
+      "step": 1300,
+      "epoch": 4.851,
+      "test_accuracy": 68.8
+    },
+    {
+      "step": 1400,
+      "epoch": 5.224,
+      "test_accuracy": 70.2
+    },
+    {
+      "step": 1500,
+      "epoch": 5.597,
+      "test_accuracy": 69.35
+    },
+    {
+      "step": 1600,
+      "epoch": 5.97,
+      "test_accuracy": 69.3
+    },
+    {
+      "step": 1700,
+      "epoch": 6.343,
+      "test_accuracy": 69.6
+    },
+    {
+      "step": 1800,
+      "epoch": 6.716,
+      "test_accuracy": 70.35
+    },
+    {
+      "step": 1900,
+      "epoch": 7.09,
+      "test_accuracy": 70.2
+    },
+    {
+      "step": 2000,
+      "epoch": 7.463,
+      "test_accuracy": 70.55
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u maml_domainnet.py --backbone resnet18 --domains infograph sketch --n-way 5 --k-shot 5 --q-query 5 --episodes 550 --meta-lr 1e-06 --inner-lr 0.001 --inner-steps 1 --meta-batch 4 --per-class 1000 --seed 0 --output maml_infograph_sketch_resnet18 ---
+
+[MAML INITIALIZATION] Backbone: resnet18 | Pretrained: False (From Scratch: True)
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1169.85it/s]
+infograph: 36,023 images, 341 eligible classes
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1172.14it/s]
+sketch: 48,212 images, 343 eligible classes
+Episode     1/550 | query loss 1.5990 | query acc 0.2100
+Episode    10/550 | query loss 1.6124 | query acc 0.2400
+Episode    20/550 | query loss 1.6442 | query acc 0.1100
+Episode    30/550 | query loss 1.6371 | query acc 0.1700
+Episode    40/550 | query loss 1.6101 | query acc 0.2000
+Episode    50/550 | query loss 1.6338 | query acc 0.2100
+Episode    60/550 | query loss 1.6039 | query acc 0.2300
+Episode    70/550 | query loss 1.6376 | query acc 0.2000
+Episode    80/550 | query loss 1.6251 | query acc 0.1900
+Episode    90/550 | query loss 1.6223 | query acc 0.1400
+Episode   100/550 | query loss 1.6126 | query acc 0.2500
+Episode   110/550 | query loss 1.6296 | query acc 0.1700
+Episode   120/550 | query loss 1.6137 | query acc 0.2300
+Episode   130/550 | query loss 1.6145 | query acc 0.2800
+Episode   140/550 | query loss 1.6080 | query acc 0.2400
+Episode   150/550 | query loss 1.6200 | query acc 0.2100
+Episode   160/550 | query loss 1.5985 | query acc 0.2600
+Episode   170/550 | query loss 1.6318 | query acc 0.1800
+Episode   180/550 | query loss 1.6428 | query acc 0.2200
+Episode   190/550 | query loss 1.6208 | query acc 0.1700
+Episode   200/550 | query loss 1.6162 | query acc 0.2200
+Episode   210/550 | query loss 1.6133 | query acc 0.2200
+Episode   220/550 | query loss 1.6103 | query acc 0.2200
+Episode   230/550 | query loss 1.6297 | query acc 0.1500
+Episode   240/550 | query loss 1.6115 | query acc 0.2300
+Episode   250/550 | query loss 1.6229 | query acc 0.2000
+Episode   260/550 | query loss 1.6287 | query acc 0.1600
+Episode   270/550 | query loss 1.6138 | query acc 0.2000
+Episode   280/550 | query loss 1.6080 | query acc 0.2300
+Episode   290/550 | query loss 1.6078 | query acc 0.2400
+Episode   300/550 | query loss 1.6306 | query acc 0.2500
+Episode   310/550 | query loss 1.6183 | query acc 0.2000
+Episode   320/550 | query loss 1.6269 | query acc 0.1800
+Episode   330/550 | query loss 1.6157 | query acc 0.2100
+Episode   340/550 | query loss 1.6331 | query acc 0.1500
+Episode   350/550 | query loss 1.6140 | query acc 0.2000
+Episode   360/550 | query loss 1.6177 | query acc 0.1700
+Episode   370/550 | query loss 1.6173 | query acc 0.1800
+Episode   380/550 | query loss 1.5971 | query acc 0.3000
+Episode   390/550 | query loss 1.6152 | query acc 0.2400
+Episode   400/550 | query loss 1.5957 | query acc 0.2700
+Episode   410/550 | query loss 1.5971 | query acc 0.3000
+Episode   420/550 | query loss 1.6188 | query acc 0.1700
+Episode   430/550 | query loss 1.6027 | query acc 0.2400
+Episode   440/550 | query loss 1.5906 | query acc 0.1900
+Episode   450/550 | query loss 1.6265 | query acc 0.1300
+Episode   460/550 | query loss 1.6056 | query acc 0.1900
+Episode   470/550 | query loss 1.6176 | query acc 0.2200
+Episode   480/550 | query loss 1.6151 | query acc 0.2600
+Episode   490/550 | query loss 1.5870 | query acc 0.1900
+Episode   500/550 | query loss 1.6429 | query acc 0.0900
+Episode   510/550 | query loss 1.6217 | query acc 0.1500
+Episode   520/550 | query loss 1.6090 | query acc 0.2400
+Episode   530/550 | query loss 1.6237 | query acc 0.1400
+Episode   540/550 | query loss 1.6114 | query acc 0.2400
+Episode   550/550 | query loss 1.6033 | query acc 0.1800
+Saved model to models/maml_infograph_sketch_resnet18.pt
+Saved metrics to results/maml_infograph_sketch_resnet18.json

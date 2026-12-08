@@ -44,7 +44,7 @@ def parse_args():
     p.add_argument("--maml-dir", type=Path, default=Path("results/maml"), help="Directory containing maml_ft_*.json")
     p.add_argument("--ft-dir", type=Path, default=Path("results"), help="Directory containing converge_ft_*.json")
     p.add_argument("--output-dir", type=Path, default=Path("results/early_stop"), help="Directory to save transformed results and plots")
-    p.add_argument("--patience", type=float, default=2.0, help="Patience window in epochs (default: 2.0)")
+    p.add_argument("--patience", type=float, default=1.0, help="Patience window in epochs (default: 1.0)")
     p.add_argument("--min-gain", type=float, default=0.5, help="Minimum accuracy gain percentage required within window (default: 0.5%)")
     p.add_argument("--threshold", type=float, default=0.95, help="Fraction of peak accuracy for milestone dot (default: 0.95)")
     p.add_argument("--dpi", type=int, default=200, help="Plot resolution (default: 200)")
@@ -54,7 +54,7 @@ def parse_args():
 def simulate_run_early_stop(
     curve: List[Tuple[int, float]],
     steps_per_epoch: int,
-    patience_epochs: float = 2.0,
+    patience_epochs: float = 1.0,
     min_gain_pct: float = 0.5,
 ) -> Tuple[List[Tuple[int, float]], int, bool]:
     """
@@ -374,9 +374,9 @@ def plot_termination_summary_bars(
     maml_95 = [np.mean([r["step_to_95"] for r in maml_runs if r["target"] == d]) for d in DOMAINS]
 
     # Subplot 1: Stopping Steps
-    ax1.bar(x - width / 2, ft_stops, width, label="Fine-Tuning", color="#1f77b4", alpha=0.88)
-    ax1.bar(x + width / 2, maml_stops, width, label="MAML", color="#d62728", alpha=0.88)
-    ax1.set_title("Convergence Step (Patience = 2 Epochs)", fontsize=11, fontweight="bold")
+    ax1.bar(x - width / 2, ft_stops, width, label="Fine-Tuning", color="#0072B2", alpha=0.88)
+    ax1.bar(x + width / 2, maml_stops, width, label="MAML", color="#CC79A7", alpha=0.88)
+    ax1.set_title("Convergence Step (Patience = 1 Epoch)", fontsize=11, fontweight="bold")
     ax1.set_ylabel("Optimizer Steps at Convergence", fontsize=10.5)
     ax1.set_xticks(x)
     ax1.set_xticklabels([d.capitalize() for d in DOMAINS], fontsize=10)

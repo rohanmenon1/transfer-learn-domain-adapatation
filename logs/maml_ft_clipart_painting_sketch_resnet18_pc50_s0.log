@@ -1,0 +1,59 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u finetune_maml.py --backbone resnet18 --maml-checkpoint models\maml_clipart_painting_resnet18.pt --targets sketch --per-class 50 --epochs 10 --eval-every 100 --lr 3e-05 --head-lr 0.001 --seed 0 --experiment clipart_painting ---
+
+============================================================
+Fine-tuning on sketch (Backbone: resnet18)
+============================================================
+Loaded 120/122 parameter tensors from MAML initialization.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1170.18it/s]
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 647.97it/s]
+Evaluating initial test accuracy...
+Initial test accuracy: 0.0025
+Step  100 (Epoch  1/10) | loss 5.8596 | train acc 0.0031 | test acc 0.0055
+Step  200 (Epoch  1/10) | loss 5.8599 | train acc 0.0044 | test acc 0.0100
+Epoch   1/10 (Step  255) | loss 5.8458 | train acc 0.0051 | test acc 0.0075
+Step  300 (Epoch  2/10) | loss 5.7405 | train acc 0.0115 | test acc 0.0095
+Step  400 (Epoch  2/10) | loss 5.7236 | train acc 0.0101 | test acc 0.0110
+Step  500 (Epoch  2/10) | loss 5.7133 | train acc 0.0107 | test acc 0.0160
+Epoch   2/10 (Step  510) | loss 5.7125 | train acc 0.0107 | test acc 0.0205
+Step  600 (Epoch  3/10) | loss 5.6062 | train acc 0.0187 | test acc 0.0240
+Step  700 (Epoch  3/10) | loss 5.6053 | train acc 0.0177 | test acc 0.0160
+Epoch   3/10 (Step  765) | loss 5.5973 | train acc 0.0183 | test acc 0.0215
+Step  800 (Epoch  4/10) | loss 5.4829 | train acc 0.0228 | test acc 0.0280
+Step  900 (Epoch  4/10) | loss 5.4830 | train acc 0.0245 | test acc 0.0140
+Step 1000 (Epoch  4/10) | loss 5.4707 | train acc 0.0255 | test acc 0.0275
+Epoch   4/10 (Step 1020) | loss 5.4683 | train acc 0.0257 | test acc 0.0205
+Step 1100 (Epoch  5/10) | loss 5.3830 | train acc 0.0295 | test acc 0.0280
+Step 1200 (Epoch  5/10) | loss 5.3636 | train acc 0.0300 | test acc 0.0320
+Epoch   5/10 (Step 1275) | loss 5.3590 | train acc 0.0312 | test acc 0.0285
+Step 1300 (Epoch  6/10) | loss 5.2734 | train acc 0.0387 | test acc 0.0275
+Step 1400 (Epoch  6/10) | loss 5.2821 | train acc 0.0349 | test acc 0.0400
+Step 1500 (Epoch  6/10) | loss 5.2745 | train acc 0.0374 | test acc 0.0315
+Epoch   6/10 (Step 1530) | loss 5.2721 | train acc 0.0377 | test acc 0.0340
+Step 1600 (Epoch  7/10) | loss 5.2012 | train acc 0.0442 | test acc 0.0335
+Step 1700 (Epoch  7/10) | loss 5.2074 | train acc 0.0449 | test acc 0.0390
+Epoch   7/10 (Step 1785) | loss 5.2049 | train acc 0.0457 | test acc 0.0400
+Step 1800 (Epoch  8/10) | loss 5.1404 | train acc 0.0583 | test acc 0.0425
+Step 1900 (Epoch  8/10) | loss 5.1695 | train acc 0.0497 | test acc 0.0425
+Step 2000 (Epoch  8/10) | loss 5.1614 | train acc 0.0488 | test acc 0.0435
+Epoch   8/10 (Step 2040) | loss 5.1607 | train acc 0.0483 | test acc 0.0435
+Step 2100 (Epoch  9/10) | loss 5.1127 | train acc 0.0544 | test acc 0.0450
+Step 2200 (Epoch  9/10) | loss 5.1249 | train acc 0.0540 | test acc 0.0410
+Epoch   9/10 (Step 2295) | loss 5.1299 | train acc 0.0527 | test acc 0.0450
+Step 2300 (Epoch 10/10) | loss 5.1755 | train acc 0.0500 | test acc 0.0455
+Step 2400 (Epoch 10/10) | loss 5.1124 | train acc 0.0542 | test acc 0.0435
+Step 2500 (Epoch 10/10) | loss 5.1111 | train acc 0.0549 | test acc 0.0455
+Epoch  10/10 (Step 2550) | loss 5.1158 | train acc 0.0549 | test acc 0.0455
+sketch: 0.0025 -> 0.0455
+
+Final results:
+{
+  "sketch": {
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.0455
+  }
+}

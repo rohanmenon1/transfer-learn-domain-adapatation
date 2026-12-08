@@ -12,7 +12,7 @@ from common import DOMAINS, NUM_CLASSES, NUM_WORKERS, DomainNet, accuracy, backb
 
 def parse_args():
     p = argparse.ArgumentParser()
-    p.add_argument("--backbone", default="dinov3")
+    p.add_argument("--backbone", default="resnet18")
     p.add_argument("--source", nargs="+", default=["real"])
     p.add_argument("--targets", nargs="+", default=DOMAINS)
     p.add_argument("--per-class", type=int, default=50)

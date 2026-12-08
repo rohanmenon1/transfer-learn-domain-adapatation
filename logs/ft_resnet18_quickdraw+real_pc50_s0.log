@@ -1,0 +1,194 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u finetune.py --backbone resnet18 --source quickdraw real --targets quickdraw real --per-class 50 --epochs 5 ---
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1454.84it/s]
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1164.98it/s]
+
+=================================================================
+[START] Fine-Tuning Pair: quickdraw+real | Targets: ['quickdraw', 'real']
+=================================================================
+Dataset: 34414 samples across 2 sources (537 batches/epoch).
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 487.60it/s]
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 651.49it/s]
+Evaluating step 0 baseline accuracies across target domains...
+[Init] Step 0 Baselines: quickdraw: 0.10% | real: 0.30%
+[quickdraw+real] Epoch 1/5 (batch 20/537) | Step 20 | Loss: 5.8349 (Avg: 5.8572) | Train Acc: 0.47%
+[quickdraw+real] Epoch 1/5 (batch 40/537) | Step 40 | Loss: 5.8632 (Avg: 5.8621) | Train Acc: 0.31%
+[quickdraw+real] Epoch 1/5 (batch 60/537) | Step 60 | Loss: 5.8848 (Avg: 5.8578) | Train Acc: 0.31%
+[quickdraw+real] Epoch 1/5 (batch 80/537) | Step 80 | Loss: 5.8647 (Avg: 5.8547) | Train Acc: 0.27%
+[quickdraw+real] Epoch 1/5 (batch 100/537) | Step 100 | Loss: 5.8361 (Avg: 5.8517) | Train Acc: 0.36%
+--> [EVAL Step 100] quickdraw: 0.45% | real: 0.55%
+[quickdraw+real] Epoch 1/5 (batch 120/537) | Step 120 | Loss: 5.8239 (Avg: 5.8460) | Train Acc: 0.43%
+[quickdraw+real] Epoch 1/5 (batch 140/537) | Step 140 | Loss: 5.7836 (Avg: 5.8389) | Train Acc: 0.52%
+[quickdraw+real] Epoch 1/5 (batch 160/537) | Step 160 | Loss: 5.7721 (Avg: 5.8333) | Train Acc: 0.58%
+[quickdraw+real] Epoch 1/5 (batch 180/537) | Step 180 | Loss: 5.7343 (Avg: 5.8267) | Train Acc: 0.64%
+[quickdraw+real] Epoch 1/5 (batch 200/537) | Step 200 | Loss: 5.7938 (Avg: 5.8193) | Train Acc: 0.70%
+--> [EVAL Step 200] quickdraw: 1.50% | real: 3.50%
+[quickdraw+real] Epoch 1/5 (batch 220/537) | Step 220 | Loss: 5.7026 (Avg: 5.8107) | Train Acc: 0.80%
+[quickdraw+real] Epoch 1/5 (batch 240/537) | Step 240 | Loss: 5.6841 (Avg: 5.8023) | Train Acc: 0.90%
+[quickdraw+real] Epoch 1/5 (batch 260/537) | Step 260 | Loss: 5.6414 (Avg: 5.7935) | Train Acc: 1.07%
+[quickdraw+real] Epoch 1/5 (batch 280/537) | Step 280 | Loss: 5.6610 (Avg: 5.7824) | Train Acc: 1.25%
+[quickdraw+real] Epoch 1/5 (batch 300/537) | Step 300 | Loss: 5.6004 (Avg: 5.7712) | Train Acc: 1.42%
+--> [EVAL Step 300] quickdraw: 2.55% | real: 8.25%
+[quickdraw+real] Epoch 1/5 (batch 320/537) | Step 320 | Loss: 5.5700 (Avg: 5.7572) | Train Acc: 1.68%
+[quickdraw+real] Epoch 1/5 (batch 340/537) | Step 340 | Loss: 5.3829 (Avg: 5.7423) | Train Acc: 1.91%
+[quickdraw+real] Epoch 1/5 (batch 360/537) | Step 360 | Loss: 5.4188 (Avg: 5.7247) | Train Acc: 2.19%
+[quickdraw+real] Epoch 1/5 (batch 380/537) | Step 380 | Loss: 5.2891 (Avg: 5.7043) | Train Acc: 2.56%
+[quickdraw+real] Epoch 1/5 (batch 400/537) | Step 400 | Loss: 5.0483 (Avg: 5.6800) | Train Acc: 3.02%
+--> [EVAL Step 400] quickdraw: 5.60% | real: 20.55%
+[quickdraw+real] Epoch 1/5 (batch 420/537) | Step 420 | Loss: 5.0944 (Avg: 5.6538) | Train Acc: 3.42%
+[quickdraw+real] Epoch 1/5 (batch 440/537) | Step 440 | Loss: 4.9785 (Avg: 5.6250) | Train Acc: 3.88%
+[quickdraw+real] Epoch 1/5 (batch 460/537) | Step 460 | Loss: 4.9222 (Avg: 5.5949) | Train Acc: 4.34%
+[quickdraw+real] Epoch 1/5 (batch 480/537) | Step 480 | Loss: 4.9199 (Avg: 5.5620) | Train Acc: 4.81%
+[quickdraw+real] Epoch 1/5 (batch 500/537) | Step 500 | Loss: 4.9103 (Avg: 5.5276) | Train Acc: 5.31%
+--> [EVAL Step 500] quickdraw: 8.60% | real: 30.50%
+[quickdraw+real] Epoch 1/5 (batch 520/537) | Step 520 | Loss: 4.5080 (Avg: 5.4898) | Train Acc: 5.82%
+--> [Epoch 1 Complete] Step 537 | quickdraw: 9.65% | real: 36.75%
+[CHECKPOINT] Saved epoch 1 state to models\ft_resnet18_quickdraw+real_pc50_s0_last.pt
+[quickdraw+real] Epoch 2/5 (batch 3/537) | Step 540 | Loss: 4.1925 (Avg: 4.2568) | Train Acc: 22.92%
+[quickdraw+real] Epoch 2/5 (batch 23/537) | Step 560 | Loss: 4.1005 (Avg: 4.2672) | Train Acc: 22.21%
+[quickdraw+real] Epoch 2/5 (batch 43/537) | Step 580 | Loss: 3.5740 (Avg: 4.2153) | Train Acc: 22.86%
+[quickdraw+real] Epoch 2/5 (batch 63/537) | Step 600 | Loss: 4.2240 (Avg: 4.1941) | Train Acc: 22.99%
+--> [EVAL Step 600] quickdraw: 11.95% | real: 41.50%
+[quickdraw+real] Epoch 2/5 (batch 83/537) | Step 620 | Loss: 4.1045 (Avg: 4.1538) | Train Acc: 23.51%
+[quickdraw+real] Epoch 2/5 (batch 103/537) | Step 640 | Loss: 3.9574 (Avg: 4.1134) | Train Acc: 23.82%
+[quickdraw+real] Epoch 2/5 (batch 123/537) | Step 660 | Loss: 3.8285 (Avg: 4.0818) | Train Acc: 24.15%
+[quickdraw+real] Epoch 2/5 (batch 143/537) | Step 680 | Loss: 3.9005 (Avg: 4.0445) | Train Acc: 24.69%
+[quickdraw+real] Epoch 2/5 (batch 163/537) | Step 700 | Loss: 3.4548 (Avg: 4.0098) | Train Acc: 25.12%
+--> [EVAL Step 700] quickdraw: 16.45% | real: 46.90%
+[quickdraw+real] Epoch 2/5 (batch 183/537) | Step 720 | Loss: 3.3751 (Avg: 3.9731) | Train Acc: 25.59%
+[quickdraw+real] Epoch 2/5 (batch 203/537) | Step 740 | Loss: 3.6660 (Avg: 3.9422) | Train Acc: 25.97%
+[quickdraw+real] Epoch 2/5 (batch 223/537) | Step 760 | Loss: 3.5529 (Avg: 3.9081) | Train Acc: 26.54%
+[quickdraw+real] Epoch 2/5 (batch 243/537) | Step 780 | Loss: 3.6172 (Avg: 3.8773) | Train Acc: 26.86%
+[quickdraw+real] Epoch 2/5 (batch 263/537) | Step 800 | Loss: 4.0386 (Avg: 3.8448) | Train Acc: 27.31%
+--> [EVAL Step 800] quickdraw: 18.05% | real: 51.55%
+[quickdraw+real] Epoch 2/5 (batch 283/537) | Step 820 | Loss: 3.3785 (Avg: 3.8178) | Train Acc: 27.66%
+[quickdraw+real] Epoch 2/5 (batch 303/537) | Step 840 | Loss: 3.5819 (Avg: 3.7900) | Train Acc: 28.01%
+[quickdraw+real] Epoch 2/5 (batch 323/537) | Step 860 | Loss: 3.6534 (Avg: 3.7656) | Train Acc: 28.35%
+[quickdraw+real] Epoch 2/5 (batch 343/537) | Step 880 | Loss: 3.4016 (Avg: 3.7427) | Train Acc: 28.70%
+[quickdraw+real] Epoch 2/5 (batch 363/537) | Step 900 | Loss: 3.2389 (Avg: 3.7190) | Train Acc: 28.92%
+--> [EVAL Step 900] quickdraw: 20.55% | real: 54.10%
+[quickdraw+real] Epoch 2/5 (batch 383/537) | Step 920 | Loss: 3.2800 (Avg: 3.6970) | Train Acc: 29.16%
+[quickdraw+real] Epoch 2/5 (batch 403/537) | Step 940 | Loss: 3.1206 (Avg: 3.6761) | Train Acc: 29.44%
+[quickdraw+real] Epoch 2/5 (batch 423/537) | Step 960 | Loss: 3.0237 (Avg: 3.6576) | Train Acc: 29.73%
+[quickdraw+real] Epoch 2/5 (batch 443/537) | Step 980 | Loss: 3.0818 (Avg: 3.6385) | Train Acc: 29.93%
+[quickdraw+real] Epoch 2/5 (batch 463/537) | Step 1000 | Loss: 3.2980 (Avg: 3.6185) | Train Acc: 30.21%
+--> [EVAL Step 1000] quickdraw: 21.00% | real: 55.15%
+[quickdraw+real] Epoch 2/5 (batch 483/537) | Step 1020 | Loss: 2.8594 (Avg: 3.5999) | Train Acc: 30.48%
+[quickdraw+real] Epoch 2/5 (batch 503/537) | Step 1040 | Loss: 3.1699 (Avg: 3.5835) | Train Acc: 30.74%
+[quickdraw+real] Epoch 2/5 (batch 523/537) | Step 1060 | Loss: 3.1676 (Avg: 3.5660) | Train Acc: 30.91%
+--> [Epoch 2 Complete] Step 1074 | quickdraw: 22.90% | real: 56.05%
+[CHECKPOINT] Saved epoch 2 state to models\ft_resnet18_quickdraw+real_pc50_s0_last.pt
+[quickdraw+real] Epoch 3/5 (batch 6/537) | Step 1080 | Loss: 3.0036 (Avg: 3.0815) | Train Acc: 37.76%
+[quickdraw+real] Epoch 3/5 (batch 26/537) | Step 1100 | Loss: 3.0794 (Avg: 2.9537) | Train Acc: 41.11%
+--> [EVAL Step 1100] quickdraw: 23.10% | real: 56.80%
+[quickdraw+real] Epoch 3/5 (batch 46/537) | Step 1120 | Loss: 3.1765 (Avg: 2.9257) | Train Acc: 41.07%
+[quickdraw+real] Epoch 3/5 (batch 66/537) | Step 1140 | Loss: 3.1655 (Avg: 2.9380) | Train Acc: 41.17%
+[quickdraw+real] Epoch 3/5 (batch 86/537) | Step 1160 | Loss: 3.0596 (Avg: 2.9272) | Train Acc: 41.19%
+[quickdraw+real] Epoch 3/5 (batch 106/537) | Step 1180 | Loss: 2.9750 (Avg: 2.9277) | Train Acc: 41.08%
+[quickdraw+real] Epoch 3/5 (batch 126/537) | Step 1200 | Loss: 2.7490 (Avg: 2.9263) | Train Acc: 40.96%
+--> [EVAL Step 1200] quickdraw: 25.85% | real: 57.65%
+[quickdraw+real] Epoch 3/5 (batch 146/537) | Step 1220 | Loss: 2.8976 (Avg: 2.9150) | Train Acc: 41.14%
+[quickdraw+real] Epoch 3/5 (batch 166/537) | Step 1240 | Loss: 2.6731 (Avg: 2.9105) | Train Acc: 40.92%
+[quickdraw+real] Epoch 3/5 (batch 186/537) | Step 1260 | Loss: 2.5480 (Avg: 2.9078) | Train Acc: 40.89%
+[quickdraw+real] Epoch 3/5 (batch 206/537) | Step 1280 | Loss: 2.9902 (Avg: 2.9019) | Train Acc: 40.95%
+[quickdraw+real] Epoch 3/5 (batch 226/537) | Step 1300 | Loss: 2.7825 (Avg: 2.8954) | Train Acc: 41.05%
+--> [EVAL Step 1300] quickdraw: 26.85% | real: 58.85%
+[quickdraw+real] Epoch 3/5 (batch 246/537) | Step 1320 | Loss: 2.9154 (Avg: 2.8889) | Train Acc: 41.21%
+[quickdraw+real] Epoch 3/5 (batch 266/537) | Step 1340 | Loss: 2.2894 (Avg: 2.8820) | Train Acc: 41.29%
+[quickdraw+real] Epoch 3/5 (batch 286/537) | Step 1360 | Loss: 2.7253 (Avg: 2.8772) | Train Acc: 41.37%
+[quickdraw+real] Epoch 3/5 (batch 306/537) | Step 1380 | Loss: 2.6298 (Avg: 2.8719) | Train Acc: 41.42%
+[quickdraw+real] Epoch 3/5 (batch 326/537) | Step 1400 | Loss: 2.5683 (Avg: 2.8638) | Train Acc: 41.55%
+--> [EVAL Step 1400] quickdraw: 29.65% | real: 59.40%
+[quickdraw+real] Epoch 3/5 (batch 346/537) | Step 1420 | Loss: 2.5396 (Avg: 2.8608) | Train Acc: 41.48%
+[quickdraw+real] Epoch 3/5 (batch 366/537) | Step 1440 | Loss: 2.9111 (Avg: 2.8553) | Train Acc: 41.41%
+[quickdraw+real] Epoch 3/5 (batch 386/537) | Step 1460 | Loss: 2.3734 (Avg: 2.8552) | Train Acc: 41.39%
+[quickdraw+real] Epoch 3/5 (batch 406/537) | Step 1480 | Loss: 2.8573 (Avg: 2.8449) | Train Acc: 41.58%
+[quickdraw+real] Epoch 3/5 (batch 426/537) | Step 1500 | Loss: 2.8427 (Avg: 2.8368) | Train Acc: 41.70%
+--> [EVAL Step 1500] quickdraw: 30.65% | real: 60.50%
+[quickdraw+real] Epoch 3/5 (batch 446/537) | Step 1520 | Loss: 2.6074 (Avg: 2.8289) | Train Acc: 41.89%
+[quickdraw+real] Epoch 3/5 (batch 466/537) | Step 1540 | Loss: 2.5275 (Avg: 2.8254) | Train Acc: 41.96%
+[quickdraw+real] Epoch 3/5 (batch 486/537) | Step 1560 | Loss: 2.6666 (Avg: 2.8252) | Train Acc: 41.92%
+[quickdraw+real] Epoch 3/5 (batch 506/537) | Step 1580 | Loss: 2.6701 (Avg: 2.8167) | Train Acc: 42.07%
+[quickdraw+real] Epoch 3/5 (batch 526/537) | Step 1600 | Loss: 2.8944 (Avg: 2.8118) | Train Acc: 42.12%
+--> [EVAL Step 1600] quickdraw: 29.80% | real: 60.20%
+--> [Epoch 3 Complete] Step 1611 | quickdraw: 29.60% | real: 60.05%
+[CHECKPOINT] Saved epoch 3 state to models\ft_resnet18_quickdraw+real_pc50_s0_last.pt
+[quickdraw+real] Epoch 4/5 (batch 9/537) | Step 1620 | Loss: 2.4969 (Avg: 2.5922) | Train Acc: 47.05%
+[quickdraw+real] Epoch 4/5 (batch 29/537) | Step 1640 | Loss: 2.6827 (Avg: 2.6154) | Train Acc: 45.58%
+[quickdraw+real] Epoch 4/5 (batch 49/537) | Step 1660 | Loss: 2.8649 (Avg: 2.6216) | Train Acc: 45.34%
+[quickdraw+real] Epoch 4/5 (batch 69/537) | Step 1680 | Loss: 2.7258 (Avg: 2.6234) | Train Acc: 45.06%
+[quickdraw+real] Epoch 4/5 (batch 89/537) | Step 1700 | Loss: 2.5979 (Avg: 2.6173) | Train Acc: 45.14%
+--> [EVAL Step 1700] quickdraw: 30.85% | real: 60.00%
+[quickdraw+real] Epoch 4/5 (batch 109/537) | Step 1720 | Loss: 2.3261 (Avg: 2.6109) | Train Acc: 44.87%
+[quickdraw+real] Epoch 4/5 (batch 129/537) | Step 1740 | Loss: 2.4907 (Avg: 2.6082) | Train Acc: 44.96%
+[quickdraw+real] Epoch 4/5 (batch 149/537) | Step 1760 | Loss: 2.4919 (Avg: 2.5856) | Train Acc: 45.63%
+[quickdraw+real] Epoch 4/5 (batch 169/537) | Step 1780 | Loss: 2.2873 (Avg: 2.5746) | Train Acc: 45.98%
+[quickdraw+real] Epoch 4/5 (batch 189/537) | Step 1800 | Loss: 2.5856 (Avg: 2.5768) | Train Acc: 45.92%
+--> [EVAL Step 1800] quickdraw: 31.00% | real: 61.40%
+[quickdraw+real] Epoch 4/5 (batch 209/537) | Step 1820 | Loss: 2.1353 (Avg: 2.5766) | Train Acc: 46.07%
+[quickdraw+real] Epoch 4/5 (batch 229/537) | Step 1840 | Loss: 2.1066 (Avg: 2.5751) | Train Acc: 46.10%
+[quickdraw+real] Epoch 4/5 (batch 249/537) | Step 1860 | Loss: 2.4673 (Avg: 2.5718) | Train Acc: 46.19%
+[quickdraw+real] Epoch 4/5 (batch 269/537) | Step 1880 | Loss: 2.4967 (Avg: 2.5644) | Train Acc: 46.36%
+[quickdraw+real] Epoch 4/5 (batch 289/537) | Step 1900 | Loss: 2.3950 (Avg: 2.5672) | Train Acc: 46.25%
+--> [EVAL Step 1900] quickdraw: 32.20% | real: 60.90%
+[quickdraw+real] Epoch 4/5 (batch 309/537) | Step 1920 | Loss: 2.5753 (Avg: 2.5745) | Train Acc: 46.00%
+[quickdraw+real] Epoch 4/5 (batch 329/537) | Step 1940 | Loss: 2.4067 (Avg: 2.5713) | Train Acc: 46.00%
+[quickdraw+real] Epoch 4/5 (batch 349/537) | Step 1960 | Loss: 2.4165 (Avg: 2.5683) | Train Acc: 45.98%
+[quickdraw+real] Epoch 4/5 (batch 369/537) | Step 1980 | Loss: 2.2278 (Avg: 2.5726) | Train Acc: 45.94%
+[quickdraw+real] Epoch 4/5 (batch 389/537) | Step 2000 | Loss: 2.4426 (Avg: 2.5728) | Train Acc: 45.89%
+--> [EVAL Step 2000] quickdraw: 32.05% | real: 60.60%
+[quickdraw+real] Epoch 4/5 (batch 409/537) | Step 2020 | Loss: 2.3509 (Avg: 2.5699) | Train Acc: 46.02%
+[quickdraw+real] Epoch 4/5 (batch 429/537) | Step 2040 | Loss: 2.5065 (Avg: 2.5683) | Train Acc: 46.11%
+[quickdraw+real] Epoch 4/5 (batch 449/537) | Step 2060 | Loss: 2.2874 (Avg: 2.5652) | Train Acc: 46.18%
+[quickdraw+real] Epoch 4/5 (batch 469/537) | Step 2080 | Loss: 2.5960 (Avg: 2.5621) | Train Acc: 46.24%
+[quickdraw+real] Epoch 4/5 (batch 489/537) | Step 2100 | Loss: 2.6661 (Avg: 2.5591) | Train Acc: 46.35%
+--> [EVAL Step 2100] quickdraw: 32.25% | real: 61.15%
+[quickdraw+real] Epoch 4/5 (batch 509/537) | Step 2120 | Loss: 2.2663 (Avg: 2.5617) | Train Acc: 46.25%
+[quickdraw+real] Epoch 4/5 (batch 529/537) | Step 2140 | Loss: 2.1807 (Avg: 2.5609) | Train Acc: 46.22%
+--> [Epoch 4 Complete] Step 2148 | quickdraw: 33.30% | real: 61.45%
+[CHECKPOINT] Saved epoch 4 state to models\ft_resnet18_quickdraw+real_pc50_s0_last.pt
+[quickdraw+real] Epoch 5/5 (batch 12/537) | Step 2160 | Loss: 2.7436 (Avg: 2.5901) | Train Acc: 44.40%
+[quickdraw+real] Epoch 5/5 (batch 32/537) | Step 2180 | Loss: 2.5234 (Avg: 2.5497) | Train Acc: 45.80%
+[quickdraw+real] Epoch 5/5 (batch 52/537) | Step 2200 | Loss: 2.7579 (Avg: 2.5118) | Train Acc: 47.33%
+--> [EVAL Step 2200] quickdraw: 33.30% | real: 61.75%
+[quickdraw+real] Epoch 5/5 (batch 72/537) | Step 2220 | Loss: 2.6503 (Avg: 2.5128) | Train Acc: 47.61%
+[quickdraw+real] Epoch 5/5 (batch 92/537) | Step 2240 | Loss: 2.3855 (Avg: 2.5098) | Train Acc: 47.55%
+[quickdraw+real] Epoch 5/5 (batch 112/537) | Step 2260 | Loss: 2.6555 (Avg: 2.5096) | Train Acc: 47.43%
+[quickdraw+real] Epoch 5/5 (batch 132/537) | Step 2280 | Loss: 2.6721 (Avg: 2.5023) | Train Acc: 47.47%
+[quickdraw+real] Epoch 5/5 (batch 152/537) | Step 2300 | Loss: 2.1851 (Avg: 2.4943) | Train Acc: 47.46%
+--> [EVAL Step 2300] quickdraw: 32.50% | real: 61.65%
+[quickdraw+real] Epoch 5/5 (batch 172/537) | Step 2320 | Loss: 2.1159 (Avg: 2.5021) | Train Acc: 47.35%
+[quickdraw+real] Epoch 5/5 (batch 192/537) | Step 2340 | Loss: 2.4474 (Avg: 2.4984) | Train Acc: 47.48%
+[quickdraw+real] Epoch 5/5 (batch 212/537) | Step 2360 | Loss: 2.3619 (Avg: 2.4937) | Train Acc: 47.52%
+[quickdraw+real] Epoch 5/5 (batch 232/537) | Step 2380 | Loss: 2.6790 (Avg: 2.4873) | Train Acc: 47.71%
+[quickdraw+real] Epoch 5/5 (batch 252/537) | Step 2400 | Loss: 2.8819 (Avg: 2.4877) | Train Acc: 47.81%
+--> [EVAL Step 2400] quickdraw: 33.20% | real: 61.80%
+[quickdraw+real] Epoch 5/5 (batch 272/537) | Step 2420 | Loss: 2.5854 (Avg: 2.4900) | Train Acc: 47.74%
+[quickdraw+real] Epoch 5/5 (batch 292/537) | Step 2440 | Loss: 2.3878 (Avg: 2.4933) | Train Acc: 47.62%
+[quickdraw+real] Epoch 5/5 (batch 312/537) | Step 2460 | Loss: 2.7300 (Avg: 2.4897) | Train Acc: 47.65%
+[quickdraw+real] Epoch 5/5 (batch 332/537) | Step 2480 | Loss: 2.4832 (Avg: 2.4940) | Train Acc: 47.59%
+[quickdraw+real] Epoch 5/5 (batch 352/537) | Step 2500 | Loss: 2.4939 (Avg: 2.4886) | Train Acc: 47.70%
+--> [EVAL Step 2500] quickdraw: 33.75% | real: 61.45%
+[quickdraw+real] Epoch 5/5 (batch 372/537) | Step 2520 | Loss: 2.1679 (Avg: 2.4859) | Train Acc: 47.83%
+[quickdraw+real] Epoch 5/5 (batch 392/537) | Step 2540 | Loss: 2.4736 (Avg: 2.4842) | Train Acc: 47.86%
+[quickdraw+real] Epoch 5/5 (batch 412/537) | Step 2560 | Loss: 2.4224 (Avg: 2.4832) | Train Acc: 47.85%
+[quickdraw+real] Epoch 5/5 (batch 432/537) | Step 2580 | Loss: 2.1386 (Avg: 2.4812) | Train Acc: 47.93%
+[quickdraw+real] Epoch 5/5 (batch 452/537) | Step 2600 | Loss: 2.5837 (Avg: 2.4825) | Train Acc: 47.94%
+--> [EVAL Step 2600] quickdraw: 32.65% | real: 61.30%
+[quickdraw+real] Epoch 5/5 (batch 472/537) | Step 2620 | Loss: 2.4046 (Avg: 2.4814) | Train Acc: 48.07%
+[quickdraw+real] Epoch 5/5 (batch 492/537) | Step 2640 | Loss: 2.4803 (Avg: 2.4811) | Train Acc: 48.04%
+[quickdraw+real] Epoch 5/5 (batch 512/537) | Step 2660 | Loss: 2.0621 (Avg: 2.4788) | Train Acc: 48.17%
+[quickdraw+real] Epoch 5/5 (batch 532/537) | Step 2680 | Loss: 2.6262 (Avg: 2.4774) | Train Acc: 48.22%
+--> [Epoch 5 Complete] Step 2685 | quickdraw: 33.10% | real: 61.40%
+[CHECKPOINT] Saved epoch 5 state to models\ft_resnet18_quickdraw+real_pc50_s0_last.pt
+
+[SAVED] Final pair model saved to: models\ft_resnet18_quickdraw+real_pc50_s0.pt
+[SAVED] Results saved to: results\ft_resnet18_quickdraw+real_pc50_s0.json

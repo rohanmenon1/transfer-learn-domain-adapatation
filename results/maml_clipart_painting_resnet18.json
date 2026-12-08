@@ -1,0 +1,2773 @@
+{
+  "args": {
+    "backbone": "resnet18",
+    "domains": [
+      "clipart",
+      "painting"
+    ],
+    "n_way": 5,
+    "k_shot": 5,
+    "q_query": 5,
+    "inner_steps": 1,
+    "inner_lr": 0.001,
+    "meta_lr": 1e-06,
+    "episodes": 550,
+    "meta_batch": 4,
+    "per_class": 1000,
+    "seed": 0,
+    "output": "maml_clipart_painting_resnet18",
+    "pretrained": false
+  },
+  "history": [
+    {
+      "episode": 1,
+      "meta_loss": 1.613173931837082,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 2,
+      "meta_loss": 1.6234239339828491,
+      "query_accuracy": 0.13999999314546585
+    },
+    {
+      "episode": 3,
+      "meta_loss": 1.642639309167862,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 4,
+      "meta_loss": 1.6430226564407349,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 5,
+      "meta_loss": 1.5950523614883423,
+      "query_accuracy": 0.29999998956918716
+    },
+    {
+      "episode": 6,
+      "meta_loss": 1.620758980512619,
+      "query_accuracy": 0.18999999947845936
+    },
+    {
+      "episode": 7,
+      "meta_loss": 1.6307863891124725,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 8,
+      "meta_loss": 1.6120032370090485,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 9,
+      "meta_loss": 1.617644876241684,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 10,
+      "meta_loss": 1.6275711357593536,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 11,
+      "meta_loss": 1.6107583940029144,
+      "query_accuracy": 0.2499999888241291
+    },
+    {
+      "episode": 12,
+      "meta_loss": 1.6357619166374207,
+      "query_accuracy": 0.14999999292194843
+    },
+    {
+      "episode": 13,
+      "meta_loss": 1.6132281720638275,
+      "query_accuracy": 0.26999999210238457
+    },
+    {
+      "episode": 14,
+      "meta_loss": 1.6040403246879578,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 15,
+      "meta_loss": 1.6067606806755066,
+      "query_accuracy": 0.14999999850988388
+    },
+    {
+      "episode": 16,
+      "meta_loss": 1.6282181143760681,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 17,
+      "meta_loss": 1.6293095350265503,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 18,
+      "meta_loss": 1.6092671751976013,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 19,
+      "meta_loss": 1.6209346950054169,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 20,
+      "meta_loss": 1.6124245524406433,
+      "query_accuracy": 0.14999999478459358
+    },
+    {
+      "episode": 21,
+      "meta_loss": 1.6109519600868225,
+      "query_accuracy": 0.26999999582767487
+    },
+    {
+      "episode": 22,
+      "meta_loss": 1.620398223400116,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 23,
+      "meta_loss": 1.6145682632923126,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 24,
+      "meta_loss": 1.6294713020324707,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 25,
+      "meta_loss": 1.6092661023139954,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 26,
+      "meta_loss": 1.623686283826828,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 27,
+      "meta_loss": 1.6272478997707367,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 28,
+      "meta_loss": 1.631403625011444,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 29,
+      "meta_loss": 1.6124760508537292,
+      "query_accuracy": 0.26999998837709427
+    },
+    {
+      "episode": 30,
+      "meta_loss": 1.64076766371727,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 31,
+      "meta_loss": 1.6266912817955017,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 32,
+      "meta_loss": 1.6286053657531738,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 33,
+      "meta_loss": 1.6120355725288391,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 34,
+      "meta_loss": 1.6181431710720062,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 35,
+      "meta_loss": 1.6116642653942108,
+      "query_accuracy": 0.24999999068677425
+    },
+    {
+      "episode": 36,
+      "meta_loss": 1.6186269223690033,
+      "query_accuracy": 0.24999999441206455
+    },
+    {
+      "episode": 37,
+      "meta_loss": 1.6332599520683289,
+      "query_accuracy": 0.14999999292194843
+    },
+    {
+      "episode": 38,
+      "meta_loss": 1.621161311864853,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 39,
+      "meta_loss": 1.6254355907440186,
+      "query_accuracy": 0.14999999850988388
+    },
+    {
+      "episode": 40,
+      "meta_loss": 1.6265899538993835,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 41,
+      "meta_loss": 1.6268244981765747,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 42,
+      "meta_loss": 1.6471484303474426,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 43,
+      "meta_loss": 1.6270054876804352,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 44,
+      "meta_loss": 1.6086059212684631,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 45,
+      "meta_loss": 1.6268041133880615,
+      "query_accuracy": 0.1899999976158142
+    },
+    {
+      "episode": 46,
+      "meta_loss": 1.6025561690330505,
+      "query_accuracy": 0.26999999210238457
+    },
+    {
+      "episode": 47,
+      "meta_loss": 1.6201901137828827,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 48,
+      "meta_loss": 1.6357154250144958,
+      "query_accuracy": 0.15999999828636646
+    },
+    {
+      "episode": 49,
+      "meta_loss": 1.6284197866916656,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 50,
+      "meta_loss": 1.629997879266739,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 51,
+      "meta_loss": 1.6388959884643555,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 52,
+      "meta_loss": 1.5994894206523895,
+      "query_accuracy": 0.20999999158084393
+    },
+    {
+      "episode": 53,
+      "meta_loss": 1.5940064191818237,
+      "query_accuracy": 0.26999999582767487
+    },
+    {
+      "episode": 54,
+      "meta_loss": 1.6172903776168823,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 55,
+      "meta_loss": 1.6187288165092468,
+      "query_accuracy": 0.2299999985843897
+    },
+    {
+      "episode": 56,
+      "meta_loss": 1.5942370891571045,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 57,
+      "meta_loss": 1.6116135716438293,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 58,
+      "meta_loss": 1.6129326820373535,
+      "query_accuracy": 0.2199999988079071
+    },
+    {
+      "episode": 59,
+      "meta_loss": 1.5995170772075653,
+      "query_accuracy": 0.3399999924004078
+    },
+    {
+      "episode": 60,
+      "meta_loss": 1.630747675895691,
+      "query_accuracy": 0.17999999225139618
+    },
+    {
+      "episode": 61,
+      "meta_loss": 1.614262044429779,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 62,
+      "meta_loss": 1.6234227418899536,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 63,
+      "meta_loss": 1.6129831671714783,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 64,
+      "meta_loss": 1.6275752782821655,
+      "query_accuracy": 0.1099999975413084
+    },
+    {
+      "episode": 65,
+      "meta_loss": 1.610016644001007,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 66,
+      "meta_loss": 1.6196454763412476,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 67,
+      "meta_loss": 1.6274531185626984,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 68,
+      "meta_loss": 1.6244223713874817,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 69,
+      "meta_loss": 1.6243246495723724,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 70,
+      "meta_loss": 1.6089336574077606,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 71,
+      "meta_loss": 1.5968115329742432,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 72,
+      "meta_loss": 1.6274681985378265,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 73,
+      "meta_loss": 1.6043598651885986,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 74,
+      "meta_loss": 1.6223669350147247,
+      "query_accuracy": 0.15999999828636646
+    },
+    {
+      "episode": 75,
+      "meta_loss": 1.6195738315582275,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 76,
+      "meta_loss": 1.6354049146175385,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 77,
+      "meta_loss": 1.6095849871635437,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 78,
+      "meta_loss": 1.6031789779663086,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 79,
+      "meta_loss": 1.6097514033317566,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 80,
+      "meta_loss": 1.6368142068386078,
+      "query_accuracy": 0.17999999038875103
+    },
+    {
+      "episode": 81,
+      "meta_loss": 1.6209874749183655,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 82,
+      "meta_loss": 1.6029577255249023,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 83,
+      "meta_loss": 1.6126942038536072,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 84,
+      "meta_loss": 1.6362923383712769,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 85,
+      "meta_loss": 1.6368293464183807,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 86,
+      "meta_loss": 1.6206996738910675,
+      "query_accuracy": 0.23999999836087227
+    },
+    {
+      "episode": 87,
+      "meta_loss": 1.6322167217731476,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 88,
+      "meta_loss": 1.633894920349121,
+      "query_accuracy": 0.11999999918043613
+    },
+    {
+      "episode": 89,
+      "meta_loss": 1.620103120803833,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 90,
+      "meta_loss": 1.6241738200187683,
+      "query_accuracy": 0.15999999828636646
+    },
+    {
+      "episode": 91,
+      "meta_loss": 1.6067583560943604,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 92,
+      "meta_loss": 1.6054891049861908,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 93,
+      "meta_loss": 1.6234177350997925,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 94,
+      "meta_loss": 1.621486485004425,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 95,
+      "meta_loss": 1.6311746537685394,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 96,
+      "meta_loss": 1.6194086968898773,
+      "query_accuracy": 0.1899999976158142
+    },
+    {
+      "episode": 97,
+      "meta_loss": 1.6203685402870178,
+      "query_accuracy": 0.2299999985843897
+    },
+    {
+      "episode": 98,
+      "meta_loss": 1.6196079552173615,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 99,
+      "meta_loss": 1.6337209939956665,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 100,
+      "meta_loss": 1.632642686367035,
+      "query_accuracy": 0.1899999901652336
+    },
+    {
+      "episode": 101,
+      "meta_loss": 1.6083301901817322,
+      "query_accuracy": 0.23999999649822712
+    },
+    {
+      "episode": 102,
+      "meta_loss": 1.6176129281520844,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 103,
+      "meta_loss": 1.6082564294338226,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 104,
+      "meta_loss": 1.6030400693416595,
+      "query_accuracy": 0.3099999874830246
+    },
+    {
+      "episode": 105,
+      "meta_loss": 1.6173047125339508,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 106,
+      "meta_loss": 1.606731116771698,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 107,
+      "meta_loss": 1.6119210422039032,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 108,
+      "meta_loss": 1.6147720217704773,
+      "query_accuracy": 0.14999999664723873
+    },
+    {
+      "episode": 109,
+      "meta_loss": 1.63740873336792,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 110,
+      "meta_loss": 1.6254085302352905,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 111,
+      "meta_loss": 1.6276255249977112,
+      "query_accuracy": 0.17999999225139618
+    },
+    {
+      "episode": 112,
+      "meta_loss": 1.6332342624664307,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 113,
+      "meta_loss": 1.6130136549472809,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 114,
+      "meta_loss": 1.622494399547577,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 115,
+      "meta_loss": 1.5953977704048157,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 116,
+      "meta_loss": 1.6152394711971283,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 117,
+      "meta_loss": 1.6299346685409546,
+      "query_accuracy": 0.10999999567866325
+    },
+    {
+      "episode": 118,
+      "meta_loss": 1.6262242197990417,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 119,
+      "meta_loss": 1.623564749956131,
+      "query_accuracy": 0.14999999478459358
+    },
+    {
+      "episode": 120,
+      "meta_loss": 1.621995985507965,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 121,
+      "meta_loss": 1.616579294204712,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 122,
+      "meta_loss": 1.634552240371704,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 123,
+      "meta_loss": 1.6209671199321747,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 124,
+      "meta_loss": 1.6278568804264069,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 125,
+      "meta_loss": 1.6181742548942566,
+      "query_accuracy": 0.23999998718500137
+    },
+    {
+      "episode": 126,
+      "meta_loss": 1.5974251627922058,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 127,
+      "meta_loss": 1.6182256639003754,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 128,
+      "meta_loss": 1.6234319806098938,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 129,
+      "meta_loss": 1.6384084522724152,
+      "query_accuracy": 0.14999999478459358
+    },
+    {
+      "episode": 130,
+      "meta_loss": 1.6184434592723846,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 131,
+      "meta_loss": 1.609020709991455,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 132,
+      "meta_loss": 1.6114894151687622,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 133,
+      "meta_loss": 1.6265046298503876,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 134,
+      "meta_loss": 1.602890133857727,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 135,
+      "meta_loss": 1.6132102608680725,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 136,
+      "meta_loss": 1.6163250207901,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 137,
+      "meta_loss": 1.6118316948413849,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 138,
+      "meta_loss": 1.6523904502391815,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 139,
+      "meta_loss": 1.6090637743473053,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 140,
+      "meta_loss": 1.6258995831012726,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 141,
+      "meta_loss": 1.639308214187622,
+      "query_accuracy": 0.12999999709427357
+    },
+    {
+      "episode": 142,
+      "meta_loss": 1.6348170042037964,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 143,
+      "meta_loss": 1.6058268249034882,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 144,
+      "meta_loss": 1.6290437579154968,
+      "query_accuracy": 0.2799999974668026
+    },
+    {
+      "episode": 145,
+      "meta_loss": 1.6161520183086395,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 146,
+      "meta_loss": 1.6141635179519653,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 147,
+      "meta_loss": 1.6161158084869385,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 148,
+      "meta_loss": 1.6293722987174988,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 149,
+      "meta_loss": 1.6177253127098083,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 150,
+      "meta_loss": 1.6216908991336823,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 151,
+      "meta_loss": 1.6325641572475433,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 152,
+      "meta_loss": 1.6140120029449463,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 153,
+      "meta_loss": 1.6473533511161804,
+      "query_accuracy": 0.12999999523162842
+    },
+    {
+      "episode": 154,
+      "meta_loss": 1.5968708097934723,
+      "query_accuracy": 0.24999999068677425
+    },
+    {
+      "episode": 155,
+      "meta_loss": 1.611165165901184,
+      "query_accuracy": 0.24999999068677425
+    },
+    {
+      "episode": 156,
+      "meta_loss": 1.6235830187797546,
+      "query_accuracy": 0.2499999888241291
+    },
+    {
+      "episode": 157,
+      "meta_loss": 1.6048504412174225,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 158,
+      "meta_loss": 1.6265661418437958,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 159,
+      "meta_loss": 1.6219624280929565,
+      "query_accuracy": 0.2299999985843897
+    },
+    {
+      "episode": 160,
+      "meta_loss": 1.6172524690628052,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 161,
+      "meta_loss": 1.5969438254833221,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 162,
+      "meta_loss": 1.6046097576618195,
+      "query_accuracy": 0.2699999939650297
+    },
+    {
+      "episode": 163,
+      "meta_loss": 1.6262465119361877,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 164,
+      "meta_loss": 1.6059939861297607,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 165,
+      "meta_loss": 1.6265168488025665,
+      "query_accuracy": 0.2499999888241291
+    },
+    {
+      "episode": 166,
+      "meta_loss": 1.6229394972324371,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 167,
+      "meta_loss": 1.609591543674469,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 168,
+      "meta_loss": 1.628431499004364,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 169,
+      "meta_loss": 1.612785965204239,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 170,
+      "meta_loss": 1.6130079329013824,
+      "query_accuracy": 0.2599999886006117
+    },
+    {
+      "episode": 171,
+      "meta_loss": 1.6276217997074127,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 172,
+      "meta_loss": 1.6086262464523315,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 173,
+      "meta_loss": 1.6326850652694702,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 174,
+      "meta_loss": 1.6100670397281647,
+      "query_accuracy": 0.2499999888241291
+    },
+    {
+      "episode": 175,
+      "meta_loss": 1.6135808229446411,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 176,
+      "meta_loss": 1.5998433232307434,
+      "query_accuracy": 0.14999999664723873
+    },
+    {
+      "episode": 177,
+      "meta_loss": 1.609798789024353,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 178,
+      "meta_loss": 1.6223565936088562,
+      "query_accuracy": 0.1399999987334013
+    },
+    {
+      "episode": 179,
+      "meta_loss": 1.6033213436603546,
+      "query_accuracy": 0.29999998956918716
+    },
+    {
+      "episode": 180,
+      "meta_loss": 1.6220163106918335,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 181,
+      "meta_loss": 1.6118277311325073,
+      "query_accuracy": 0.24999999441206455
+    },
+    {
+      "episode": 182,
+      "meta_loss": 1.6336071491241455,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 183,
+      "meta_loss": 1.6146381199359894,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 184,
+      "meta_loss": 1.6153454780578613,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 185,
+      "meta_loss": 1.606417030096054,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 186,
+      "meta_loss": 1.6134775578975677,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 187,
+      "meta_loss": 1.618876039981842,
+      "query_accuracy": 0.18999999202787876
+    },
+    {
+      "episode": 188,
+      "meta_loss": 1.610789179801941,
+      "query_accuracy": 0.20999999903142452
+    },
+    {
+      "episode": 189,
+      "meta_loss": 1.595830500125885,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 190,
+      "meta_loss": 1.6111714541912079,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 191,
+      "meta_loss": 1.604500263929367,
+      "query_accuracy": 0.26999998837709427
+    },
+    {
+      "episode": 192,
+      "meta_loss": 1.6275379061698914,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 193,
+      "meta_loss": 1.6233979165554047,
+      "query_accuracy": 0.18999999202787876
+    },
+    {
+      "episode": 194,
+      "meta_loss": 1.6116330027580261,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 195,
+      "meta_loss": 1.6138551235198975,
+      "query_accuracy": 0.14999999850988388
+    },
+    {
+      "episode": 196,
+      "meta_loss": 1.6188295483589172,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 197,
+      "meta_loss": 1.6202985644340515,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 198,
+      "meta_loss": 1.6212770342826843,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 199,
+      "meta_loss": 1.60219144821167,
+      "query_accuracy": 0.18999999202787876
+    },
+    {
+      "episode": 200,
+      "meta_loss": 1.6019452810287476,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 201,
+      "meta_loss": 1.6331710815429688,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 202,
+      "meta_loss": 1.6340533792972565,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 203,
+      "meta_loss": 1.6221286952495575,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 204,
+      "meta_loss": 1.616565078496933,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 205,
+      "meta_loss": 1.6013542711734772,
+      "query_accuracy": 0.2299999911338091
+    },
+    {
+      "episode": 206,
+      "meta_loss": 1.625530183315277,
+      "query_accuracy": 0.14999999478459358
+    },
+    {
+      "episode": 207,
+      "meta_loss": 1.647408127784729,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 208,
+      "meta_loss": 1.6167011559009552,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 209,
+      "meta_loss": 1.6320517659187317,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 210,
+      "meta_loss": 1.6270471811294556,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 211,
+      "meta_loss": 1.6191783249378204,
+      "query_accuracy": 0.18999999202787876
+    },
+    {
+      "episode": 212,
+      "meta_loss": 1.605176031589508,
+      "query_accuracy": 0.22999998927116394
+    },
+    {
+      "episode": 213,
+      "meta_loss": 1.6279136836528778,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 214,
+      "meta_loss": 1.6244038343429565,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 215,
+      "meta_loss": 1.6084977388381958,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 216,
+      "meta_loss": 1.6180776059627533,
+      "query_accuracy": 0.17999999225139618
+    },
+    {
+      "episode": 217,
+      "meta_loss": 1.6080470383167267,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 218,
+      "meta_loss": 1.6154523491859436,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 219,
+      "meta_loss": 1.6372908353805542,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 220,
+      "meta_loss": 1.618052065372467,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 221,
+      "meta_loss": 1.6174413859844208,
+      "query_accuracy": 0.14999999664723873
+    },
+    {
+      "episode": 222,
+      "meta_loss": 1.6182537376880646,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 223,
+      "meta_loss": 1.613990604877472,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 224,
+      "meta_loss": 1.632710486650467,
+      "query_accuracy": 0.14999999292194843
+    },
+    {
+      "episode": 225,
+      "meta_loss": 1.6269764602184296,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 226,
+      "meta_loss": 1.6190297603607178,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 227,
+      "meta_loss": 1.6163640320301056,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 228,
+      "meta_loss": 1.6335993111133575,
+      "query_accuracy": 0.09999999590218067
+    },
+    {
+      "episode": 229,
+      "meta_loss": 1.6155976355075836,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 230,
+      "meta_loss": 1.6285975277423859,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 231,
+      "meta_loss": 1.6219182312488556,
+      "query_accuracy": 0.23999999836087227
+    },
+    {
+      "episode": 232,
+      "meta_loss": 1.6245022416114807,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 233,
+      "meta_loss": 1.6188617646694183,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 234,
+      "meta_loss": 1.625735193490982,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 235,
+      "meta_loss": 1.640023797750473,
+      "query_accuracy": 0.11999999918043613
+    },
+    {
+      "episode": 236,
+      "meta_loss": 1.6175692677497864,
+      "query_accuracy": 0.2799999862909317
+    },
+    {
+      "episode": 237,
+      "meta_loss": 1.6044221222400665,
+      "query_accuracy": 0.25999999791383743
+    },
+    {
+      "episode": 238,
+      "meta_loss": 1.5981062352657318,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 239,
+      "meta_loss": 1.6109805405139923,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 240,
+      "meta_loss": 1.6273658871650696,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 241,
+      "meta_loss": 1.6218620836734772,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 242,
+      "meta_loss": 1.6111946403980255,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 243,
+      "meta_loss": 1.600891351699829,
+      "query_accuracy": 0.14999999664723873
+    },
+    {
+      "episode": 244,
+      "meta_loss": 1.6248608231544495,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 245,
+      "meta_loss": 1.634737104177475,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 246,
+      "meta_loss": 1.6025633215904236,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 247,
+      "meta_loss": 1.6197913587093353,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 248,
+      "meta_loss": 1.6173582673072815,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 249,
+      "meta_loss": 1.6116867661476135,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 250,
+      "meta_loss": 1.617983877658844,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 251,
+      "meta_loss": 1.6173458993434906,
+      "query_accuracy": 0.259999992325902
+    },
+    {
+      "episode": 252,
+      "meta_loss": 1.607504963874817,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 253,
+      "meta_loss": 1.6139031946659088,
+      "query_accuracy": 0.1899999976158142
+    },
+    {
+      "episode": 254,
+      "meta_loss": 1.6249309480190277,
+      "query_accuracy": 0.19999999925494194
+    },
+    {
+      "episode": 255,
+      "meta_loss": 1.6117644608020782,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 256,
+      "meta_loss": 1.590465009212494,
+      "query_accuracy": 0.26999998837709427
+    },
+    {
+      "episode": 257,
+      "meta_loss": 1.615099459886551,
+      "query_accuracy": 0.2199999988079071
+    },
+    {
+      "episode": 258,
+      "meta_loss": 1.6265811920166016,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 259,
+      "meta_loss": 1.6133611798286438,
+      "query_accuracy": 0.12999999523162842
+    },
+    {
+      "episode": 260,
+      "meta_loss": 1.611851066350937,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 261,
+      "meta_loss": 1.6353918313980103,
+      "query_accuracy": 0.2299999911338091
+    },
+    {
+      "episode": 262,
+      "meta_loss": 1.6285822689533234,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 263,
+      "meta_loss": 1.6151831150054932,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 264,
+      "meta_loss": 1.624715119600296,
+      "query_accuracy": 0.23000000044703484
+    },
+    {
+      "episode": 265,
+      "meta_loss": 1.6273323893547058,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 266,
+      "meta_loss": 1.6411340236663818,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 267,
+      "meta_loss": 1.610384464263916,
+      "query_accuracy": 0.25999999791383743
+    },
+    {
+      "episode": 268,
+      "meta_loss": 1.6228667497634888,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 269,
+      "meta_loss": 1.5758127570152283,
+      "query_accuracy": 0.28999999165534973
+    },
+    {
+      "episode": 270,
+      "meta_loss": 1.6201041042804718,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 271,
+      "meta_loss": 1.6223877668380737,
+      "query_accuracy": 0.23999999836087227
+    },
+    {
+      "episode": 272,
+      "meta_loss": 1.611411064863205,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 273,
+      "meta_loss": 1.6248669624328613,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 274,
+      "meta_loss": 1.600653886795044,
+      "query_accuracy": 0.29999999701976776
+    },
+    {
+      "episode": 275,
+      "meta_loss": 1.6037922203540802,
+      "query_accuracy": 0.279999990016222
+    },
+    {
+      "episode": 276,
+      "meta_loss": 1.6262359917163849,
+      "query_accuracy": 0.08999999798834324
+    },
+    {
+      "episode": 277,
+      "meta_loss": 1.6097468733787537,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 278,
+      "meta_loss": 1.6117024719715118,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 279,
+      "meta_loss": 1.624712586402893,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 280,
+      "meta_loss": 1.6301036179065704,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 281,
+      "meta_loss": 1.6223315000534058,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 282,
+      "meta_loss": 1.645684838294983,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 283,
+      "meta_loss": 1.609812170267105,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 284,
+      "meta_loss": 1.6155165433883667,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 285,
+      "meta_loss": 1.6165808141231537,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 286,
+      "meta_loss": 1.624075323343277,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 287,
+      "meta_loss": 1.6164398789405823,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 288,
+      "meta_loss": 1.6259263753890991,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 289,
+      "meta_loss": 1.6382544934749603,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 290,
+      "meta_loss": 1.6163325607776642,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 291,
+      "meta_loss": 1.6241470575332642,
+      "query_accuracy": 0.11999999545514584
+    },
+    {
+      "episode": 292,
+      "meta_loss": 1.6202938258647919,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 293,
+      "meta_loss": 1.6007853150367737,
+      "query_accuracy": 0.25999999791383743
+    },
+    {
+      "episode": 294,
+      "meta_loss": 1.6235798299312592,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 295,
+      "meta_loss": 1.6279468834400177,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 296,
+      "meta_loss": 1.6133540272712708,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 297,
+      "meta_loss": 1.6040774583816528,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 298,
+      "meta_loss": 1.5983183979988098,
+      "query_accuracy": 0.24999999813735485
+    },
+    {
+      "episode": 299,
+      "meta_loss": 1.6151531636714935,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 300,
+      "meta_loss": 1.6230116486549377,
+      "query_accuracy": 0.15999999828636646
+    },
+    {
+      "episode": 301,
+      "meta_loss": 1.5950622856616974,
+      "query_accuracy": 0.2799999974668026
+    },
+    {
+      "episode": 302,
+      "meta_loss": 1.6393644511699677,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 303,
+      "meta_loss": 1.6076557636260986,
+      "query_accuracy": 0.25999999046325684
+    },
+    {
+      "episode": 304,
+      "meta_loss": 1.6305502355098724,
+      "query_accuracy": 0.20999999903142452
+    },
+    {
+      "episode": 305,
+      "meta_loss": 1.6070492565631866,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 306,
+      "meta_loss": 1.6243923008441925,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 307,
+      "meta_loss": 1.6287932097911835,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 308,
+      "meta_loss": 1.5969585180282593,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 309,
+      "meta_loss": 1.634179800748825,
+      "query_accuracy": 0.09999999776482582
+    },
+    {
+      "episode": 310,
+      "meta_loss": 1.6042652130126953,
+      "query_accuracy": 0.2699999939650297
+    },
+    {
+      "episode": 311,
+      "meta_loss": 1.6175222098827362,
+      "query_accuracy": 0.12999999709427357
+    },
+    {
+      "episode": 312,
+      "meta_loss": 1.6376417577266693,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 313,
+      "meta_loss": 1.5900449454784393,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 314,
+      "meta_loss": 1.6299963891506195,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 315,
+      "meta_loss": 1.6138109862804413,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 316,
+      "meta_loss": 1.6113612055778503,
+      "query_accuracy": 0.24999999441206455
+    },
+    {
+      "episode": 317,
+      "meta_loss": 1.6361016929149628,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 318,
+      "meta_loss": 1.6137307584285736,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 319,
+      "meta_loss": 1.613234132528305,
+      "query_accuracy": 0.22999998927116394
+    },
+    {
+      "episode": 320,
+      "meta_loss": 1.6096109449863434,
+      "query_accuracy": 0.2799999862909317
+    },
+    {
+      "episode": 321,
+      "meta_loss": 1.6234024465084076,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 322,
+      "meta_loss": 1.6155394315719604,
+      "query_accuracy": 0.18999999202787876
+    },
+    {
+      "episode": 323,
+      "meta_loss": 1.6022834479808807,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 324,
+      "meta_loss": 1.6086874306201935,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 325,
+      "meta_loss": 1.6194384694099426,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 326,
+      "meta_loss": 1.627805233001709,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 327,
+      "meta_loss": 1.6164811551570892,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 328,
+      "meta_loss": 1.6177507936954498,
+      "query_accuracy": 0.2299999985843897
+    },
+    {
+      "episode": 329,
+      "meta_loss": 1.6131550073623657,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 330,
+      "meta_loss": 1.617514282464981,
+      "query_accuracy": 0.25999999046325684
+    },
+    {
+      "episode": 331,
+      "meta_loss": 1.616139441728592,
+      "query_accuracy": 0.29999998956918716
+    },
+    {
+      "episode": 332,
+      "meta_loss": 1.6256449520587921,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 333,
+      "meta_loss": 1.6146777868270874,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 334,
+      "meta_loss": 1.6219531893730164,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 335,
+      "meta_loss": 1.6145037114620209,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 336,
+      "meta_loss": 1.6147895455360413,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 337,
+      "meta_loss": 1.6263541281223297,
+      "query_accuracy": 0.26999999582767487
+    },
+    {
+      "episode": 338,
+      "meta_loss": 1.6274616122245789,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 339,
+      "meta_loss": 1.6234165132045746,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 340,
+      "meta_loss": 1.6000830233097076,
+      "query_accuracy": 0.25999999791383743
+    },
+    {
+      "episode": 341,
+      "meta_loss": 1.6010386943817139,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 342,
+      "meta_loss": 1.6038514077663422,
+      "query_accuracy": 0.29999999329447746
+    },
+    {
+      "episode": 343,
+      "meta_loss": 1.610806941986084,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 344,
+      "meta_loss": 1.63079035282135,
+      "query_accuracy": 0.20999999903142452
+    },
+    {
+      "episode": 345,
+      "meta_loss": 1.596871793270111,
+      "query_accuracy": 0.18999999947845936
+    },
+    {
+      "episode": 346,
+      "meta_loss": 1.6249226331710815,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 347,
+      "meta_loss": 1.612540364265442,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 348,
+      "meta_loss": 1.6166606843471527,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 349,
+      "meta_loss": 1.6215751767158508,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 350,
+      "meta_loss": 1.6163259446620941,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 351,
+      "meta_loss": 1.6309573948383331,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 352,
+      "meta_loss": 1.606887400150299,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 353,
+      "meta_loss": 1.6118462979793549,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 354,
+      "meta_loss": 1.6150017082691193,
+      "query_accuracy": 0.27999999560415745
+    },
+    {
+      "episode": 355,
+      "meta_loss": 1.633352369070053,
+      "query_accuracy": 0.12999999336898327
+    },
+    {
+      "episode": 356,
+      "meta_loss": 1.6154741048812866,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 357,
+      "meta_loss": 1.622761994600296,
+      "query_accuracy": 0.1899999976158142
+    },
+    {
+      "episode": 358,
+      "meta_loss": 1.5977816581726074,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 359,
+      "meta_loss": 1.6065307557582855,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 360,
+      "meta_loss": 1.6115102171897888,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 361,
+      "meta_loss": 1.6075445711612701,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 362,
+      "meta_loss": 1.628840833902359,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 363,
+      "meta_loss": 1.6033254861831665,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 364,
+      "meta_loss": 1.6173156201839447,
+      "query_accuracy": 0.20999999903142452
+    },
+    {
+      "episode": 365,
+      "meta_loss": 1.6242601871490479,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 366,
+      "meta_loss": 1.641579121351242,
+      "query_accuracy": 0.14999999664723873
+    },
+    {
+      "episode": 367,
+      "meta_loss": 1.6264885663986206,
+      "query_accuracy": 0.16999999433755875
+    },
+    {
+      "episode": 368,
+      "meta_loss": 1.6220801770687103,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 369,
+      "meta_loss": 1.6036988198757172,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 370,
+      "meta_loss": 1.615059494972229,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 371,
+      "meta_loss": 1.6034888923168182,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 372,
+      "meta_loss": 1.622241497039795,
+      "query_accuracy": 0.22999998927116394
+    },
+    {
+      "episode": 373,
+      "meta_loss": 1.6153243780136108,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 374,
+      "meta_loss": 1.609394609928131,
+      "query_accuracy": 0.23999999836087227
+    },
+    {
+      "episode": 375,
+      "meta_loss": 1.61883744597435,
+      "query_accuracy": 0.18999999202787876
+    },
+    {
+      "episode": 376,
+      "meta_loss": 1.6073108315467834,
+      "query_accuracy": 0.26999999582767487
+    },
+    {
+      "episode": 377,
+      "meta_loss": 1.619135469198227,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 378,
+      "meta_loss": 1.606287270784378,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 379,
+      "meta_loss": 1.6232596337795258,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 380,
+      "meta_loss": 1.6129463911056519,
+      "query_accuracy": 0.25
+    },
+    {
+      "episode": 381,
+      "meta_loss": 1.6190873384475708,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 382,
+      "meta_loss": 1.6158016622066498,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 383,
+      "meta_loss": 1.6097848415374756,
+      "query_accuracy": 0.29999998956918716
+    },
+    {
+      "episode": 384,
+      "meta_loss": 1.6170374155044556,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 385,
+      "meta_loss": 1.6310684084892273,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 386,
+      "meta_loss": 1.6289005875587463,
+      "query_accuracy": 0.14999999292194843
+    },
+    {
+      "episode": 387,
+      "meta_loss": 1.6171613335609436,
+      "query_accuracy": 0.12999999709427357
+    },
+    {
+      "episode": 388,
+      "meta_loss": 1.6157753765583038,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 389,
+      "meta_loss": 1.6242434084415436,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 390,
+      "meta_loss": 1.611074149608612,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 391,
+      "meta_loss": 1.619955599308014,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 392,
+      "meta_loss": 1.6208521723747253,
+      "query_accuracy": 0.21999998949468136
+    },
+    {
+      "episode": 393,
+      "meta_loss": 1.6105811297893524,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 394,
+      "meta_loss": 1.612529218196869,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 395,
+      "meta_loss": 1.6077642142772675,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 396,
+      "meta_loss": 1.6041747331619263,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 397,
+      "meta_loss": 1.6265514492988586,
+      "query_accuracy": 0.1699999962002039
+    },
+    {
+      "episode": 398,
+      "meta_loss": 1.6164851486682892,
+      "query_accuracy": 0.23999999091029167
+    },
+    {
+      "episode": 399,
+      "meta_loss": 1.6101664304733276,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 400,
+      "meta_loss": 1.6029453873634338,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 401,
+      "meta_loss": 1.6270902752876282,
+      "query_accuracy": 0.12999999523162842
+    },
+    {
+      "episode": 402,
+      "meta_loss": 1.5946806073188782,
+      "query_accuracy": 0.26999999582767487
+    },
+    {
+      "episode": 403,
+      "meta_loss": 1.6124793589115143,
+      "query_accuracy": 0.20999998971819878
+    },
+    {
+      "episode": 404,
+      "meta_loss": 1.603036642074585,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 405,
+      "meta_loss": 1.6066728830337524,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 406,
+      "meta_loss": 1.6038984656333923,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 407,
+      "meta_loss": 1.6129867732524872,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 408,
+      "meta_loss": 1.6085286736488342,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 409,
+      "meta_loss": 1.6205413043498993,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 410,
+      "meta_loss": 1.6303361654281616,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 411,
+      "meta_loss": 1.6140289008617401,
+      "query_accuracy": 0.25999999791383743
+    },
+    {
+      "episode": 412,
+      "meta_loss": 1.6152222752571106,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 413,
+      "meta_loss": 1.609931468963623,
+      "query_accuracy": 0.23999999649822712
+    },
+    {
+      "episode": 414,
+      "meta_loss": 1.6161856353282928,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 415,
+      "meta_loss": 1.6092693507671356,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 416,
+      "meta_loss": 1.6107795238494873,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 417,
+      "meta_loss": 1.6230831444263458,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 418,
+      "meta_loss": 1.5948183834552765,
+      "query_accuracy": 0.23999999649822712
+    },
+    {
+      "episode": 419,
+      "meta_loss": 1.6306503415107727,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 420,
+      "meta_loss": 1.626616507768631,
+      "query_accuracy": 0.1899999901652336
+    },
+    {
+      "episode": 421,
+      "meta_loss": 1.609916478395462,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 422,
+      "meta_loss": 1.6076601445674896,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 423,
+      "meta_loss": 1.6210385859012604,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 424,
+      "meta_loss": 1.6069273948669434,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 425,
+      "meta_loss": 1.6143426597118378,
+      "query_accuracy": 0.26999999210238457
+    },
+    {
+      "episode": 426,
+      "meta_loss": 1.6069400310516357,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 427,
+      "meta_loss": 1.620615303516388,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 428,
+      "meta_loss": 1.6099985539913177,
+      "query_accuracy": 0.2499999962747097
+    },
+    {
+      "episode": 429,
+      "meta_loss": 1.6175285875797272,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 430,
+      "meta_loss": 1.6078641712665558,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 431,
+      "meta_loss": 1.6140393912792206,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 432,
+      "meta_loss": 1.6084361374378204,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 433,
+      "meta_loss": 1.6180562376976013,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 434,
+      "meta_loss": 1.6058821380138397,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 435,
+      "meta_loss": 1.6105225086212158,
+      "query_accuracy": 0.1899999938905239
+    },
+    {
+      "episode": 436,
+      "meta_loss": 1.614610731601715,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 437,
+      "meta_loss": 1.6179828941822052,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 438,
+      "meta_loss": 1.602011352777481,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 439,
+      "meta_loss": 1.6100627779960632,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 440,
+      "meta_loss": 1.6121914088726044,
+      "query_accuracy": 0.13999999687075615
+    },
+    {
+      "episode": 441,
+      "meta_loss": 1.601319581270218,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 442,
+      "meta_loss": 1.6139095723628998,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 443,
+      "meta_loss": 1.6119328141212463,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 444,
+      "meta_loss": 1.605520635843277,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 445,
+      "meta_loss": 1.6167079508304596,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 446,
+      "meta_loss": 1.5920802354812622,
+      "query_accuracy": 0.28999998793005943
+    },
+    {
+      "episode": 447,
+      "meta_loss": 1.6378175020217896,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 448,
+      "meta_loss": 1.6223464906215668,
+      "query_accuracy": 0.21999999694526196
+    },
+    {
+      "episode": 449,
+      "meta_loss": 1.626188188791275,
+      "query_accuracy": 0.17999999225139618
+    },
+    {
+      "episode": 450,
+      "meta_loss": 1.605354517698288,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 451,
+      "meta_loss": 1.6116539537906647,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 452,
+      "meta_loss": 1.622642070055008,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 453,
+      "meta_loss": 1.626198649406433,
+      "query_accuracy": 0.1599999964237213
+    },
+    {
+      "episode": 454,
+      "meta_loss": 1.614803433418274,
+      "query_accuracy": 0.2299999911338091
+    },
+    {
+      "episode": 455,
+      "meta_loss": 1.604892760515213,
+      "query_accuracy": 0.20999999530613422
+    },
+    {
+      "episode": 456,
+      "meta_loss": 1.619066834449768,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 457,
+      "meta_loss": 1.6184649765491486,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 458,
+      "meta_loss": 1.620911717414856,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 459,
+      "meta_loss": 1.6013082265853882,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 460,
+      "meta_loss": 1.6074082851409912,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 461,
+      "meta_loss": 1.6256563067436218,
+      "query_accuracy": 0.14999999850988388
+    },
+    {
+      "episode": 462,
+      "meta_loss": 1.6145155131816864,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 463,
+      "meta_loss": 1.601944386959076,
+      "query_accuracy": 0.2499999888241291
+    },
+    {
+      "episode": 464,
+      "meta_loss": 1.6064775586128235,
+      "query_accuracy": 0.22999999672174454
+    },
+    {
+      "episode": 465,
+      "meta_loss": 1.6042665839195251,
+      "query_accuracy": 0.2599999960511923
+    },
+    {
+      "episode": 466,
+      "meta_loss": 1.6166370511054993,
+      "query_accuracy": 0.20999999158084393
+    },
+    {
+      "episode": 467,
+      "meta_loss": 1.621948927640915,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 468,
+      "meta_loss": 1.6036193668842316,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 469,
+      "meta_loss": 1.6252805292606354,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 470,
+      "meta_loss": 1.6241832971572876,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 471,
+      "meta_loss": 1.601959615945816,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 472,
+      "meta_loss": 1.6034021079540253,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 473,
+      "meta_loss": 1.6117165982723236,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 474,
+      "meta_loss": 1.627890169620514,
+      "query_accuracy": 0.1899999901652336
+    },
+    {
+      "episode": 475,
+      "meta_loss": 1.61895751953125,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 476,
+      "meta_loss": 1.6236478090286255,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 477,
+      "meta_loss": 1.6370519697666168,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 478,
+      "meta_loss": 1.6055366694927216,
+      "query_accuracy": 0.23999999277293682
+    },
+    {
+      "episode": 479,
+      "meta_loss": 1.6109057664871216,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 480,
+      "meta_loss": 1.6320774257183075,
+      "query_accuracy": 0.10999999567866325
+    },
+    {
+      "episode": 481,
+      "meta_loss": 1.6161392331123352,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 482,
+      "meta_loss": 1.6234025359153748,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 483,
+      "meta_loss": 1.6126399636268616,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 484,
+      "meta_loss": 1.6003515124320984,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 485,
+      "meta_loss": 1.6076510548591614,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 486,
+      "meta_loss": 1.6194328367710114,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 487,
+      "meta_loss": 1.609301894903183,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 488,
+      "meta_loss": 1.6061303317546844,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 489,
+      "meta_loss": 1.6110613346099854,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 490,
+      "meta_loss": 1.6055820286273956,
+      "query_accuracy": 0.25999999046325684
+    },
+    {
+      "episode": 491,
+      "meta_loss": 1.6159151792526245,
+      "query_accuracy": 0.1999999973922968
+    },
+    {
+      "episode": 492,
+      "meta_loss": 1.6355887651443481,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 493,
+      "meta_loss": 1.6130171418190002,
+      "query_accuracy": 0.1699999924749136
+    },
+    {
+      "episode": 494,
+      "meta_loss": 1.620496392250061,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 495,
+      "meta_loss": 1.609107792377472,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 496,
+      "meta_loss": 1.608403742313385,
+      "query_accuracy": 0.20999999716877937
+    },
+    {
+      "episode": 497,
+      "meta_loss": 1.6166485249996185,
+      "query_accuracy": 0.17999999783933163
+    },
+    {
+      "episode": 498,
+      "meta_loss": 1.6085887253284454,
+      "query_accuracy": 0.22999998927116394
+    },
+    {
+      "episode": 499,
+      "meta_loss": 1.5990429520606995,
+      "query_accuracy": 0.2199999913573265
+    },
+    {
+      "episode": 500,
+      "meta_loss": 1.6320298910140991,
+      "query_accuracy": 0.17999999225139618
+    },
+    {
+      "episode": 501,
+      "meta_loss": 1.6191748082637787,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 502,
+      "meta_loss": 1.6049372255802155,
+      "query_accuracy": 0.2799999937415123
+    },
+    {
+      "episode": 503,
+      "meta_loss": 1.5966156721115112,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 504,
+      "meta_loss": 1.6299225389957428,
+      "query_accuracy": 0.1999999936670065
+    },
+    {
+      "episode": 505,
+      "meta_loss": 1.632677286863327,
+      "query_accuracy": 0.12999999523162842
+    },
+    {
+      "episode": 506,
+      "meta_loss": 1.6060616374015808,
+      "query_accuracy": 0.22999999299645424
+    },
+    {
+      "episode": 507,
+      "meta_loss": 1.6139255464076996,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 508,
+      "meta_loss": 1.6323985755443573,
+      "query_accuracy": 0.10999999567866325
+    },
+    {
+      "episode": 509,
+      "meta_loss": 1.6167903244495392,
+      "query_accuracy": 0.16999999806284904
+    },
+    {
+      "episode": 510,
+      "meta_loss": 1.6164874732494354,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 511,
+      "meta_loss": 1.6194918751716614,
+      "query_accuracy": 0.12999999523162842
+    },
+    {
+      "episode": 512,
+      "meta_loss": 1.6104029715061188,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 513,
+      "meta_loss": 1.6228775084018707,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 514,
+      "meta_loss": 1.6118716299533844,
+      "query_accuracy": 0.17999999597668648
+    },
+    {
+      "episode": 515,
+      "meta_loss": 1.6008976101875305,
+      "query_accuracy": 0.26999999769032
+    },
+    {
+      "episode": 516,
+      "meta_loss": 1.6052138209342957,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 517,
+      "meta_loss": 1.6052827537059784,
+      "query_accuracy": 0.2299999948590994
+    },
+    {
+      "episode": 518,
+      "meta_loss": 1.617181271314621,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 519,
+      "meta_loss": 1.6231368780136108,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 520,
+      "meta_loss": 1.5923469960689545,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 521,
+      "meta_loss": 1.6118319928646088,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 522,
+      "meta_loss": 1.6120849251747131,
+      "query_accuracy": 0.2199999950826168
+    },
+    {
+      "episode": 523,
+      "meta_loss": 1.6205520033836365,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 524,
+      "meta_loss": 1.6157151758670807,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 525,
+      "meta_loss": 1.626453012228012,
+      "query_accuracy": 0.17999999411404133
+    },
+    {
+      "episode": 526,
+      "meta_loss": 1.6263732612133026,
+      "query_accuracy": 0.18999999575316906
+    },
+    {
+      "episode": 527,
+      "meta_loss": 1.6207354664802551,
+      "query_accuracy": 0.19999999180436134
+    },
+    {
+      "episode": 528,
+      "meta_loss": 1.6191492676734924,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 529,
+      "meta_loss": 1.6081421971321106,
+      "query_accuracy": 0.29999999701976776
+    },
+    {
+      "episode": 530,
+      "meta_loss": 1.606441855430603,
+      "query_accuracy": 0.19999999552965164
+    },
+    {
+      "episode": 531,
+      "meta_loss": 1.6055342257022858,
+      "query_accuracy": 0.23999999836087227
+    },
+    {
+      "episode": 532,
+      "meta_loss": 1.6000272333621979,
+      "query_accuracy": 0.26999998837709427
+    },
+    {
+      "episode": 533,
+      "meta_loss": 1.6135102808475494,
+      "query_accuracy": 0.21999999321997166
+    },
+    {
+      "episode": 534,
+      "meta_loss": 1.607351005077362,
+      "query_accuracy": 0.279999990016222
+    },
+    {
+      "episode": 535,
+      "meta_loss": 1.623387724161148,
+      "query_accuracy": 0.11999999731779099
+    },
+    {
+      "episode": 536,
+      "meta_loss": 1.6324759423732758,
+      "query_accuracy": 0.139999995008111
+    },
+    {
+      "episode": 537,
+      "meta_loss": 1.629396378993988,
+      "query_accuracy": 0.1099999975413084
+    },
+    {
+      "episode": 538,
+      "meta_loss": 1.6258485615253448,
+      "query_accuracy": 0.12999999709427357
+    },
+    {
+      "episode": 539,
+      "meta_loss": 1.6092302203178406,
+      "query_accuracy": 0.22999998927116394
+    },
+    {
+      "episode": 540,
+      "meta_loss": 1.6018292009830475,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 541,
+      "meta_loss": 1.6017858982086182,
+      "query_accuracy": 0.32999999821186066
+    },
+    {
+      "episode": 542,
+      "meta_loss": 1.5905292928218842,
+      "query_accuracy": 0.2799999937415123
+    },
+    {
+      "episode": 543,
+      "meta_loss": 1.6141726672649384,
+      "query_accuracy": 0.1899999901652336
+    },
+    {
+      "episode": 544,
+      "meta_loss": 1.6133895218372345,
+      "query_accuracy": 0.2499999925494194
+    },
+    {
+      "episode": 545,
+      "meta_loss": 1.6245844662189484,
+      "query_accuracy": 0.15999999456107616
+    },
+    {
+      "episode": 546,
+      "meta_loss": 1.6161276996135712,
+      "query_accuracy": 0.20999999344348907
+    },
+    {
+      "episode": 547,
+      "meta_loss": 1.6017448008060455,
+      "query_accuracy": 0.25999999418854713
+    },
+    {
+      "episode": 548,
+      "meta_loss": 1.6036586165428162,
+      "query_accuracy": 0.23999999463558197
+    },
+    {
+      "episode": 549,
+      "meta_loss": 1.6219329833984375,
+      "query_accuracy": 0.15999999269843102
+    },
+    {
+      "episode": 550,
+      "meta_loss": 1.6223905682563782,
+      "query_accuracy": 0.2199999950826168
+    }
+  ]
+}

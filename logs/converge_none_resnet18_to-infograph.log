@@ -1,0 +1,153 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u converge.py --backbone resnet18 --init none_resnet18 --target infograph --per-class 50 --patience 2 ---
+
+=================================================================
+[START] Target Adaptation: none_resnet18 -> infograph (backbone: resnet18)
+=================================================================
+Loading test dataset for infograph...
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 979.29it/s]
+Loaded 2000 test samples.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1510.92it/s]
+Starting from pretrained resnet18 backbone (no source pair init).
+Training dataset: 14732 samples (230 batches per epoch).
+[Init] Step 0 Initial Accuracy on infograph: 0.25%
+[infograph from none_resnet18] Epoch 1 (batch 20/230) | Step 20 | Loss: 5.8277
+[infograph from none_resnet18] Epoch 1 (batch 40/230) | Step 40 | Loss: 5.8096
+[infograph from none_resnet18] Epoch 1 (batch 60/230) | Step 60 | Loss: 5.7954
+[infograph from none_resnet18] Epoch 1 (batch 80/230) | Step 80 | Loss: 5.6722
+[infograph from none_resnet18] Epoch 1 (batch 100/230) | Step 100 | Loss: 5.7837
+--> [EVAL Step 100] infograph Test Acc: 1.00% | Peak so far: 1.00% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 1 (batch 120/230) | Step 120 | Loss: 5.7349
+[infograph from none_resnet18] Epoch 1 (batch 140/230) | Step 140 | Loss: 5.7742
+[infograph from none_resnet18] Epoch 1 (batch 160/230) | Step 160 | Loss: 5.6051
+[infograph from none_resnet18] Epoch 1 (batch 180/230) | Step 180 | Loss: 5.6212
+[infograph from none_resnet18] Epoch 1 (batch 200/230) | Step 200 | Loss: 5.6817
+--> [EVAL Step 200] infograph Test Acc: 3.85% | Peak so far: 3.85% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 1 (batch 220/230) | Step 220 | Loss: 5.5872
+[infograph from none_resnet18] Epoch 2 (batch 10/230) | Step 240 | Loss: 5.5241
+[infograph from none_resnet18] Epoch 2 (batch 30/230) | Step 260 | Loss: 5.3454
+[infograph from none_resnet18] Epoch 2 (batch 50/230) | Step 280 | Loss: 5.4139
+[infograph from none_resnet18] Epoch 2 (batch 70/230) | Step 300 | Loss: 5.2976
+--> [EVAL Step 300] infograph Test Acc: 7.90% | Peak so far: 7.90% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 2 (batch 90/230) | Step 320 | Loss: 5.2552
+[infograph from none_resnet18] Epoch 2 (batch 110/230) | Step 340 | Loss: 5.2765
+[infograph from none_resnet18] Epoch 2 (batch 130/230) | Step 360 | Loss: 5.1065
+[infograph from none_resnet18] Epoch 2 (batch 150/230) | Step 380 | Loss: 5.0877
+[infograph from none_resnet18] Epoch 2 (batch 170/230) | Step 400 | Loss: 4.9132
+--> [EVAL Step 400] infograph Test Acc: 10.20% | Peak so far: 10.20% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 2 (batch 190/230) | Step 420 | Loss: 4.9595
+[infograph from none_resnet18] Epoch 2 (batch 210/230) | Step 440 | Loss: 5.0703
+[infograph from none_resnet18] Epoch 2 (batch 230/230) | Step 460 | Loss: 4.8613
+[infograph from none_resnet18] Epoch 3 (batch 20/230) | Step 480 | Loss: 4.5271
+[infograph from none_resnet18] Epoch 3 (batch 40/230) | Step 500 | Loss: 4.6396
+--> [EVAL Step 500] infograph Test Acc: 12.80% | Peak so far: 12.80% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 3 (batch 60/230) | Step 520 | Loss: 4.8445
+[infograph from none_resnet18] Epoch 3 (batch 80/230) | Step 540 | Loss: 4.6304
+[infograph from none_resnet18] Epoch 3 (batch 100/230) | Step 560 | Loss: 4.7168
+[infograph from none_resnet18] Epoch 3 (batch 120/230) | Step 580 | Loss: 4.6319
+[infograph from none_resnet18] Epoch 3 (batch 140/230) | Step 600 | Loss: 4.4852
+--> [EVAL Step 600] infograph Test Acc: 16.05% | Peak so far: 16.05% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 3 (batch 160/230) | Step 620 | Loss: 4.3958
+[infograph from none_resnet18] Epoch 3 (batch 180/230) | Step 640 | Loss: 4.3897
+[infograph from none_resnet18] Epoch 3 (batch 200/230) | Step 660 | Loss: 4.3585
+[infograph from none_resnet18] Epoch 3 (batch 220/230) | Step 680 | Loss: 4.1552
+[infograph from none_resnet18] Epoch 4 (batch 10/230) | Step 700 | Loss: 3.6637
+--> [EVAL Step 700] infograph Test Acc: 18.30% | Peak so far: 18.30% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 4 (batch 30/230) | Step 720 | Loss: 4.0796
+[infograph from none_resnet18] Epoch 4 (batch 50/230) | Step 740 | Loss: 4.0838
+[infograph from none_resnet18] Epoch 4 (batch 70/230) | Step 760 | Loss: 3.9486
+[infograph from none_resnet18] Epoch 4 (batch 90/230) | Step 780 | Loss: 4.0030
+[infograph from none_resnet18] Epoch 4 (batch 110/230) | Step 800 | Loss: 4.0657
+--> [EVAL Step 800] infograph Test Acc: 18.40% | Peak so far: 18.40% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 4 (batch 130/230) | Step 820 | Loss: 3.9888
+[infograph from none_resnet18] Epoch 4 (batch 150/230) | Step 840 | Loss: 4.1867
+[infograph from none_resnet18] Epoch 4 (batch 170/230) | Step 860 | Loss: 3.8435
+[infograph from none_resnet18] Epoch 4 (batch 190/230) | Step 880 | Loss: 3.5558
+[infograph from none_resnet18] Epoch 4 (batch 210/230) | Step 900 | Loss: 4.3134
+--> [EVAL Step 900] infograph Test Acc: 20.05% | Peak so far: 20.05% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 4 (batch 230/230) | Step 920 | Loss: 3.7632
+[infograph from none_resnet18] Epoch 5 (batch 20/230) | Step 940 | Loss: 3.5947
+[infograph from none_resnet18] Epoch 5 (batch 40/230) | Step 960 | Loss: 4.0185
+[infograph from none_resnet18] Epoch 5 (batch 60/230) | Step 980 | Loss: 3.8055
+[infograph from none_resnet18] Epoch 5 (batch 80/230) | Step 1000 | Loss: 3.7669
+--> [EVAL Step 1000] infograph Test Acc: 20.55% | Peak so far: 20.55% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 5 (batch 100/230) | Step 1020 | Loss: 3.9476
+[infograph from none_resnet18] Epoch 5 (batch 120/230) | Step 1040 | Loss: 3.4242
+[infograph from none_resnet18] Epoch 5 (batch 140/230) | Step 1060 | Loss: 3.4184
+[infograph from none_resnet18] Epoch 5 (batch 160/230) | Step 1080 | Loss: 3.2851
+[infograph from none_resnet18] Epoch 5 (batch 180/230) | Step 1100 | Loss: 3.7998
+--> [EVAL Step 1100] infograph Test Acc: 20.85% | Peak so far: 20.85% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 5 (batch 200/230) | Step 1120 | Loss: 4.1200
+[infograph from none_resnet18] Epoch 5 (batch 220/230) | Step 1140 | Loss: 3.5079
+[infograph from none_resnet18] Epoch 6 (batch 10/230) | Step 1160 | Loss: 3.6018
+[infograph from none_resnet18] Epoch 6 (batch 30/230) | Step 1180 | Loss: 3.4024
+[infograph from none_resnet18] Epoch 6 (batch 50/230) | Step 1200 | Loss: 3.4090
+--> [EVAL Step 1200] infograph Test Acc: 22.05% | Peak so far: 22.05% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 6 (batch 70/230) | Step 1220 | Loss: 3.5118
+[infograph from none_resnet18] Epoch 6 (batch 90/230) | Step 1240 | Loss: 3.3662
+[infograph from none_resnet18] Epoch 6 (batch 110/230) | Step 1260 | Loss: 3.3996
+[infograph from none_resnet18] Epoch 6 (batch 130/230) | Step 1280 | Loss: 3.7012
+[infograph from none_resnet18] Epoch 6 (batch 150/230) | Step 1300 | Loss: 3.1766
+--> [EVAL Step 1300] infograph Test Acc: 22.70% | Peak so far: 22.70% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 6 (batch 170/230) | Step 1320 | Loss: 3.2606
+[infograph from none_resnet18] Epoch 6 (batch 190/230) | Step 1340 | Loss: 3.3127
+[infograph from none_resnet18] Epoch 6 (batch 210/230) | Step 1360 | Loss: 3.5506
+[infograph from none_resnet18] Epoch 6 (batch 230/230) | Step 1380 | Loss: 3.9339
+[infograph from none_resnet18] Epoch 7 (batch 20/230) | Step 1400 | Loss: 3.2512
+--> [EVAL Step 1400] infograph Test Acc: 22.95% | Peak so far: 22.95% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 7 (batch 40/230) | Step 1420 | Loss: 3.2130
+[infograph from none_resnet18] Epoch 7 (batch 60/230) | Step 1440 | Loss: 2.8374
+[infograph from none_resnet18] Epoch 7 (batch 80/230) | Step 1460 | Loss: 2.8593
+[infograph from none_resnet18] Epoch 7 (batch 100/230) | Step 1480 | Loss: 3.2077
+[infograph from none_resnet18] Epoch 7 (batch 120/230) | Step 1500 | Loss: 3.3625
+--> [EVAL Step 1500] infograph Test Acc: 23.10% | Peak so far: 23.10% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 7 (batch 140/230) | Step 1520 | Loss: 3.0958
+[infograph from none_resnet18] Epoch 7 (batch 160/230) | Step 1540 | Loss: 3.3287
+[infograph from none_resnet18] Epoch 7 (batch 180/230) | Step 1560 | Loss: 3.1269
+[infograph from none_resnet18] Epoch 7 (batch 200/230) | Step 1580 | Loss: 3.0647
+[infograph from none_resnet18] Epoch 7 (batch 220/230) | Step 1600 | Loss: 3.3037
+--> [EVAL Step 1600] infograph Test Acc: 23.90% | Peak so far: 23.90% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 8 (batch 10/230) | Step 1620 | Loss: 2.9129
+[infograph from none_resnet18] Epoch 8 (batch 30/230) | Step 1640 | Loss: 3.5024
+[infograph from none_resnet18] Epoch 8 (batch 50/230) | Step 1660 | Loss: 3.0127
+[infograph from none_resnet18] Epoch 8 (batch 70/230) | Step 1680 | Loss: 3.3172
+[infograph from none_resnet18] Epoch 8 (batch 90/230) | Step 1700 | Loss: 2.8737
+--> [EVAL Step 1700] infograph Test Acc: 24.85% | Peak so far: 24.85% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 8 (batch 110/230) | Step 1720 | Loss: 2.7889
+[infograph from none_resnet18] Epoch 8 (batch 130/230) | Step 1740 | Loss: 2.9143
+[infograph from none_resnet18] Epoch 8 (batch 150/230) | Step 1760 | Loss: 3.1157
+[infograph from none_resnet18] Epoch 8 (batch 170/230) | Step 1780 | Loss: 2.4565
+[infograph from none_resnet18] Epoch 8 (batch 190/230) | Step 1800 | Loss: 2.8097
+--> [EVAL Step 1800] infograph Test Acc: 24.55% | Peak so far: 24.85% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 8 (batch 210/230) | Step 1820 | Loss: 2.9556
+[infograph from none_resnet18] Epoch 8 (batch 230/230) | Step 1840 | Loss: 3.2715
+[infograph from none_resnet18] Epoch 9 (batch 20/230) | Step 1860 | Loss: 2.7105
+[infograph from none_resnet18] Epoch 9 (batch 40/230) | Step 1880 | Loss: 2.8207
+[infograph from none_resnet18] Epoch 9 (batch 60/230) | Step 1900 | Loss: 3.0540
+--> [EVAL Step 1900] infograph Test Acc: 24.45% | Peak so far: 24.85% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 9 (batch 80/230) | Step 1920 | Loss: 3.2965
+[infograph from none_resnet18] Epoch 9 (batch 100/230) | Step 1940 | Loss: 2.6538
+[infograph from none_resnet18] Epoch 9 (batch 120/230) | Step 1960 | Loss: 2.7691
+[infograph from none_resnet18] Epoch 9 (batch 140/230) | Step 1980 | Loss: 2.9311
+[infograph from none_resnet18] Epoch 9 (batch 160/230) | Step 2000 | Loss: 3.2956
+--> [EVAL Step 2000] infograph Test Acc: 24.65% | Peak so far: 24.85% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 9 (batch 180/230) | Step 2020 | Loss: 2.9032
+[infograph from none_resnet18] Epoch 9 (batch 200/230) | Step 2040 | Loss: 2.7254
+[infograph from none_resnet18] Epoch 9 (batch 220/230) | Step 2060 | Loss: 3.2524
+[infograph from none_resnet18] Epoch 10 (batch 10/230) | Step 2080 | Loss: 2.5867
+[infograph from none_resnet18] Epoch 10 (batch 30/230) | Step 2100 | Loss: 2.8724
+--> [EVAL Step 2100] infograph Test Acc: 25.25% | Peak so far: 25.25% (Patience window: 460 steps)
+[infograph from none_resnet18] Epoch 10 (batch 50/230) | Step 2120 | Loss: 3.0277
+[infograph from none_resnet18] Epoch 10 (batch 70/230) | Step 2140 | Loss: 3.0574
+[infograph from none_resnet18] Epoch 10 (batch 90/230) | Step 2160 | Loss: 3.2102
+[infograph from none_resnet18] Epoch 10 (batch 110/230) | Step 2180 | Loss: 2.7658
+[infograph from none_resnet18] Epoch 10 (batch 130/230) | Step 2200 | Loss: 2.7202
+--> [EVAL Step 2200] infograph Test Acc: 24.80% | Peak so far: 25.25% (Patience window: 460 steps)
+Convergence condition reached at step 2200!
+[DONE] Plateau: 25.25% | 95% Converged Step: 1700
+[SAVED] Final model saved to: models\converge_none_resnet18_to-infograph.pt
+[SAVED] Results saved to: results\converge_none_resnet18_to-infograph.json

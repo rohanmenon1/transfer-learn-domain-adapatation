@@ -41,6 +41,7 @@ STEPS_PER_EPOCH = {
 
 def parse_args():
     p = argparse.ArgumentParser(description="Convert experiment logs to CSV in exact maml-learn format")
+    p.add_argument("--backbone", default="resnet18", help="Backbone architecture filter/tag (default: resnet18)")
     p.add_argument("--logs-dir", type=Path, default=Path("logs"), help="Path to logs directory")
     p.add_argument("--results-dir", type=Path, default=Path("results"), help="Path to results directory")
     p.add_argument("--output-dir", type=Path, default=Path("results"), help="Directory where CSVs will be saved")
@@ -126,6 +127,7 @@ def parse_converge_json(json_path: Path) -> Optional[Dict[str, Any]]:
         "improvement": round(peak_acc_pct - init_acc_pct, 2),
         "trajectory": points,
         "result_json": json_path.name,
+        "backbone": data.get("backbone", args.get("backbone")),
     }
 
 
@@ -225,7 +227,7 @@ def compute_maml_format_record(r: Dict[str, Any], threshold_fraction: float = 0.
     s1 = r["source_1"]
     s2 = r["source_2"]
     target = r["target"]
-    backbone = "dinov3"
+    backbone = r.get("backbone") or "resnet18"
     per_class = 50
     seed = 0
 
@@ -333,7 +335,7 @@ def export_normalized_maml_json(r: Dict[str, Any], out_path: Path):
     data = {
         "args": {
             "experiment": f"{s1}_{s2}",
-            "backbone": "dinov3",
+            "backbone": r.get("backbone") or "resnet18",
             "targets": [tgt],
             "per_class": 50,
             "epochs": 10,
@@ -372,6 +374,8 @@ def main():
     # 1. Gather all converge runs from results JSON
     if args.results_dir.exists():
         for f in sorted(args.results_dir.glob("converge_*.json")):
+            if args.backbone and args.backbone not in f.name:
+                continue
             rec = parse_converge_json(f)
             if rec:
                 key = (rec["pair_label"], rec["target"])
@@ -380,6 +384,8 @@ def main():
     # 2. Gather from logs if missing
     if args.logs_dir.exists():
         for f in sorted(args.logs_dir.glob("converge_*.log")):
+            if args.backbone and args.backbone not in f.name:
+                continue
             stem = f.stem
             m = re.search(r"converge_(.+)_to-([a-z]+)$", stem)
             if not m:
@@ -408,7 +414,8 @@ def main():
 
     # A. Generate maml-compatible per-run JSONs
     for r in pair_records:
-        norm_name = f"ft_{r['source_1']}_{r['source_2']}_{r['target']}_dinov3_pc50_s0.json"
+        bb = r.get("backbone") or args.backbone
+        norm_name = f"ft_{r['source_1']}_{r['source_2']}_{r['target']}_{bb}_pc50_s0.json"
         export_normalized_maml_json(r, args.output_dir / norm_name)
 
     # B. Generate epochs_to_95_peak.csv and epochs_to_95_peak.json

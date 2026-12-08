@@ -12,6 +12,7 @@ from common import NUM_CLASSES, NUM_WORKERS, TEST_TF, TRAIN_TF, DomainNet, backb
 
 def parse_args():
     p = argparse.ArgumentParser()
+    p.add_argument("--backbone", default="resnet18")
     p.add_argument("--init", default="none")
     p.add_argument("--target", default="clipart")
     p.add_argument("--k", type=int, default=10)
@@ -43,7 +44,7 @@ def main():
         if str(seed) in runs:
             continue
         torch.manual_seed(seed)
-        model = backbone("dinov3", NUM_CLASSES)
+        model = backbone(args.backbone, NUM_CLASSES)
         shots = DomainNet(args.target, "train", per_class=args.k, seed=1000 + seed)
         if args.init == "none":
             shots.tf = TEST_TF

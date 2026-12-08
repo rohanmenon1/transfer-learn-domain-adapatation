@@ -1,0 +1,70 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u maml_domainnet.py --backbone resnet18 --domains quickdraw real --n-way 5 --k-shot 5 --q-query 5 --episodes 550 --meta-lr 1e-06 --inner-lr 0.001 --inner-steps 1 --meta-batch 4 --per-class 50 --seed 0 --output maml_quickdraw_real_resnet18_pretrained --pretrained ---
+
+[MAML INITIALIZATION] Backbone: resnet18 | Pretrained: True (From Scratch: False)
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1665.29it/s]
+quickdraw: 17,250 images, 345 eligible classes
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1863.86it/s]
+real: 17,164 images, 345 eligible classes
+Episode     1/550 | query loss 1.6542 | query acc 0.2000
+Episode    10/550 | query loss 1.6264 | query acc 0.1700
+Episode    20/550 | query loss 1.6060 | query acc 0.2100
+Episode    30/550 | query loss 1.6009 | query acc 0.2300
+Episode    40/550 | query loss 1.6179 | query acc 0.2300
+Episode    50/550 | query loss 1.6086 | query acc 0.1800
+Episode    60/550 | query loss 1.6219 | query acc 0.2200
+Episode    70/550 | query loss 1.6364 | query acc 0.1400
+Episode    80/550 | query loss 1.6307 | query acc 0.1600
+Episode    90/550 | query loss 1.6225 | query acc 0.1600
+Episode   100/550 | query loss 1.6238 | query acc 0.2000
+Episode   110/550 | query loss 1.6372 | query acc 0.1900
+Episode   120/550 | query loss 1.6077 | query acc 0.2200
+Episode   130/550 | query loss 1.6206 | query acc 0.1700
+Episode   140/550 | query loss 1.6147 | query acc 0.1800
+Episode   150/550 | query loss 1.6292 | query acc 0.1600
+Episode   160/550 | query loss 1.6152 | query acc 0.2100
+Episode   170/550 | query loss 1.6343 | query acc 0.2300
+Episode   180/550 | query loss 1.6459 | query acc 0.2300
+Episode   190/550 | query loss 1.5960 | query acc 0.2000
+Episode   200/550 | query loss 1.6251 | query acc 0.1500
+Episode   210/550 | query loss 1.6197 | query acc 0.1600
+Episode   220/550 | query loss 1.6028 | query acc 0.2700
+Episode   230/550 | query loss 1.6290 | query acc 0.2200
+Episode   240/550 | query loss 1.5873 | query acc 0.2600
+Episode   250/550 | query loss 1.6156 | query acc 0.1900
+Episode   260/550 | query loss 1.6365 | query acc 0.2400
+Episode   270/550 | query loss 1.6159 | query acc 0.2300
+Episode   280/550 | query loss 1.6311 | query acc 0.2800
+Episode   290/550 | query loss 1.5975 | query acc 0.2500
+Episode   300/550 | query loss 1.6109 | query acc 0.2000
+Episode   310/550 | query loss 1.6200 | query acc 0.1800
+Episode   320/550 | query loss 1.5906 | query acc 0.2700
+Episode   330/550 | query loss 1.6088 | query acc 0.2600
+Episode   340/550 | query loss 1.6352 | query acc 0.1400
+Episode   350/550 | query loss 1.6266 | query acc 0.2500
+Episode   360/550 | query loss 1.6167 | query acc 0.1900
+Episode   370/550 | query loss 1.6494 | query acc 0.1500
+Episode   380/550 | query loss 1.6023 | query acc 0.2500
+Episode   390/550 | query loss 1.6151 | query acc 0.2000
+Episode   400/550 | query loss 1.6142 | query acc 0.2600
+Episode   410/550 | query loss 1.6109 | query acc 0.2500
+Episode   420/550 | query loss 1.6132 | query acc 0.1500
+Episode   430/550 | query loss 1.6158 | query acc 0.1600
+Episode   440/550 | query loss 1.6156 | query acc 0.2200
+Episode   450/550 | query loss 1.5957 | query acc 0.2400
+Episode   460/550 | query loss 1.6230 | query acc 0.1900
+Episode   470/550 | query loss 1.6232 | query acc 0.2100
+Episode   480/550 | query loss 1.5999 | query acc 0.1700
+Episode   490/550 | query loss 1.6207 | query acc 0.2100
+Episode   500/550 | query loss 1.5972 | query acc 0.2800
+Episode   510/550 | query loss 1.5971 | query acc 0.2900
+Episode   520/550 | query loss 1.6127 | query acc 0.1900
+Episode   530/550 | query loss 1.6139 | query acc 0.1800
+Episode   540/550 | query loss 1.5982 | query acc 0.2300
+Episode   550/550 | query loss 1.6085 | query acc 0.2200
+Saved model to models/maml_quickdraw_real_resnet18_pretrained.pt
+Saved metrics to results/maml_quickdraw_real_resnet18_pretrained.json

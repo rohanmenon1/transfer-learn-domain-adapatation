@@ -1,0 +1,177 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u converge.py --backbone resnet18 --init none_resnet18 --target sketch --per-class 50 --patience 2 ---
+
+=================================================================
+[START] Target Adaptation: none_resnet18 -> sketch (backbone: resnet18)
+=================================================================
+Loading test dataset for sketch...
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]
+Fetching 1 files: 100%|██████████| 1/1 [00:00<00:00, 701.62it/s]
+Loaded 2000 test samples.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1256.16it/s]
+Starting from pretrained resnet18 backbone (no source pair init).
+Training dataset: 16365 samples (255 batches per epoch).
+[Init] Step 0 Initial Accuracy on sketch: 0.30%
+[sketch from none_resnet18] Epoch 1 (batch 20/255) | Step 20 | Loss: 5.8787
+[sketch from none_resnet18] Epoch 1 (batch 40/255) | Step 40 | Loss: 5.8237
+[sketch from none_resnet18] Epoch 1 (batch 60/255) | Step 60 | Loss: 5.7563
+[sketch from none_resnet18] Epoch 1 (batch 80/255) | Step 80 | Loss: 5.7693
+[sketch from none_resnet18] Epoch 1 (batch 100/255) | Step 100 | Loss: 5.6622
+--> [EVAL Step 100] sketch Test Acc: 2.80% | Peak so far: 2.80% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 1 (batch 120/255) | Step 120 | Loss: 5.5210
+[sketch from none_resnet18] Epoch 1 (batch 140/255) | Step 140 | Loss: 5.4454
+[sketch from none_resnet18] Epoch 1 (batch 160/255) | Step 160 | Loss: 5.4279
+[sketch from none_resnet18] Epoch 1 (batch 180/255) | Step 180 | Loss: 5.2075
+[sketch from none_resnet18] Epoch 1 (batch 200/255) | Step 200 | Loss: 5.1757
+--> [EVAL Step 200] sketch Test Acc: 13.65% | Peak so far: 13.65% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 1 (batch 220/255) | Step 220 | Loss: 4.8751
+[sketch from none_resnet18] Epoch 1 (batch 240/255) | Step 240 | Loss: 4.7122
+[sketch from none_resnet18] Epoch 2 (batch 5/255) | Step 260 | Loss: 4.3562
+[sketch from none_resnet18] Epoch 2 (batch 25/255) | Step 280 | Loss: 4.2903
+[sketch from none_resnet18] Epoch 2 (batch 45/255) | Step 300 | Loss: 4.1667
+--> [EVAL Step 300] sketch Test Acc: 20.90% | Peak so far: 20.90% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 2 (batch 65/255) | Step 320 | Loss: 4.1734
+[sketch from none_resnet18] Epoch 2 (batch 85/255) | Step 340 | Loss: 3.9354
+[sketch from none_resnet18] Epoch 2 (batch 105/255) | Step 360 | Loss: 3.9718
+[sketch from none_resnet18] Epoch 2 (batch 125/255) | Step 380 | Loss: 3.9500
+[sketch from none_resnet18] Epoch 2 (batch 145/255) | Step 400 | Loss: 3.7700
+--> [EVAL Step 400] sketch Test Acc: 26.70% | Peak so far: 26.70% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 2 (batch 165/255) | Step 420 | Loss: 3.6693
+[sketch from none_resnet18] Epoch 2 (batch 185/255) | Step 440 | Loss: 3.7832
+[sketch from none_resnet18] Epoch 2 (batch 205/255) | Step 460 | Loss: 3.2884
+[sketch from none_resnet18] Epoch 2 (batch 225/255) | Step 480 | Loss: 3.5677
+[sketch from none_resnet18] Epoch 2 (batch 245/255) | Step 500 | Loss: 2.9737
+--> [EVAL Step 500] sketch Test Acc: 30.45% | Peak so far: 30.45% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 3 (batch 10/255) | Step 520 | Loss: 3.2241
+[sketch from none_resnet18] Epoch 3 (batch 30/255) | Step 540 | Loss: 3.0771
+[sketch from none_resnet18] Epoch 3 (batch 50/255) | Step 560 | Loss: 3.1625
+[sketch from none_resnet18] Epoch 3 (batch 70/255) | Step 580 | Loss: 2.7727
+[sketch from none_resnet18] Epoch 3 (batch 90/255) | Step 600 | Loss: 2.8453
+--> [EVAL Step 600] sketch Test Acc: 32.95% | Peak so far: 32.95% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 3 (batch 110/255) | Step 620 | Loss: 3.2706
+[sketch from none_resnet18] Epoch 3 (batch 130/255) | Step 640 | Loss: 2.7183
+[sketch from none_resnet18] Epoch 3 (batch 150/255) | Step 660 | Loss: 3.0660
+[sketch from none_resnet18] Epoch 3 (batch 170/255) | Step 680 | Loss: 2.8513
+[sketch from none_resnet18] Epoch 3 (batch 190/255) | Step 700 | Loss: 2.8991
+--> [EVAL Step 700] sketch Test Acc: 35.00% | Peak so far: 35.00% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 3 (batch 210/255) | Step 720 | Loss: 2.9762
+[sketch from none_resnet18] Epoch 3 (batch 230/255) | Step 740 | Loss: 2.8941
+[sketch from none_resnet18] Epoch 3 (batch 250/255) | Step 760 | Loss: 2.8837
+[sketch from none_resnet18] Epoch 4 (batch 15/255) | Step 780 | Loss: 2.1513
+[sketch from none_resnet18] Epoch 4 (batch 35/255) | Step 800 | Loss: 2.6079
+--> [EVAL Step 800] sketch Test Acc: 36.95% | Peak so far: 36.95% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 4 (batch 55/255) | Step 820 | Loss: 2.8362
+[sketch from none_resnet18] Epoch 4 (batch 75/255) | Step 840 | Loss: 2.8395
+[sketch from none_resnet18] Epoch 4 (batch 95/255) | Step 860 | Loss: 2.6939
+[sketch from none_resnet18] Epoch 4 (batch 115/255) | Step 880 | Loss: 2.4124
+[sketch from none_resnet18] Epoch 4 (batch 135/255) | Step 900 | Loss: 2.9203
+--> [EVAL Step 900] sketch Test Acc: 39.20% | Peak so far: 39.20% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 4 (batch 155/255) | Step 920 | Loss: 2.8265
+[sketch from none_resnet18] Epoch 4 (batch 175/255) | Step 940 | Loss: 2.4197
+[sketch from none_resnet18] Epoch 4 (batch 195/255) | Step 960 | Loss: 2.2949
+[sketch from none_resnet18] Epoch 4 (batch 215/255) | Step 980 | Loss: 2.6445
+[sketch from none_resnet18] Epoch 4 (batch 235/255) | Step 1000 | Loss: 2.5299
+--> [EVAL Step 1000] sketch Test Acc: 40.25% | Peak so far: 40.25% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 4 (batch 255/255) | Step 1020 | Loss: 2.3028
+[sketch from none_resnet18] Epoch 5 (batch 20/255) | Step 1040 | Loss: 2.0664
+[sketch from none_resnet18] Epoch 5 (batch 40/255) | Step 1060 | Loss: 1.9236
+[sketch from none_resnet18] Epoch 5 (batch 60/255) | Step 1080 | Loss: 2.4104
+[sketch from none_resnet18] Epoch 5 (batch 80/255) | Step 1100 | Loss: 2.1083
+--> [EVAL Step 1100] sketch Test Acc: 40.45% | Peak so far: 40.45% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 5 (batch 100/255) | Step 1120 | Loss: 2.1977
+[sketch from none_resnet18] Epoch 5 (batch 120/255) | Step 1140 | Loss: 2.1079
+[sketch from none_resnet18] Epoch 5 (batch 140/255) | Step 1160 | Loss: 2.1021
+[sketch from none_resnet18] Epoch 5 (batch 160/255) | Step 1180 | Loss: 2.0598
+[sketch from none_resnet18] Epoch 5 (batch 180/255) | Step 1200 | Loss: 2.4192
+--> [EVAL Step 1200] sketch Test Acc: 41.50% | Peak so far: 41.50% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 5 (batch 200/255) | Step 1220 | Loss: 2.4111
+[sketch from none_resnet18] Epoch 5 (batch 220/255) | Step 1240 | Loss: 2.1257
+[sketch from none_resnet18] Epoch 5 (batch 240/255) | Step 1260 | Loss: 2.2292
+[sketch from none_resnet18] Epoch 6 (batch 5/255) | Step 1280 | Loss: 2.1490
+[sketch from none_resnet18] Epoch 6 (batch 25/255) | Step 1300 | Loss: 2.1593
+--> [EVAL Step 1300] sketch Test Acc: 42.15% | Peak so far: 42.15% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 6 (batch 45/255) | Step 1320 | Loss: 1.9249
+[sketch from none_resnet18] Epoch 6 (batch 65/255) | Step 1340 | Loss: 2.2417
+[sketch from none_resnet18] Epoch 6 (batch 85/255) | Step 1360 | Loss: 2.0673
+[sketch from none_resnet18] Epoch 6 (batch 105/255) | Step 1380 | Loss: 2.0971
+[sketch from none_resnet18] Epoch 6 (batch 125/255) | Step 1400 | Loss: 1.9154
+--> [EVAL Step 1400] sketch Test Acc: 42.15% | Peak so far: 42.15% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 6 (batch 145/255) | Step 1420 | Loss: 2.2818
+[sketch from none_resnet18] Epoch 6 (batch 165/255) | Step 1440 | Loss: 1.8219
+[sketch from none_resnet18] Epoch 6 (batch 185/255) | Step 1460 | Loss: 2.1150
+[sketch from none_resnet18] Epoch 6 (batch 205/255) | Step 1480 | Loss: 2.0377
+[sketch from none_resnet18] Epoch 6 (batch 225/255) | Step 1500 | Loss: 2.2960
+--> [EVAL Step 1500] sketch Test Acc: 44.15% | Peak so far: 44.15% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 6 (batch 245/255) | Step 1520 | Loss: 1.8794
+[sketch from none_resnet18] Epoch 7 (batch 10/255) | Step 1540 | Loss: 1.7855
+[sketch from none_resnet18] Epoch 7 (batch 30/255) | Step 1560 | Loss: 1.4677
+[sketch from none_resnet18] Epoch 7 (batch 50/255) | Step 1580 | Loss: 2.1466
+[sketch from none_resnet18] Epoch 7 (batch 70/255) | Step 1600 | Loss: 1.9042
+--> [EVAL Step 1600] sketch Test Acc: 43.85% | Peak so far: 44.15% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 7 (batch 90/255) | Step 1620 | Loss: 1.7447
+[sketch from none_resnet18] Epoch 7 (batch 110/255) | Step 1640 | Loss: 1.6653
+[sketch from none_resnet18] Epoch 7 (batch 130/255) | Step 1660 | Loss: 1.7314
+[sketch from none_resnet18] Epoch 7 (batch 150/255) | Step 1680 | Loss: 1.7566
+[sketch from none_resnet18] Epoch 7 (batch 170/255) | Step 1700 | Loss: 2.1430
+--> [EVAL Step 1700] sketch Test Acc: 44.50% | Peak so far: 44.50% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 7 (batch 190/255) | Step 1720 | Loss: 1.5659
+[sketch from none_resnet18] Epoch 7 (batch 210/255) | Step 1740 | Loss: 1.8578
+[sketch from none_resnet18] Epoch 7 (batch 230/255) | Step 1760 | Loss: 1.8375
+[sketch from none_resnet18] Epoch 7 (batch 250/255) | Step 1780 | Loss: 1.8268
+[sketch from none_resnet18] Epoch 8 (batch 15/255) | Step 1800 | Loss: 1.6580
+--> [EVAL Step 1800] sketch Test Acc: 45.00% | Peak so far: 45.00% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 8 (batch 35/255) | Step 1820 | Loss: 1.3593
+[sketch from none_resnet18] Epoch 8 (batch 55/255) | Step 1840 | Loss: 1.9935
+[sketch from none_resnet18] Epoch 8 (batch 75/255) | Step 1860 | Loss: 1.7897
+[sketch from none_resnet18] Epoch 8 (batch 95/255) | Step 1880 | Loss: 1.7588
+[sketch from none_resnet18] Epoch 8 (batch 115/255) | Step 1900 | Loss: 1.7795
+--> [EVAL Step 1900] sketch Test Acc: 45.10% | Peak so far: 45.10% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 8 (batch 135/255) | Step 1920 | Loss: 1.5313
+[sketch from none_resnet18] Epoch 8 (batch 155/255) | Step 1940 | Loss: 1.6165
+[sketch from none_resnet18] Epoch 8 (batch 175/255) | Step 1960 | Loss: 2.0085
+[sketch from none_resnet18] Epoch 8 (batch 195/255) | Step 1980 | Loss: 1.3430
+[sketch from none_resnet18] Epoch 8 (batch 215/255) | Step 2000 | Loss: 2.0436
+--> [EVAL Step 2000] sketch Test Acc: 46.05% | Peak so far: 46.05% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 8 (batch 235/255) | Step 2020 | Loss: 1.9274
+[sketch from none_resnet18] Epoch 8 (batch 255/255) | Step 2040 | Loss: 1.7099
+[sketch from none_resnet18] Epoch 9 (batch 20/255) | Step 2060 | Loss: 1.7965
+[sketch from none_resnet18] Epoch 9 (batch 40/255) | Step 2080 | Loss: 1.4869
+[sketch from none_resnet18] Epoch 9 (batch 60/255) | Step 2100 | Loss: 1.5397
+--> [EVAL Step 2100] sketch Test Acc: 45.40% | Peak so far: 46.05% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 9 (batch 80/255) | Step 2120 | Loss: 1.6883
+[sketch from none_resnet18] Epoch 9 (batch 100/255) | Step 2140 | Loss: 1.7829
+[sketch from none_resnet18] Epoch 9 (batch 120/255) | Step 2160 | Loss: 1.4848
+[sketch from none_resnet18] Epoch 9 (batch 140/255) | Step 2180 | Loss: 1.7325
+[sketch from none_resnet18] Epoch 9 (batch 160/255) | Step 2200 | Loss: 1.7680
+--> [EVAL Step 2200] sketch Test Acc: 46.80% | Peak so far: 46.80% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 9 (batch 180/255) | Step 2220 | Loss: 1.0912
+[sketch from none_resnet18] Epoch 9 (batch 200/255) | Step 2240 | Loss: 1.7101
+[sketch from none_resnet18] Epoch 9 (batch 220/255) | Step 2260 | Loss: 1.6597
+[sketch from none_resnet18] Epoch 9 (batch 240/255) | Step 2280 | Loss: 1.6017
+[sketch from none_resnet18] Epoch 10 (batch 5/255) | Step 2300 | Loss: 1.6338
+--> [EVAL Step 2300] sketch Test Acc: 46.95% | Peak so far: 46.95% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 10 (batch 25/255) | Step 2320 | Loss: 1.6334
+[sketch from none_resnet18] Epoch 10 (batch 45/255) | Step 2340 | Loss: 1.4490
+[sketch from none_resnet18] Epoch 10 (batch 65/255) | Step 2360 | Loss: 1.4459
+[sketch from none_resnet18] Epoch 10 (batch 85/255) | Step 2380 | Loss: 0.9919
+[sketch from none_resnet18] Epoch 10 (batch 105/255) | Step 2400 | Loss: 1.5892
+--> [EVAL Step 2400] sketch Test Acc: 46.40% | Peak so far: 46.95% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 10 (batch 125/255) | Step 2420 | Loss: 1.4181
+[sketch from none_resnet18] Epoch 10 (batch 145/255) | Step 2440 | Loss: 1.5033
+[sketch from none_resnet18] Epoch 10 (batch 165/255) | Step 2460 | Loss: 1.5290
+[sketch from none_resnet18] Epoch 10 (batch 185/255) | Step 2480 | Loss: 1.4982
+[sketch from none_resnet18] Epoch 10 (batch 205/255) | Step 2500 | Loss: 1.6760
+--> [EVAL Step 2500] sketch Test Acc: 47.65% | Peak so far: 47.65% (Patience window: 510 steps)
+[sketch from none_resnet18] Epoch 10 (batch 225/255) | Step 2520 | Loss: 1.8496
+[sketch from none_resnet18] Epoch 10 (batch 245/255) | Step 2540 | Loss: 1.9127
+[sketch from none_resnet18] Epoch 11 (batch 10/255) | Step 2560 | Loss: 1.2723
+[sketch from none_resnet18] Epoch 11 (batch 30/255) | Step 2580 | Loss: 1.7317
+[sketch from none_resnet18] Epoch 11 (batch 50/255) | Step 2600 | Loss: 1.4910
+--> [EVAL Step 2600] sketch Test Acc: 47.35% | Peak so far: 47.65% (Patience window: 510 steps)
+Convergence condition reached at step 2600!
+[DONE] Plateau: 47.65% | 95% Converged Step: 2000
+[SAVED] Final model saved to: models\converge_none_resnet18_to-sketch.pt
+[SAVED] Results saved to: results\converge_none_resnet18_to-sketch.json

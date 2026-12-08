@@ -11,6 +11,7 @@ from common import NUM_CLASSES, NUM_WORKERS, DomainNet, backbone
 
 def parse_args():
     p = argparse.ArgumentParser()
+    p.add_argument("--backbone", default=None, help="Backbone architecture (default: infer from init or resnet18)")
     p.add_argument("--init", default="none")
     p.add_argument("--target", default="clipart")
     p.add_argument("--per-class", type=int, default=50)
@@ -34,16 +35,31 @@ def main():
     Path("results").mkdir(exist_ok=True)
     Path("models").mkdir(exist_ok=True)
 
-    out = Path(f"results/converge_{args.init}_to-{args.target}.json")
-    model_out = Path(f"models/converge_{args.init}_to-{args.target}.pt")
-    last_ckpt = Path(f"models/converge_{args.init}_to-{args.target}_last.pt")
+    backbone_name = args.backbone
+    if not backbone_name:
+        if args.init and not args.init.startswith("none"):
+            for b in ["resnet18", "resnet-18", "dinov3", "resnet50", "resnet", "dino", "deit"]:
+                if b in args.init:
+                    backbone_name = b
+                    break
+    if not backbone_name:
+        backbone_name = "resnet18"
+
+    is_none = args.init == "none" or args.init.startswith("none_")
+    init_tag = args.init
+    if args.init == "none" and backbone_name != "dinov3":
+        init_tag = f"none_{backbone_name}"
+
+    out = Path(f"results/converge_{init_tag}_to-{args.target}.json")
+    model_out = Path(f"models/converge_{init_tag}_to-{args.target}.pt")
+    last_ckpt = Path(f"models/converge_{init_tag}_to-{args.target}_last.pt")
 
     if out.exists():
         print(f"[SKIP] Results already exist: {out}", flush=True)
         raise SystemExit
 
     print(f"\n{'=' * 65}")
-    print(f"[START] Target Adaptation: {args.init} -> {args.target}")
+    print(f"[START] Target Adaptation: {init_tag} -> {args.target} (backbone: {backbone_name})")
     print(f"{'=' * 65}", flush=True)
 
     torch.manual_seed(0)
@@ -53,14 +69,14 @@ def main():
     total_test_len = len(test.dataset)
     print(f"Loaded {total_test_len} test samples.", flush=True)
 
-    model = backbone("dinov3", NUM_CLASSES)
+    model = backbone(backbone_name, NUM_CLASSES)
     data = DomainNet(args.target, "train", train=True, per_class=args.per_class)
-    if args.init != "none":
+    if not is_none:
         init_path = Path(f"models/{args.init}.pt")
         print(f"Loading initialization weights from {init_path}...", flush=True)
         model.load_state_dict(torch.load(init_path))
     else:
-        print("Starting from pretrained DINOv3 backbone (no source pair init).", flush=True)
+        print(f"Starting from pretrained {backbone_name} backbone (no source pair init).", flush=True)
 
     train = DataLoader(
         data,
@@ -150,7 +166,7 @@ def main():
     converged_at_step = next((s for s, a in curve if a >= thresh_95), None)
 
     source_1, source_2, experiment = None, None, None
-    if args.init != "none":
+    if not is_none:
         for part in args.init.split("_"):
             if "+" in part:
                 s_parts = part.split("+")
@@ -169,6 +185,7 @@ def main():
     ]
 
     args_dict = vars(args).copy()
+    args_dict["backbone"] = backbone_name
     if experiment:
         args_dict["experiment"] = experiment
         args_dict["source_1"] = source_1
@@ -176,11 +193,12 @@ def main():
 
     out.write_text(json.dumps({
         "args": args_dict,
+        "backbone": backbone_name,
         "domain": args.target,
         "source_1": source_1,
         "source_2": source_2,
         "experiment": experiment,
-        "pair_label": f"{source_1}+{source_2}" if source_1 and source_2 else args.init,
+        "pair_label": f"{source_1}+{source_2}" if source_1 and source_2 else init_tag,
         "steps_per_epoch": len(train),
         "initial_accuracy": curve[0][1],
         "final_accuracy": curve[-1][1],

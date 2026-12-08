@@ -34,6 +34,9 @@ BACKBONES = {
     "dino": "vit_small_patch16_224.dino",
     "deit": "deit_small_patch16_224.fb_in1k",
     "resnet": "resnet50.tv_in1k",
+    "resnet50": "resnet50.tv_in1k",
+    "resnet18": "resnet18.a1_in1k",
+    "resnet-18": "resnet18.a1_in1k",
 }
 
 BICUBIC = T.InterpolationMode.BICUBIC

@@ -1,0 +1,85 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u maml_domainnet.py --backbone resnet18 --domains clipart infograph --n-way 5 --k-shot 5 --q-query 5 --episodes 550 --meta-lr 1e-06 --inner-lr 0.001 --inner-steps 1 --meta-batch 4 --per-class 50 --seed 0 --output maml_clipart_infograph_resnet18 ---
+
+[MAML INITIALIZATION] Backbone: resnet18 | Pretrained: False (From Scratch: True)
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1259.80it/s]
+clipart: 15,911 images, 341 eligible classes
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1169.85it/s]
+infograph: 14,732 images, 341 eligible classes
+Episode     1/550 | query loss 1.5932 | query acc 0.2200
+Episode    10/550 | query loss 1.6138 | query acc 0.2300
+Episode    20/550 | query loss 1.6125 | query acc 0.2400
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u maml_domainnet.py --backbone resnet18 --domains clipart infograph --n-way 5 --k-shot 5 --q-query 5 --episodes 550 --meta-lr 1e-06 --inner-lr 0.001 --inner-steps 1 --meta-batch 4 --per-class 1000 --seed 0 --output maml_clipart_infograph_resnet18 ---
+
+[MAML INITIALIZATION] Backbone: resnet18 | Pretrained: False (From Scratch: True)
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1466.88it/s]
+clipart: 33,525 images, 341 eligible classes
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1467.39it/s]
+infograph: 36,023 images, 341 eligible classes
+Episode     1/550 | query loss 1.5938 | query acc 0.2300
+Episode    10/550 | query loss 1.6228 | query acc 0.1500
+Episode    20/550 | query loss 1.6336 | query acc 0.1000
+Episode    30/550 | query loss 1.6304 | query acc 0.1900
+Episode    40/550 | query loss 1.6100 | query acc 0.2300
+Episode    50/550 | query loss 1.6373 | query acc 0.1600
+Episode    60/550 | query loss 1.6189 | query acc 0.2100
+Episode    70/550 | query loss 1.6059 | query acc 0.2100
+Episode    80/550 | query loss 1.6226 | query acc 0.1600
+Episode    90/550 | query loss 1.6243 | query acc 0.1600
+Episode   100/550 | query loss 1.5971 | query acc 0.2500
+Episode   110/550 | query loss 1.6242 | query acc 0.2000
+Episode   120/550 | query loss 1.6406 | query acc 0.2300
+Episode   130/550 | query loss 1.6238 | query acc 0.1700
+Episode   140/550 | query loss 1.6262 | query acc 0.1700
+Episode   150/550 | query loss 1.6238 | query acc 0.1700
+Episode   160/550 | query loss 1.6148 | query acc 0.2200
+Episode   170/550 | query loss 1.6122 | query acc 0.1800
+Episode   180/550 | query loss 1.6080 | query acc 0.2400
+Episode   190/550 | query loss 1.6129 | query acc 0.2000
+Episode   200/550 | query loss 1.6042 | query acc 0.2400
+Episode   210/550 | query loss 1.6354 | query acc 0.2200
+Episode   220/550 | query loss 1.6239 | query acc 0.2000
+Episode   230/550 | query loss 1.6367 | query acc 0.1100
+Episode   240/550 | query loss 1.6407 | query acc 0.1300
+Episode   250/550 | query loss 1.6241 | query acc 0.1300
+Episode   260/550 | query loss 1.6051 | query acc 0.2000
+Episode   270/550 | query loss 1.6321 | query acc 0.1600
+Episode   280/550 | query loss 1.6171 | query acc 0.1900
+Episode   290/550 | query loss 1.6227 | query acc 0.1800
+Episode   300/550 | query loss 1.6224 | query acc 0.1800
+Episode   310/550 | query loss 1.5901 | query acc 0.3000
+Episode   320/550 | query loss 1.6076 | query acc 0.2200
+Episode   330/550 | query loss 1.5975 | query acc 0.2900
+Episode   340/550 | query loss 1.6013 | query acc 0.2800
+Episode   350/550 | query loss 1.6331 | query acc 0.1700
+Episode   360/550 | query loss 1.6278 | query acc 0.1700
+Episode   370/550 | query loss 1.6084 | query acc 0.2100
+Episode   380/550 | query loss 1.6234 | query acc 0.1900
+Episode   390/550 | query loss 1.5861 | query acc 0.3500
+Episode   400/550 | query loss 1.6040 | query acc 0.2700
+Episode   410/550 | query loss 1.6255 | query acc 0.1500
+Episode   420/550 | query loss 1.6132 | query acc 0.2600
+Episode   430/550 | query loss 1.6081 | query acc 0.2400
+Episode   440/550 | query loss 1.6169 | query acc 0.1800
+Episode   450/550 | query loss 1.6117 | query acc 0.2700
+Episode   460/550 | query loss 1.6054 | query acc 0.1900
+Episode   470/550 | query loss 1.6201 | query acc 0.2100
+Episode   480/550 | query loss 1.6264 | query acc 0.1300
+Episode   490/550 | query loss 1.6165 | query acc 0.2200
+Episode   500/550 | query loss 1.6352 | query acc 0.1800
+Episode   510/550 | query loss 1.6039 | query acc 0.2600
+Episode   520/550 | query loss 1.6064 | query acc 0.2000
+Episode   530/550 | query loss 1.6274 | query acc 0.1800
+Episode   540/550 | query loss 1.6222 | query acc 0.2300
+Episode   550/550 | query loss 1.6270 | query acc 0.2100
+Saved model to models/maml_clipart_infograph_resnet18.pt
+Saved metrics to results/maml_clipart_infograph_resnet18.json

@@ -1,0 +1,81 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{whale}
+
+% Clean color palette
+\definecolor{NavyBlue}{HTML}{003366}
+\definecolor{OkabeBlue}{HTML}{0072B2}
+\definecolor{DarkSlate}{HTML}{222222}
+
+\setbeamercolor{palette primary}{bg=NavyBlue,fg=white}
+\setbeamercolor{palette secondary}{bg=OkabeBlue,fg=white}
+\setbeamercolor{palette tertiary}{bg=NavyBlue,fg=white}
+\setbeamercolor{titlelike}{parent=palette primary}
+\setbeamercolor{structure}{fg=OkabeBlue}
+\setbeamercolor{block title}{bg=OkabeBlue!20,fg=NavyBlue}
+\setbeamercolor{block body}{bg=gray!10,fg=DarkSlate}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage{amsmath,amssymb}
+
+\title{Model-Agnostic Meta-Learning (MAML)}
+\subtitle{A High-Level Overview}
+\author{CS 573: Transfer Learning \& Domain Adaptation}
+\date{}
+
+\begin{document}
+
+% -------------------------------------------------------------
+% Slide 1: What is MAML?
+% -------------------------------------------------------------
+\begin{frame}{What is MAML? (The Big Idea)}
+  \begin{itemize}
+    \setlength{\itemsep}{1.1em}
+    \item \textbf{The Goal: ``Learning to Learn''} \\
+    Standard training optimizes weights to solve \textbf{one specific task}. \\
+    MAML optimizes weights to find a \textbf{starting point} that can adapt to \textbf{any new task} in just 1--2 gradient steps.
+
+    \item \textbf{The Intuition: Learning Foundations vs. Memorizing} \\
+    Instead of mastering French alone, MAML learns the common linguistic roots so you can pick up \textit{any} language with minimal practice.
+
+    \item \textbf{Why ``Model-Agnostic''?} \\
+    It requires no special architectures or memory networks. It works on \textbf{any} model trained with standard gradient descent (CNNs, Transformers, MLPs).
+  \end{itemize}
+\end{frame}
+
+% -------------------------------------------------------------
+% Slide 2: How It Works
+% -------------------------------------------------------------
+\begin{frame}{How MAML Works (Two Nested Loops)}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{1. Inner Loop (Practice on a Task)}
+        \begin{itemize}
+          \setlength{\itemsep}{0.5em}
+          \item Take a task and a few training examples.
+          \item Take 1--2 quick gradient steps.
+          \item Produce temporary adapted weights.
+        \end{itemize}
+      \end{block}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \begin{block}{2. Outer Loop (Improve the Start)}
+        \begin{itemize}
+          \setlength{\itemsep}{0.5em}
+          \item Test the adapted weights on fresh examples.
+          \item Update the \textbf{initial weights} so future adaptations are even faster and more accurate.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+
+  \vspace{1.2em}
+  \begin{alertblock}{Key Takeaway}
+    MAML does not learn a final model---it learns the \textbf{ideal starting point} for rapid adaptation.
+  \end{alertblock}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,70 @@
+
+--- Started: C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe -u maml_domainnet.py --backbone resnet18 --domains clipart real --n-way 5 --k-shot 5 --q-query 5 --episodes 550 --meta-lr 1e-06 --inner-lr 0.001 --inner-steps 1 --meta-batch 4 --per-class 1000 --seed 0 --output maml_clipart_real_resnet18 ---
+
+[MAML INITIALIZATION] Backbone: resnet18 | Pretrained: False (From Scratch: True)
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1464.83it/s]
+clipart: 33,525 images, 341 eligible classes
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1171.92it/s]
+real: 120,906 images, 345 eligible classes
+Episode     1/550 | query loss 1.6390 | query acc 0.1500
+Episode    10/550 | query loss 1.6156 | query acc 0.2200
+Episode    20/550 | query loss 1.6057 | query acc 0.1800
+Episode    30/550 | query loss 1.6286 | query acc 0.1800
+Episode    40/550 | query loss 1.6145 | query acc 0.2600
+Episode    50/550 | query loss 1.6191 | query acc 0.2200
+Episode    60/550 | query loss 1.6109 | query acc 0.2400
+Episode    70/550 | query loss 1.6011 | query acc 0.2500
+Episode    80/550 | query loss 1.6045 | query acc 0.2800
+Episode    90/550 | query loss 1.6252 | query acc 0.1500
+Episode   100/550 | query loss 1.6285 | query acc 0.2100
+Episode   110/550 | query loss 1.6221 | query acc 0.1900
+Episode   120/550 | query loss 1.6269 | query acc 0.1400
+Episode   130/550 | query loss 1.6395 | query acc 0.1300
+Episode   140/550 | query loss 1.6279 | query acc 0.2000
+Episode   150/550 | query loss 1.6077 | query acc 0.2200
+Episode   160/550 | query loss 1.6155 | query acc 0.2200
+Episode   170/550 | query loss 1.6025 | query acc 0.2100
+Episode   180/550 | query loss 1.6143 | query acc 0.2400
+Episode   190/550 | query loss 1.6030 | query acc 0.3000
+Episode   200/550 | query loss 1.6076 | query acc 0.1800
+Episode   210/550 | query loss 1.6271 | query acc 0.2200
+Episode   220/550 | query loss 1.5999 | query acc 0.2700
+Episode   230/550 | query loss 1.6330 | query acc 0.1400
+Episode   240/550 | query loss 1.6311 | query acc 0.1600
+Episode   250/550 | query loss 1.6203 | query acc 0.1600
+Episode   260/550 | query loss 1.5946 | query acc 0.2100
+Episode   270/550 | query loss 1.6333 | query acc 0.1400
+Episode   280/550 | query loss 1.6428 | query acc 0.1300
+Episode   290/550 | query loss 1.6260 | query acc 0.1600
+Episode   300/550 | query loss 1.6067 | query acc 0.1900
+Episode   310/550 | query loss 1.5956 | query acc 0.2800
+Episode   320/550 | query loss 1.6034 | query acc 0.2600
+Episode   330/550 | query loss 1.6005 | query acc 0.3100
+Episode   340/550 | query loss 1.5795 | query acc 0.2900
+Episode   350/550 | query loss 1.6224 | query acc 0.1800
+Episode   360/550 | query loss 1.6040 | query acc 0.2800
+Episode   370/550 | query loss 1.6040 | query acc 0.2400
+Episode   380/550 | query loss 1.6211 | query acc 0.2500
+Episode   390/550 | query loss 1.5955 | query acc 0.3100
+Episode   400/550 | query loss 1.5992 | query acc 0.2700
+Episode   410/550 | query loss 1.6134 | query acc 0.1300
+Episode   420/550 | query loss 1.6176 | query acc 0.2100
+Episode   430/550 | query loss 1.6021 | query acc 0.2100
+Episode   440/550 | query loss 1.6258 | query acc 0.0900
+Episode   450/550 | query loss 1.6168 | query acc 0.2200
+Episode   460/550 | query loss 1.5991 | query acc 0.2300
+Episode   470/550 | query loss 1.6264 | query acc 0.1800
+Episode   480/550 | query loss 1.6335 | query acc 0.1100
+Episode   490/550 | query loss 1.6074 | query acc 0.1800
+Episode   500/550 | query loss 1.6253 | query acc 0.2000
+Episode   510/550 | query loss 1.6161 | query acc 0.2000
+Episode   520/550 | query loss 1.6059 | query acc 0.2500
+Episode   530/550 | query loss 1.6017 | query acc 0.1700
+Episode   540/550 | query loss 1.6087 | query acc 0.2500
+Episode   550/550 | query loss 1.6321 | query acc 0.2200
+Saved model to models/maml_clipart_real_resnet18.pt
+Saved metrics to results/maml_clipart_real_resnet18.json

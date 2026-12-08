@@ -1,0 +1,81 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{whale}
+
+% Clean color palette
+\definecolor{NavyBlue}{HTML}{003366}
+\definecolor{OkabeBlue}{HTML}{0072B2}
+\definecolor{DarkSlate}{HTML}{222222}
+
+\setbeamercolor{palette primary}{bg=NavyBlue,fg=white}
+\setbeamercolor{palette secondary}{bg=OkabeBlue,fg=white}
+\setbeamercolor{palette tertiary}{bg=NavyBlue,fg=white}
+\setbeamercolor{titlelike}{parent=palette primary}
+\setbeamercolor{structure}{fg=OkabeBlue}
+\setbeamercolor{block title}{bg=OkabeBlue!20,fg=NavyBlue}
+\setbeamercolor{block body}{bg=gray!10,fg=DarkSlate}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\usepackage{amsmath,amssymb}
+
+\title{MAML and Fine-Tuning}
+\subtitle{How Meta-Learning Relates to Transfer Learning}
+\author{CS 573: Transfer Learning \& Domain Adaptation}
+\date{}
+
+\begin{document}
+
+% -------------------------------------------------------------
+% Slide 1: Fine-Tuning vs. MAML
+% -------------------------------------------------------------
+\begin{frame}{Standard Fine-Tuning vs. MAML}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Standard Fine-Tuning}
+        \begin{itemize}
+          \setlength{\itemsep}{0.6em}
+          \item \textbf{Pre-training:} Train heavily on a source dataset until loss is minimized.
+          \item \textbf{Transfer:} Fine-tune those weights on a target dataset.
+          \item \textbf{Limitation:} Source features may be over-specialized; if domains differ, adaptation can be slow or get stuck.
+        \end{itemize}
+      \end{block}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \begin{block}{MAML}
+        \begin{itemize}
+          \setlength{\itemsep}{0.6em}
+          \item \textbf{Meta-training:} Train across many tasks specifically to find weights that \textit{adapt quickly}.
+          \item \textbf{Transfer:} Fine-tune the meta-weights on the new target task.
+          \item \textbf{Advantage:} The starting point is intentionally sensitive and flexible, not biased toward one domain.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% -------------------------------------------------------------
+% Slide 2: The Core Connection
+% -------------------------------------------------------------
+\begin{frame}{The Fundamental Connection}
+  \begin{itemize}
+    \setlength{\itemsep}{1.1em}
+    \item \textbf{Fine-Tuning IS MAML's Inner Loop} \\
+    MAML does not replace fine-tuning---it \textbf{trains a model to be easily fine-tuned}. When MAML is deployed on a new task, it literally runs standard gradient fine-tuning.
+
+    \item \textbf{Impact on Domain Adaptation} \\
+    \begin{itemize}
+      \setlength{\itemsep}{0.4em}
+      \item Standard fine-tuning speed depends heavily on domain distance (e.g., high OTDD distance = slower convergence).
+      \item MAML initializes at a shared, neutral point, making adaptation fast regardless of how far the new domain is.
+    \end{itemize}
+
+    \item \textbf{Summary} \\
+    Standard fine-tuning \textbf{reuses fixed knowledge}. \\
+    MAML prepares the network for \textbf{rapid new learning}.
+  \end{itemize}
+\end{frame}
+
+\end{document}

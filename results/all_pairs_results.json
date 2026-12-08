@@ -3,480 +3,480 @@
     "source_1": "clipart",
     "source_2": "infograph",
     "target": "painting",
-    "initial_accuracy": 0.5735,
-    "final_accuracy": 0.7245,
-    "improvement": 0.151
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.5205,
+    "improvement": 0.519
   },
   {
     "source_1": "clipart",
     "source_2": "infograph",
     "target": "quickdraw",
-    "initial_accuracy": 0.1425,
-    "final_accuracy": 0.6375,
-    "improvement": 0.495
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.428,
+    "improvement": 0.427
   },
   {
     "source_1": "clipart",
     "source_2": "infograph",
     "target": "real",
-    "initial_accuracy": 0.7065,
-    "final_accuracy": 0.8145,
-    "improvement": 0.108
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.7,
+    "improvement": 0.697
   },
   {
     "source_1": "clipart",
     "source_2": "infograph",
     "target": "sketch",
-    "initial_accuracy": 0.561,
-    "final_accuracy": 0.668,
-    "improvement": 0.107
+    "initial_accuracy": 0.0045,
+    "final_accuracy": 0.438,
+    "improvement": 0.4335
   },
   {
     "source_1": "clipart",
     "source_2": "painting",
     "target": "infograph",
-    "initial_accuracy": 0.3255,
-    "final_accuracy": 0.474,
-    "improvement": 0.1485
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.233,
+    "improvement": 0.2315
   },
   {
     "source_1": "clipart",
     "source_2": "painting",
     "target": "quickdraw",
-    "initial_accuracy": 0.139,
-    "final_accuracy": 0.6555,
-    "improvement": 0.5165
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.4325,
+    "improvement": 0.4315
   },
   {
     "source_1": "clipart",
     "source_2": "painting",
     "target": "real",
-    "initial_accuracy": 0.717,
-    "final_accuracy": 0.8195,
-    "improvement": 0.1025
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.6995,
+    "improvement": 0.6965
   },
   {
     "source_1": "clipart",
     "source_2": "painting",
     "target": "sketch",
-    "initial_accuracy": 0.5705,
-    "final_accuracy": 0.6755,
-    "improvement": 0.105
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.437,
+    "improvement": 0.433
   },
   {
     "source_1": "clipart",
     "source_2": "quickdraw",
     "target": "infograph",
-    "initial_accuracy": 0.288,
-    "final_accuracy": 0.469,
-    "improvement": 0.181
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.237,
+    "improvement": 0.2355
   },
   {
     "source_1": "clipart",
     "source_2": "quickdraw",
     "target": "painting",
-    "initial_accuracy": 0.476,
-    "final_accuracy": 0.7305,
-    "improvement": 0.2545
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.52,
+    "improvement": 0.5185
   },
   {
     "source_1": "clipart",
     "source_2": "quickdraw",
     "target": "real",
-    "initial_accuracy": 0.6215,
-    "final_accuracy": 0.813,
-    "improvement": 0.1915
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.7005,
+    "improvement": 0.6975
   },
   {
     "source_1": "clipart",
     "source_2": "quickdraw",
     "target": "sketch",
-    "initial_accuracy": 0.516,
-    "final_accuracy": 0.6765,
-    "improvement": 0.1605
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.438,
+    "improvement": 0.434
   },
   {
     "source_1": "clipart",
     "source_2": "real",
     "target": "infograph",
-    "initial_accuracy": 0.346,
-    "final_accuracy": 0.4725,
-    "improvement": 0.1265
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.2365,
+    "improvement": 0.235
   },
   {
     "source_1": "clipart",
     "source_2": "real",
     "target": "painting",
-    "initial_accuracy": 0.5915,
-    "final_accuracy": 0.7285,
-    "improvement": 0.137
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.5255,
+    "improvement": 0.524
   },
   {
     "source_1": "clipart",
     "source_2": "real",
     "target": "quickdraw",
-    "initial_accuracy": 0.1335,
-    "final_accuracy": 0.6385,
-    "improvement": 0.505
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.429,
+    "improvement": 0.428
   },
   {
     "source_1": "clipart",
     "source_2": "real",
     "target": "sketch",
-    "initial_accuracy": 0.5775,
-    "final_accuracy": 0.6775,
-    "improvement": 0.1
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.438,
+    "improvement": 0.434
   },
   {
     "source_1": "clipart",
     "source_2": "sketch",
     "target": "infograph",
-    "initial_accuracy": 0.3315,
-    "final_accuracy": 0.468,
-    "improvement": 0.1365
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.2365,
+    "improvement": 0.235
   },
   {
     "source_1": "clipart",
     "source_2": "sketch",
     "target": "painting",
-    "initial_accuracy": 0.5685,
-    "final_accuracy": 0.7175,
-    "improvement": 0.149
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.5205,
+    "improvement": 0.5195
   },
   {
     "source_1": "clipart",
     "source_2": "sketch",
     "target": "quickdraw",
-    "initial_accuracy": 0.181,
-    "final_accuracy": 0.652,
-    "improvement": 0.471
+    "initial_accuracy": 0.0005,
+    "final_accuracy": 0.4295,
+    "improvement": 0.429
   },
   {
     "source_1": "clipart",
     "source_2": "sketch",
     "target": "real",
-    "initial_accuracy": 0.702,
-    "final_accuracy": 0.812,
-    "improvement": 0.11
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.698,
+    "improvement": 0.695
   },
   {
     "source_1": "infograph",
     "source_2": "painting",
     "target": "clipart",
-    "initial_accuracy": 0.5555,
-    "final_accuracy": 0.7805,
-    "improvement": 0.225
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.5715,
+    "improvement": 0.569
   },
   {
     "source_1": "infograph",
     "source_2": "painting",
     "target": "quickdraw",
-    "initial_accuracy": 0.1055,
-    "final_accuracy": 0.636,
-    "improvement": 0.5305
+    "initial_accuracy": 0.0005,
+    "final_accuracy": 0.4285,
+    "improvement": 0.428
   },
   {
     "source_1": "infograph",
     "source_2": "painting",
     "target": "real",
-    "initial_accuracy": 0.6995,
-    "final_accuracy": 0.8175,
-    "improvement": 0.118
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.699,
+    "improvement": 0.696
   },
   {
     "source_1": "infograph",
     "source_2": "painting",
     "target": "sketch",
-    "initial_accuracy": 0.509,
-    "final_accuracy": 0.674,
-    "improvement": 0.165
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.437,
+    "improvement": 0.433
   },
   {
     "source_1": "infograph",
     "source_2": "quickdraw",
     "target": "clipart",
-    "initial_accuracy": 0.509,
-    "final_accuracy": 0.772,
-    "improvement": 0.263
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.571,
+    "improvement": 0.5685
   },
   {
     "source_1": "infograph",
     "source_2": "quickdraw",
     "target": "painting",
-    "initial_accuracy": 0.478,
-    "final_accuracy": 0.722,
-    "improvement": 0.244
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.52,
+    "improvement": 0.5185
   },
   {
     "source_1": "infograph",
     "source_2": "quickdraw",
     "target": "real",
-    "initial_accuracy": 0.62,
-    "final_accuracy": 0.818,
-    "improvement": 0.198
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.6995,
+    "improvement": 0.6965
   },
   {
     "source_1": "infograph",
     "source_2": "quickdraw",
     "target": "sketch",
-    "initial_accuracy": 0.4725,
-    "final_accuracy": 0.6645,
-    "improvement": 0.192
+    "initial_accuracy": 0.0045,
+    "final_accuracy": 0.4345,
+    "improvement": 0.43
   },
   {
     "source_1": "infograph",
     "source_2": "real",
     "target": "clipart",
-    "initial_accuracy": 0.583,
-    "final_accuracy": 0.7665,
-    "improvement": 0.1835
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.57,
+    "improvement": 0.5675
   },
   {
     "source_1": "infograph",
     "source_2": "real",
     "target": "painting",
-    "initial_accuracy": 0.582,
-    "final_accuracy": 0.726,
-    "improvement": 0.144
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.522,
+    "improvement": 0.5205
   },
   {
     "source_1": "infograph",
     "source_2": "real",
     "target": "quickdraw",
-    "initial_accuracy": 0.0915,
-    "final_accuracy": 0.6385,
-    "improvement": 0.547
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.4315,
+    "improvement": 0.4305
   },
   {
     "source_1": "infograph",
     "source_2": "real",
     "target": "sketch",
-    "initial_accuracy": 0.511,
-    "final_accuracy": 0.676,
-    "improvement": 0.165
+    "initial_accuracy": 0.0035,
+    "final_accuracy": 0.4355,
+    "improvement": 0.432
   },
   {
     "source_1": "infograph",
     "source_2": "sketch",
     "target": "clipart",
-    "initial_accuracy": 0.629,
-    "final_accuracy": 0.7735,
-    "improvement": 0.1445
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.569,
+    "improvement": 0.5665
   },
   {
     "source_1": "infograph",
     "source_2": "sketch",
     "target": "painting",
-    "initial_accuracy": 0.578,
-    "final_accuracy": 0.724,
-    "improvement": 0.146
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.523,
+    "improvement": 0.5215
   },
   {
     "source_1": "infograph",
     "source_2": "sketch",
     "target": "quickdraw",
-    "initial_accuracy": 0.157,
-    "final_accuracy": 0.6415,
-    "improvement": 0.4845
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.429,
+    "improvement": 0.428
   },
   {
     "source_1": "infograph",
     "source_2": "sketch",
     "target": "real",
-    "initial_accuracy": 0.7105,
-    "final_accuracy": 0.8165,
-    "improvement": 0.106
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.699,
+    "improvement": 0.696
   },
   {
     "source_1": "painting",
     "source_2": "quickdraw",
     "target": "clipart",
-    "initial_accuracy": 0.544,
-    "final_accuracy": 0.776,
-    "improvement": 0.232
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.5695,
+    "improvement": 0.567
   },
   {
     "source_1": "painting",
     "source_2": "quickdraw",
     "target": "infograph",
-    "initial_accuracy": 0.2845,
-    "final_accuracy": 0.4595,
-    "improvement": 0.175
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.235,
+    "improvement": 0.2335
   },
   {
     "source_1": "painting",
     "source_2": "quickdraw",
     "target": "real",
-    "initial_accuracy": 0.638,
-    "final_accuracy": 0.81,
-    "improvement": 0.172
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.697,
+    "improvement": 0.694
   },
   {
     "source_1": "painting",
     "source_2": "quickdraw",
     "target": "sketch",
-    "initial_accuracy": 0.499,
-    "final_accuracy": 0.6825,
-    "improvement": 0.1835
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.4355,
+    "improvement": 0.4315
   },
   {
     "source_1": "painting",
     "source_2": "real",
     "target": "clipart",
-    "initial_accuracy": 0.58,
-    "final_accuracy": 0.776,
-    "improvement": 0.196
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.5695,
+    "improvement": 0.567
   },
   {
     "source_1": "painting",
     "source_2": "real",
     "target": "infograph",
-    "initial_accuracy": 0.3255,
-    "final_accuracy": 0.4705,
-    "improvement": 0.145
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.2375,
+    "improvement": 0.236
   },
   {
     "source_1": "painting",
     "source_2": "real",
     "target": "quickdraw",
-    "initial_accuracy": 0.084,
-    "final_accuracy": 0.6385,
-    "improvement": 0.5545
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.4325,
+    "improvement": 0.4315
   },
   {
     "source_1": "painting",
     "source_2": "real",
     "target": "sketch",
-    "initial_accuracy": 0.5115,
-    "final_accuracy": 0.684,
-    "improvement": 0.1725
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.4345,
+    "improvement": 0.4305
   },
   {
     "source_1": "painting",
     "source_2": "sketch",
     "target": "clipart",
-    "initial_accuracy": 0.626,
-    "final_accuracy": 0.772,
-    "improvement": 0.146
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.5725,
+    "improvement": 0.57
   },
   {
     "source_1": "painting",
     "source_2": "sketch",
     "target": "infograph",
-    "initial_accuracy": 0.3285,
-    "final_accuracy": 0.4745,
-    "improvement": 0.146
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.2345,
+    "improvement": 0.233
   },
   {
     "source_1": "painting",
     "source_2": "sketch",
     "target": "quickdraw",
-    "initial_accuracy": 0.1615,
-    "final_accuracy": 0.639,
-    "improvement": 0.4775
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.4315,
+    "improvement": 0.4305
   },
   {
     "source_1": "painting",
     "source_2": "sketch",
     "target": "real",
-    "initial_accuracy": 0.7035,
-    "final_accuracy": 0.822,
-    "improvement": 0.1185
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.698,
+    "improvement": 0.695
   },
   {
     "source_1": "quickdraw",
     "source_2": "real",
     "target": "clipart",
-    "initial_accuracy": 0.569,
-    "final_accuracy": 0.7705,
-    "improvement": 0.2015
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.5695,
+    "improvement": 0.567
   },
   {
     "source_1": "quickdraw",
     "source_2": "real",
     "target": "infograph",
-    "initial_accuracy": 0.303,
-    "final_accuracy": 0.4675,
-    "improvement": 0.1645
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.236,
+    "improvement": 0.2345
   },
   {
     "source_1": "quickdraw",
     "source_2": "real",
     "target": "painting",
-    "initial_accuracy": 0.5355,
-    "final_accuracy": 0.719,
-    "improvement": 0.1835
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.5225,
+    "improvement": 0.521
   },
   {
     "source_1": "quickdraw",
     "source_2": "real",
     "target": "sketch",
-    "initial_accuracy": 0.4905,
-    "final_accuracy": 0.6805,
-    "improvement": 0.19
+    "initial_accuracy": 0.004,
+    "final_accuracy": 0.439,
+    "improvement": 0.435
   },
   {
     "source_1": "quickdraw",
     "source_2": "sketch",
     "target": "clipart",
-    "initial_accuracy": 0.607,
-    "final_accuracy": 0.7725,
-    "improvement": 0.1655
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.571,
+    "improvement": 0.5685
   },
   {
     "source_1": "quickdraw",
     "source_2": "sketch",
     "target": "infograph",
-    "initial_accuracy": 0.298,
-    "final_accuracy": 0.4675,
-    "improvement": 0.1695
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.236,
+    "improvement": 0.2345
   },
   {
     "source_1": "quickdraw",
     "source_2": "sketch",
     "target": "painting",
-    "initial_accuracy": 0.5065,
-    "final_accuracy": 0.715,
-    "improvement": 0.2085
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.5215,
+    "improvement": 0.52
   },
   {
     "source_1": "quickdraw",
     "source_2": "sketch",
     "target": "real",
-    "initial_accuracy": 0.623,
-    "final_accuracy": 0.818,
-    "improvement": 0.195
+    "initial_accuracy": 0.003,
+    "final_accuracy": 0.7005,
+    "improvement": 0.6975
   },
   {
     "source_1": "real",
     "source_2": "sketch",
     "target": "clipart",
-    "initial_accuracy": 0.6395,
-    "final_accuracy": 0.775,
-    "improvement": 0.1355
+    "initial_accuracy": 0.0025,
+    "final_accuracy": 0.571,
+    "improvement": 0.5685
   },
   {
     "source_1": "real",
     "source_2": "sketch",
     "target": "infograph",
-    "initial_accuracy": 0.348,
-    "final_accuracy": 0.4745,
-    "improvement": 0.1265
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.2365,
+    "improvement": 0.235
   },
   {
     "source_1": "real",
     "source_2": "sketch",
     "target": "painting",
-    "initial_accuracy": 0.6005,
-    "final_accuracy": 0.726,
-    "improvement": 0.1255
+    "initial_accuracy": 0.0015,
+    "final_accuracy": 0.5245,
+    "improvement": 0.523
   },
   {
     "source_1": "real",
     "source_2": "sketch",
     "target": "quickdraw",
-    "initial_accuracy": 0.146,
-    "final_accuracy": 0.6355,
-    "improvement": 0.4895
+    "initial_accuracy": 0.001,
+    "final_accuracy": 0.428,
+    "improvement": 0.427
   }
 ]
