@@ -23,7 +23,7 @@ from PIL import Image  # noqa: E402
 from torch.utils.data import DataLoader, Dataset, Sampler  # noqa: E402
 from torchvision import transforms as T  # noqa: E402
 
-from common import BACKBONES, BICUBIC, DOMAINS, NUM_CLASSES, ROOT, DomainNet  # noqa: E402
+from common import BACKBONES, BICUBIC, DOMAINS, NUM_CLASSES, ROOT, DomainNet, open_image  # noqa: E402
 
 SMOKE = os.environ.get("KD_SMOKE") == "1"
 SMOKE_STEPS = 6
@@ -50,7 +50,7 @@ PER_CLASS, SAMPLE_SEED, VIEW_SEED, BIG = 50, 0, 0, 10_000_000
 BATCH, EVAL_BATCH = 64, 256
 EXPERT_EPOCHS = 10   # single-domain training, as in finetune.py
 LODO_STEPS = 5000    # multi-source training length (DomainBed default, Gulrajani & Lopez-Paz 2021)
-WORKERS = int(os.environ.get("KD_WORKERS", 2 if SMOKE else 6))  # more workers ran out of memory on an 8 GB GPU machine
+WORKERS = 0 if os.name == "nt" else int(os.environ.get("KD_WORKERS", 2 if SMOKE else 6))  # more workers ran out of memory on an 8 GB GPU machine
 MEAN = torch.tensor((0.485, 0.456, 0.406)).view(1, 3, 1, 1)
 STD = torch.tensor((0.229, 0.224, 0.225)).view(1, 3, 1, 1)
 # same ops as common.TRAIN_TF / TEST_TF, but returning uint8 (normalised on the GPU)
@@ -114,7 +114,7 @@ class ViewDS(Dataset):
         e, i = divmod(int(code), BIG)
         path, y = self.items[i]
         torch.manual_seed(self.view_seed * 1_000_003 + e * BIG + i)
-        return TRAIN_U8(Image.open(ROOT / path).convert("RGB")), y, i, e
+        return TRAIN_U8(open_image(path).convert("RGB")), y, i, e
 
 
 class TestDS(Dataset):
@@ -126,7 +126,7 @@ class TestDS(Dataset):
 
     def __getitem__(self, i):
         path, y = self.items[i]
-        return TEST_U8(Image.open(ROOT / path).convert("RGB")), y
+        return TEST_U8(open_image(path).convert("RGB")), y
 
 
 class EpochSampler(Sampler):
@@ -146,11 +146,14 @@ class EpochSampler(Sampler):
 
 def view_loader(items, idx, epochs, seed=0, shuffle=True, batch=BATCH, drop_last=True, view_seed=VIEW_SEED):
     return DataLoader(ViewDS(items, view_seed), batch_size=batch, sampler=EpochSampler(idx, epochs, seed, shuffle),
-                      drop_last=drop_last, num_workers=WORKERS, pin_memory=True, prefetch_factor=4)
+                      drop_last=drop_last, num_workers=WORKERS, pin_memory=True if torch.cuda.is_available() else False,
+                      prefetch_factor=4 if WORKERS > 0 else None)
 
 
 def test_loader(items):
-    return DataLoader(TestDS(items), batch_size=EVAL_BATCH, num_workers=WORKERS, pin_memory=True, prefetch_factor=4)
+    return DataLoader(TestDS(items), batch_size=EVAL_BATCH, num_workers=WORKERS,
+                      pin_memory=True if torch.cuda.is_available() else False,
+                      prefetch_factor=4 if WORKERS > 0 else None)
 
 
 # ---------------------------------------------------------------- model
@@ -240,6 +243,6 @@ def eval_report(model, heldout=None, own=None):
             np.add.at(hits, dom[n0:n0 + len(y)], ok)
             n0 += len(y)
     model.train()
-    acc = {d: round(100.0 * hits[di] / max((dom == di).sum(), 1), 2) for di, d in enumerate(DOMAINS)}
+    acc = {d: round(float(100.0 * hits[di] / max((dom == di).sum(), 1)), 2) for di, d in enumerate(DOMAINS)}
     log(f"eval {acc}")
     return acc
