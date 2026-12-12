@@ -1,0 +1,11 @@
+
+===== 2026-12-07 20:28:02 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_distance.py
+[20:28:31] features clipart: (6795, 512)
+[20:29:29] features infograph: (6743, 512)
+[20:30:06] features painting: (6540, 512)
+[20:30:18] features quickdraw: (6900, 512)
+[20:30:47] features real: (6900, 512)
+[20:31:26] features sketch: (6845, 512)
+[20:31:36] lodo FD: {'clipart': 53.65, 'infograph': 97.11, 'painting': 76.02, 'quickdraw': 279.67, 'real': 64.28, 'sketch': 56.26}
+[20:32:07] lodo OTDD: {'clipart': 18.68, 'infograph': 20.15, 'painting': 19.96, 'quickdraw': 26.0, 'real': 20.0, 'sketch': 18.4}

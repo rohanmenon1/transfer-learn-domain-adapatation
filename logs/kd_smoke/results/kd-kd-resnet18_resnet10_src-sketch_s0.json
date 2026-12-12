@@ -1,0 +1,23 @@
+{
+ "kind": "src-student",
+ "domain": "sketch",
+ "seed": 0,
+ "in_domain": 0.5,
+ "acc": {
+  "clipart": 0.0,
+  "infograph": 0.5,
+  "painting": 0.5,
+  "quickdraw": 0.5,
+  "real": 0.0,
+  "sketch": 0.5
+ },
+ "ceiling": 67.5,
+ "cross_mean": 0.3,
+ "n_train": 304,
+ "method": "kd",
+ "teacher": "vitb",
+ "steps": 6,
+ "train_sec": 3.3,
+ "sec": 25,
+ "complete": true
+}

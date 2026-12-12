@@ -1,0 +1,22 @@
+{
+ "kind": "src-teacher",
+ "domain": "sketch",
+ "seed": 0,
+ "in_domain": 0.0,
+ "acc": {
+  "clipart": 0.0,
+  "infograph": 0.5,
+  "painting": 1.5,
+  "quickdraw": 0.0,
+  "real": 1.0,
+  "sketch": 0.0
+ },
+ "ceiling": 67.5,
+ "cross_mean": 0.6,
+ "n_train": 304,
+ "arch": "resnet18.a1_in1k",
+ "steps": 6,
+ "train_sec": 3.0,
+ "sec": 24,
+ "complete": true
+}

@@ -42,7 +42,11 @@ COLORS_10 = [
 def parse_args():
     p = argparse.ArgumentParser(description="Simulate early termination on MAML and FT results")
     p.add_argument("--maml-dir", type=Path, default=Path("results/maml"), help="Directory containing maml_ft_*.json")
+    p.add_argument("--maml-pattern", type=str, default="maml_ft_*.json", help="Glob pattern for MAML result JSONs")
     p.add_argument("--ft-dir", type=Path, default=Path("results"), help="Directory containing converge_ft_*.json")
+    p.add_argument("--ft-pattern", type=str, default="converge_ft_*.json", help="Glob pattern for Fine-Tuning result JSONs")
+    p.add_argument("--ft-label", type=str, default="Plain Fine-Tuning", help="Legend/title label for Fine-Tuning")
+    p.add_argument("--maml-label", type=str, default="MAML", help="Legend/title label for MAML")
     p.add_argument("--output-dir", type=Path, default=Path("results/early_stop"), help="Directory to save transformed results and plots")
     p.add_argument("--patience", type=float, default=1.0, help="Patience window in epochs (default: 1.0)")
     p.add_argument("--min-gain", type=float, default=0.5, help="Minimum accuracy gain percentage required within window (default: 0.5%)")
@@ -103,9 +107,15 @@ def calculate_95_peak_step(curve: List[Tuple[int, float]], threshold_frac: float
     return peak_acc, thresh, interp_step
 
 
-def load_and_transform_maml(maml_dir: Path, patience: float, min_gain: float, threshold: float) -> List[Dict[str, Any]]:
+def load_and_transform_maml(
+    maml_dir: Path,
+    patience: float,
+    min_gain: float,
+    threshold: float,
+    pattern: str = "maml_ft_*.json",
+) -> List[Dict[str, Any]]:
     runs = []
-    files = sorted(maml_dir.glob("maml_ft_*.json"))
+    files = sorted(maml_dir.glob(pattern))
     for f in files:
         data = json.loads(f.read_text(encoding="utf-8"))
         target = data.get("domain")
@@ -156,9 +166,15 @@ def load_and_transform_maml(maml_dir: Path, patience: float, min_gain: float, th
     return runs
 
 
-def load_and_transform_ft(ft_dir: Path, patience: float, min_gain: float, threshold: float) -> List[Dict[str, Any]]:
+def load_and_transform_ft(
+    ft_dir: Path,
+    patience: float,
+    min_gain: float,
+    threshold: float,
+    pattern: str = "converge_ft_*.json",
+) -> List[Dict[str, Any]]:
     runs = []
-    files = sorted(ft_dir.glob("converge_ft_*.json"))
+    files = sorted(ft_dir.glob(pattern))
     for f in files:
         data = json.loads(f.read_text(encoding="utf-8"))
         target = data.get("domain", data.get("args", {}).get("target", ""))
@@ -276,6 +292,8 @@ def plot_maml_vs_ft_comparison(
     maml_runs: List[Dict[str, Any]],
     output_path: Path,
     dpi: int = 200,
+    ft_label: str = "Plain Fine-Tuning",
+    maml_label: str = "MAML",
 ):
     """Plot direct comparison: Fine-Tuning vs MAML mean curves with shaded min-max envelope."""
     ft_by_tgt: Dict[str, List[Dict[str, Any]]] = {d: [] for d in DOMAINS}
@@ -287,8 +305,8 @@ def plot_maml_vs_ft_comparison(
 
     fig, axes = plt.subplots(2, 3, figsize=(17, 9.5), sharey=True)
     fig.suptitle(
-        "MAML vs. Fine-Tuning Target Adaptation Dynamics\n"
-        "Solid lines show mean accuracy across 10 source pairs (shaded = min/max range) | Dashed vertical lines = mean convergence step",
+        f"{maml_label} vs. {ft_label} Target Adaptation Dynamics\n"
+        "Solid lines show mean accuracy across source pairs (shaded = min/max range) | Dashed vertical lines = mean convergence step",
         fontsize=13,
         y=0.985,
     )
@@ -299,7 +317,7 @@ def plot_maml_vs_ft_comparison(
         row, col = idx // 3, idx % 3
         ax = axes[row, col]
 
-        for method_name, runs, color in [("Plain Fine-Tuning", ft_by_tgt[target], "#1f77b4"), ("MAML", maml_by_tgt[target], "#d62728")]:
+        for method_name, runs, color in [(ft_label, ft_by_tgt[target], "#0072B2"), (maml_label, maml_by_tgt[target], "#CC79A7")]:
             if not runs:
                 continue
 
@@ -360,6 +378,9 @@ def plot_termination_summary_bars(
     maml_runs: List[Dict[str, Any]],
     output_path: Path,
     dpi: int = 200,
+    patience: float = 1.0,
+    ft_label: str = "Fine-Tuning",
+    maml_label: str = "MAML",
 ):
     """Bar chart comparing stopping steps and steps-to-95% peak for MAML vs FT."""
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15, 6))
@@ -374,9 +395,9 @@ def plot_termination_summary_bars(
     maml_95 = [np.mean([r["step_to_95"] for r in maml_runs if r["target"] == d]) for d in DOMAINS]
 
     # Subplot 1: Stopping Steps
-    ax1.bar(x - width / 2, ft_stops, width, label="Fine-Tuning", color="#0072B2", alpha=0.88)
-    ax1.bar(x + width / 2, maml_stops, width, label="MAML", color="#CC79A7", alpha=0.88)
-    ax1.set_title("Convergence Step (Patience = 1 Epoch)", fontsize=11, fontweight="bold")
+    ax1.bar(x - width / 2, ft_stops, width, label=ft_label, color="#0072B2", alpha=0.88)
+    ax1.bar(x + width / 2, maml_stops, width, label=maml_label, color="#CC79A7", alpha=0.88)
+    ax1.set_title(f"Convergence Step (Patience = {patience:g} Epoch{'s' if patience != 1 else ''})", fontsize=11, fontweight="bold")
     ax1.set_ylabel("Optimizer Steps at Convergence", fontsize=10.5)
     ax1.set_xticks(x)
     ax1.set_xticklabels([d.capitalize() for d in DOMAINS], fontsize=10)
@@ -384,8 +405,8 @@ def plot_termination_summary_bars(
     ax1.legend(fontsize=9.5)
 
     # Subplot 2: Steps to 95% Peak
-    ax2.bar(x - width / 2, ft_95, width, label="Fine-Tuning", color="#1f77b4", alpha=0.88)
-    ax2.bar(x + width / 2, maml_95, width, label="MAML", color="#d62728", alpha=0.88)
+    ax2.bar(x - width / 2, ft_95, width, label=ft_label, color="#0072B2", alpha=0.88)
+    ax2.bar(x + width / 2, maml_95, width, label=maml_label, color="#CC79A7", alpha=0.88)
     ax2.set_title("Steps to Reach >=95% Peak Accuracy", fontsize=11, fontweight="bold")
     ax2.set_ylabel("Optimizer Steps to 95% Peak", fontsize=10.5)
     ax2.set_xticks(x)
@@ -393,7 +414,7 @@ def plot_termination_summary_bars(
     ax2.grid(axis="y", linestyle="--", alpha=0.6)
     ax2.legend(fontsize=9.5)
 
-    plt.suptitle("Efficiency Comparison: Plain Fine-Tuning vs. MAML Target Adaptation", fontsize=13, y=0.98)
+    plt.suptitle(f"Efficiency Comparison: {ft_label} vs. {maml_label} Target Adaptation", fontsize=13, y=0.98)
     plt.tight_layout(rect=[0.01, 0.02, 0.99, 0.95])
     output_path.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(output_path, dpi=dpi, bbox_inches="tight")
@@ -499,8 +520,8 @@ def main():
     print(f"  Patience: {args.patience} epochs | Min Gain: {args.min_gain}% | Threshold: {args.threshold * 100:.0f}%")
     print("=" * 65)
 
-    ft_runs = load_and_transform_ft(args.ft_dir, args.patience, args.min_gain, args.threshold)
-    maml_runs = load_and_transform_maml(args.maml_dir, args.patience, args.min_gain, args.threshold)
+    ft_runs = load_and_transform_ft(args.ft_dir, args.patience, args.min_gain, args.threshold, pattern=args.ft_pattern)
+    maml_runs = load_and_transform_maml(args.maml_dir, args.patience, args.min_gain, args.threshold, pattern=args.maml_pattern)
 
     print(f"Loaded and simulated {len(ft_runs)} Fine-Tuning runs and {len(maml_runs)} MAML runs.")
 
@@ -508,10 +529,25 @@ def main():
     summary_rows = export_csvs(ft_runs, maml_runs, args.output_dir)
 
     # Generate Graphs
-    plot_adaptation_grid(ft_runs, "Plain Fine-Tuning", args.output_dir / "early_stop_ft_adaptation_curves.png", args.dpi)
-    plot_adaptation_grid(maml_runs, "MAML", args.output_dir / "early_stop_maml_adaptation_curves.png", args.dpi)
-    plot_maml_vs_ft_comparison(ft_runs, maml_runs, args.output_dir / "early_stop_maml_vs_ft_comparison.png", args.dpi)
-    plot_termination_summary_bars(ft_runs, maml_runs, args.output_dir / "early_stop_summary_bars.png", args.dpi)
+    plot_adaptation_grid(ft_runs, args.ft_label, args.output_dir / "early_stop_ft_adaptation_curves.png", args.dpi)
+    plot_adaptation_grid(maml_runs, args.maml_label, args.output_dir / "early_stop_maml_adaptation_curves.png", args.dpi)
+    plot_maml_vs_ft_comparison(
+        ft_runs,
+        maml_runs,
+        args.output_dir / "early_stop_maml_vs_ft_comparison.png",
+        args.dpi,
+        ft_label=args.ft_label,
+        maml_label=args.maml_label,
+    )
+    plot_termination_summary_bars(
+        ft_runs,
+        maml_runs,
+        args.output_dir / "early_stop_summary_bars.png",
+        args.dpi,
+        patience=args.patience,
+        ft_label=args.ft_label,
+        maml_label=args.maml_label,
+    )
 
     print("\n" + "=" * 65)
     print("SUMMARY COMPARISON UNDER EARLY TERMINATION:")

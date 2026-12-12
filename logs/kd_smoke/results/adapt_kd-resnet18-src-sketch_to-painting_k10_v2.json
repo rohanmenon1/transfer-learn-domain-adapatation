@@ -1,0 +1,71 @@
+{
+ "kind": "adapt",
+ "init": "C:\\Users\\nolan\\School\\2026-27\\Sem 1\\CS 573\\transfer-learn-domain-adapatation\\logs\\kd_smoke\\models\\kd-kd-resnet18_resnet10_src-sketch_s0.pt",
+ "name": "kd-resnet18-src-sketch",
+ "target": "painting",
+ "k": 10,
+ "threshold": 68.11,
+ "threshold_def": "0.95 x ceiling 71.7",
+ "eval_images": 128,
+ "steps": 500,
+ "lpft": false,
+ "thresholds": [
+  0.8,
+  0.9,
+  0.95
+ ],
+ "runs": [
+  {
+   "seed": 0,
+   "curve": [
+    [
+     0,
+     2.34
+    ],
+    [
+     6,
+     7.03
+    ]
+   ],
+   "init_load": {
+    "loaded": 86,
+    "missing": [],
+    "skipped_shape": [],
+    "unexpected": []
+   },
+   "n_shots": 66,
+   "sec": 2,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 4.69,
+   "start": 2.34,
+   "end": 7.03
+  }
+ ],
+ "complete": true,
+ "mean_curve": [
+  [
+   0,
+   2.34
+  ],
+  [
+   6,
+   7.03
+  ]
+ ],
+ "auc_mean": 4.69,
+ "auc_sd": 0.0,
+ "start_mean": 2.34,
+ "steps_to_thr_median": null,
+ "n_reached": 0,
+ "steps_to_median": {
+  "0.8": null,
+  "0.9": null,
+  "0.95": null
+ }
+}

@@ -1,0 +1,22 @@
+
+===== 2026-12-08 10:52:14 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\kd-kd-experts_resnet10_lodo-sketch_5k_s0.pt --name kd-experts-5k --target sketch --seeds 0
+[10:52:51] seed 0 step 10/500 acc 29.35
+[10:52:54] seed 0 step 20/500 acc 30.39
+[10:52:58] seed 0 step 30/500 acc 31.39
+[10:53:02] seed 0 step 40/500 acc 32.63
+[10:53:06] seed 0 step 50/500 acc 33.37
+[10:53:09] seed 0 step 60/500 acc 34.07
+[10:53:13] seed 0 step 70/500 acc 34.19
+[10:53:16] seed 0 step 80/500 acc 36.07
+[10:53:20] seed 0 step 90/500 acc 36.55
+[10:53:24] seed 0 step 100/500 acc 37.05
+[10:53:38] seed 0 step 150/500 acc 38.42
+[10:53:53] seed 0 step 200/500 acc 39.58
+[10:54:08] seed 0 step 250/500 acc 39.69
+[10:54:22] seed 0 step 300/500 acc 40.67
+[10:54:36] seed 0 step 350/500 acc 40.49
+[10:54:50] seed 0 step 400/500 acc 40.98
+[10:55:05] seed 0 step 450/500 acc 40.69
+[10:55:20] seed 0 step 500/500 acc 40.96
+[10:55:20] seed 0: steps to 64.1% = None | AUC 38.54

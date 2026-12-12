@@ -1,0 +1,41 @@
+
+===== 2026-12-08 04:17:31 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\kd-kd-resnet18_resnet10_src-painting_s0.pt --name kd-resnet18-src-painting --target real --seeds 1 2 --tag v2_s12
+[04:18:08] seed 1 step 10/500 acc 46.10
+[04:18:11] seed 1 step 20/500 acc 46.83
+[04:18:14] seed 1 step 30/500 acc 48.25
+[04:18:18] seed 1 step 40/500 acc 48.98
+[04:18:21] seed 1 step 50/500 acc 49.69
+[04:18:24] seed 1 step 60/500 acc 50.41
+[04:18:28] seed 1 step 70/500 acc 51.22
+[04:18:31] seed 1 step 80/500 acc 53.03
+[04:18:34] seed 1 step 90/500 acc 54.23
+[04:18:38] seed 1 step 100/500 acc 54.86
+[04:18:51] seed 1 step 150/500 acc 57.20
+[04:19:04] seed 1 step 200/500 acc 58.26
+[04:19:17] seed 1 step 250/500 acc 58.92
+[04:19:30] seed 1 step 300/500 acc 59.77
+[04:19:43] seed 1 step 350/500 acc 59.76
+[04:19:56] seed 1 step 400/500 acc 60.59
+[04:20:09] seed 1 step 450/500 acc 60.31
+[04:20:22] seed 1 step 500/500 acc 60.59
+[04:20:22] seed 1: steps to 76.3% = None | AUC 57.21
+[04:20:31] seed 2 step 10/500 acc 45.81
+[04:20:34] seed 2 step 20/500 acc 46.48
+[04:20:38] seed 2 step 30/500 acc 47.98
+[04:20:42] seed 2 step 40/500 acc 48.73
+[04:20:46] seed 2 step 50/500 acc 50.36
+[04:20:50] seed 2 step 60/500 acc 50.48
+[04:20:54] seed 2 step 70/500 acc 51.66
+[04:20:58] seed 2 step 80/500 acc 53.56
+[04:21:02] seed 2 step 90/500 acc 53.69
+[04:21:06] seed 2 step 100/500 acc 53.74
+[04:21:21] seed 2 step 150/500 acc 57.69
+[04:21:37] seed 2 step 200/500 acc 57.94
+[04:21:53] seed 2 step 250/500 acc 58.48
+[04:22:09] seed 2 step 300/500 acc 59.66
+[04:22:25] seed 2 step 350/500 acc 59.51
+[04:22:40] seed 2 step 400/500 acc 60.02
+[04:22:56] seed 2 step 450/500 acc 59.99
+[04:23:12] seed 2 step 500/500 acc 59.99
+[04:23:12] seed 2: steps to 76.3% = None | AUC 56.96

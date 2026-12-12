@@ -11,14 +11,24 @@ to evaluate how well Optimal Transport Dataset Distance (OTDD) correlates with:
 5. Total accuracy gain during adaptation
 """
 
+import argparse
 from pathlib import Path
 import pandas as pd
 from scipy import stats
 
 
+def parse_args():
+    p = argparse.ArgumentParser(description="Correlate OTDD distances with adaptation metrics.")
+    p.add_argument("--dist-csv", type=Path, default=Path("results/pair_distances.csv"))
+    p.add_argument("--milestones-csv", type=Path, default=Path("results/early_stop/early_stop_run_milestones.csv"))
+    p.add_argument("--out-csv", type=Path, default=Path("results/distances_with_adaptation_metrics.csv"))
+    return p.parse_args()
+
+
 def main():
-    dist_path = Path("results/pair_distances.csv")
-    milestones_path = Path("results/early_stop/early_stop_run_milestones.csv")
+    args = parse_args()
+    dist_path = args.dist_csv
+    milestones_path = args.milestones_csv
 
     if not dist_path.exists():
         print(f"Error: {dist_path} does not exist.")
@@ -31,7 +41,8 @@ def main():
     df_ms = pd.read_csv(milestones_path)
 
     merged = pd.merge(df_dist, df_ms, on=["pair_label", "target"])
-    out_csv = Path("results/distances_with_adaptation_metrics.csv")
+    out_csv = args.out_csv
+    out_csv.parent.mkdir(parents=True, exist_ok=True)
     merged.to_csv(out_csv, index=False)
     print(f"Saved merged dataset ({len(merged)} rows) to: {out_csv}\n")
 

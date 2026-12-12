@@ -1,0 +1,17 @@
+
+===== 2026-12-07 20:44:03 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain infograph
+[20:44:29] expert_resnet10_infograph_s0 step 20/2300 loss 5.932 | 2.42 it/s | ~16 min left
+[20:45:32] expert_resnet10_infograph_s0 step 200/2300 loss 5.464 | 2.78 it/s | ~13 min left
+[20:46:43] expert_resnet10_infograph_s0 step 400/2300 loss 3.951 | 2.82 it/s | ~11 min left
+[20:47:53] expert_resnet10_infograph_s0 step 600/2300 loss 3.878 | 2.83 it/s | ~10 min left
+[20:49:02] expert_resnet10_infograph_s0 step 800/2300 loss 3.239 | 2.84 it/s | ~9 min left
+[20:50:12] expert_resnet10_infograph_s0 step 1000/2300 loss 2.862 | 2.85 it/s | ~8 min left
+[20:51:23] expert_resnet10_infograph_s0 step 1200/2300 loss 2.707 | 2.84 it/s | ~6 min left
+[20:52:33] expert_resnet10_infograph_s0 step 1400/2300 loss 2.290 | 2.85 it/s | ~5 min left
+[20:53:42] expert_resnet10_infograph_s0 step 1600/2300 loss 2.692 | 2.85 it/s | ~4 min left
+[20:54:52] expert_resnet10_infograph_s0 step 1800/2300 loss 2.436 | 2.85 it/s | ~3 min left
+[20:56:01] expert_resnet10_infograph_s0 step 2000/2300 loss 1.945 | 2.85 it/s | ~2 min left
+[20:57:11] expert_resnet10_infograph_s0 step 2200/2300 loss 2.374 | 2.86 it/s | ~1 min left
+[20:57:45] expert_resnet10_infograph_s0 step 2300/2300 loss 2.623 | 2.86 it/s | ~0 min left
+[21:00:06] eval {'clipart': 16.3, 'infograph': 24.12, 'painting': 18.65, 'quickdraw': 0.3, 'real': 29.7, 'sketch': 11.8}

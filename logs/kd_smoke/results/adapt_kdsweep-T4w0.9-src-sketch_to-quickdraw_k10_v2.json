@@ -1,0 +1,71 @@
+{
+ "kind": "adapt",
+ "init": "C:\\Users\\nolan\\School\\2026-27\\Sem 1\\CS 573\\transfer-learn-domain-adapatation\\logs\\kd_smoke\\models\\kdsweep-resnet18_resnet10_src-sketch_T4_w0.9_s0.pt",
+ "name": "kdsweep-T4w0.9-src-sketch",
+ "target": "quickdraw",
+ "k": 10,
+ "threshold": 60.13,
+ "threshold_def": "0.95 x ceiling 63.3",
+ "eval_images": 128,
+ "steps": 500,
+ "lpft": false,
+ "thresholds": [
+  0.8,
+  0.9,
+  0.95
+ ],
+ "runs": [
+  {
+   "seed": 0,
+   "curve": [
+    [
+     0,
+     3.91
+    ],
+    [
+     6,
+     0.78
+    ]
+   ],
+   "init_load": {
+    "loaded": 86,
+    "missing": [],
+    "skipped_shape": [],
+    "unexpected": []
+   },
+   "n_shots": 66,
+   "sec": 1,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 2.35,
+   "start": 3.91,
+   "end": 0.78
+  }
+ ],
+ "complete": true,
+ "mean_curve": [
+  [
+   0,
+   3.91
+  ],
+  [
+   6,
+   0.78
+  ]
+ ],
+ "auc_mean": 2.35,
+ "auc_sd": 0.0,
+ "start_mean": 3.91,
+ "steps_to_thr_median": null,
+ "n_reached": 0,
+ "steps_to_median": {
+  "0.8": null,
+  "0.9": null,
+  "0.95": null
+ }
+}

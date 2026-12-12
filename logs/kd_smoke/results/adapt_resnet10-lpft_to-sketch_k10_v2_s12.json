@@ -1,0 +1,98 @@
+{
+ "kind": "adapt",
+ "init": "resnet10",
+ "name": "resnet10-lpft",
+ "target": "sketch",
+ "k": 10,
+ "threshold": 64.12,
+ "threshold_def": "0.95 x ceiling 67.5",
+ "eval_images": 128,
+ "steps": 500,
+ "lpft": true,
+ "thresholds": [
+  0.8,
+  0.9,
+  0.95
+ ],
+ "runs": [
+  {
+   "seed": 1,
+   "curve": [
+    [
+     0,
+     12.5
+    ],
+    [
+     6,
+     17.97
+    ]
+   ],
+   "init_load": {
+    "loaded": "resnet10 pretrained only",
+    "lpft_train_acc": 100.0
+   },
+   "n_shots": 66,
+   "sec": 2,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 15.23,
+   "start": 12.5,
+   "end": 17.97
+  },
+  {
+   "seed": 2,
+   "curve": [
+    [
+     0,
+     8.59
+    ],
+    [
+     6,
+     8.59
+    ]
+   ],
+   "init_load": {
+    "loaded": "resnet10 pretrained only",
+    "lpft_train_acc": 100.0
+   },
+   "n_shots": 66,
+   "sec": 2,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 8.59,
+   "start": 8.59,
+   "end": 8.59
+  }
+ ],
+ "complete": true,
+ "mean_curve": [
+  [
+   0,
+   10.54
+  ],
+  [
+   6,
+   13.28
+  ]
+ ],
+ "auc_mean": 11.91,
+ "auc_sd": 4.7,
+ "start_mean": 10.54,
+ "steps_to_thr_median": null,
+ "n_reached": 0,
+ "steps_to_median": {
+  "0.8": null,
+  "0.9": null,
+  "0.95": null
+ }
+}

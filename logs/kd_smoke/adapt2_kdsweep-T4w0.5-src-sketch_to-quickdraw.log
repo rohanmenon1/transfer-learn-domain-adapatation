@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:21:27 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\logs\kd_smoke\models\kdsweep-resnet18_resnet10_src-sketch_T4_w0.5_s0.pt --name kdsweep-T4w0.5-src-sketch --target quickdraw --seeds 0
+[20:21:33] seed 0 step 6/6 acc 5.47
+[20:21:33] seed 0: steps to 60.1% = None | AUC 2.73

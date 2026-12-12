@@ -1,0 +1,128 @@
+{
+ "kind": "distance",
+ "features": "resnet10 pretrained (512-d), 20 imgs/class of each train sample",
+ "frechet": {
+  "pairwise": {
+   "clipart": {
+    "clipart": -0.0,
+    "infograph": 68.01,
+    "painting": 69.52,
+    "quickdraw": 252.68,
+    "real": 58.25,
+    "sketch": 50.85
+   },
+   "infograph": {
+    "clipart": 68.01,
+    "infograph": -0.0,
+    "painting": 87.11,
+    "quickdraw": 322.24,
+    "real": 79.37,
+    "sketch": 89.53
+   },
+   "painting": {
+    "clipart": 69.52,
+    "infograph": 87.11,
+    "painting": -0.0,
+    "quickdraw": 331.08,
+    "real": 25.63,
+    "sketch": 70.14
+   },
+   "quickdraw": {
+    "clipart": 252.68,
+    "infograph": 322.24,
+    "painting": 331.08,
+    "quickdraw": -0.0,
+    "real": 313.01,
+    "sketch": 228.85
+   },
+   "real": {
+    "clipart": 58.25,
+    "infograph": 79.37,
+    "painting": 25.63,
+    "quickdraw": 313.01,
+    "real": -0.0,
+    "sketch": 67.07
+   },
+   "sketch": {
+    "clipart": 50.85,
+    "infograph": 89.53,
+    "painting": 70.14,
+    "quickdraw": 228.85,
+    "real": 67.07,
+    "sketch": -0.0
+   }
+  },
+  "lodo": {
+   "clipart": 53.65,
+   "infograph": 97.11,
+   "painting": 76.02,
+   "quickdraw": 279.67,
+   "real": 64.28,
+   "sketch": 56.26
+  }
+ },
+ "otdd": {
+  "pairwise": {
+   "clipart": {
+    "clipart": 0.0,
+    "infograph": 19.1,
+    "painting": 20.08,
+    "quickdraw": 25.15,
+    "real": 20.21,
+    "sketch": 18.34
+   },
+   "infograph": {
+    "clipart": 19.1,
+    "infograph": 0.0,
+    "painting": 20.28,
+    "quickdraw": 27.22,
+    "real": 20.53,
+    "sketch": 19.58
+   },
+   "painting": {
+    "clipart": 20.08,
+    "infograph": 20.28,
+    "painting": 0.0,
+    "quickdraw": 27.93,
+    "real": 18.87,
+    "sketch": 19.7
+   },
+   "quickdraw": {
+    "clipart": 25.15,
+    "infograph": 27.22,
+    "painting": 27.93,
+    "quickdraw": 0.0,
+    "real": 27.62,
+    "sketch": 24.02
+   },
+   "real": {
+    "clipart": 20.21,
+    "infograph": 20.53,
+    "painting": 18.87,
+    "quickdraw": 27.62,
+    "real": 0.0,
+    "sketch": 20.12
+   },
+   "sketch": {
+    "clipart": 18.34,
+    "infograph": 19.58,
+    "painting": 19.7,
+    "quickdraw": 24.02,
+    "real": 20.12,
+    "sketch": 0.0
+   }
+  },
+  "lodo": {
+   "clipart": 18.68,
+   "infograph": 20.15,
+   "painting": 19.96,
+   "quickdraw": 26.0,
+   "real": 20.0,
+   "sketch": 18.4
+  },
+  "n_points": 2000
+ },
+ "per_class": 20,
+ "sec": 243,
+ "complete": true
+}

@@ -1,0 +1,41 @@
+
+===== 2026-12-08 05:57:27 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\expert_resnet10_quickdraw_s0.pt --name expert-quickdraw --target sketch --seeds 1 2 --tag v2_s12
+[05:58:01] seed 1 step 10/500 acc 5.47
+[05:58:05] seed 1 step 20/500 acc 7.13
+[05:58:08] seed 1 step 30/500 acc 8.25
+[05:58:12] seed 1 step 40/500 acc 9.51
+[05:58:15] seed 1 step 50/500 acc 10.66
+[05:58:18] seed 1 step 60/500 acc 11.45
+[05:58:22] seed 1 step 70/500 acc 12.19
+[05:58:25] seed 1 step 80/500 acc 13.70
+[05:58:29] seed 1 step 90/500 acc 15.23
+[05:58:32] seed 1 step 100/500 acc 16.70
+[05:58:45] seed 1 step 150/500 acc 20.79
+[05:58:59] seed 1 step 200/500 acc 23.76
+[05:59:12] seed 1 step 250/500 acc 25.47
+[05:59:26] seed 1 step 300/500 acc 26.74
+[05:59:39] seed 1 step 350/500 acc 28.20
+[05:59:52] seed 1 step 400/500 acc 28.16
+[06:00:06] seed 1 step 450/500 acc 28.33
+[06:00:19] seed 1 step 500/500 acc 28.29
+[06:00:19] seed 1: steps to 64.1% = None | AUC 22.45
+[06:00:26] seed 2 step 10/500 acc 5.48
+[06:00:30] seed 2 step 20/500 acc 7.16
+[06:00:34] seed 2 step 30/500 acc 8.21
+[06:00:38] seed 2 step 40/500 acc 9.49
+[06:00:42] seed 2 step 50/500 acc 10.66
+[06:00:46] seed 2 step 60/500 acc 11.27
+[06:00:50] seed 2 step 70/500 acc 12.78
+[06:00:54] seed 2 step 80/500 acc 13.92
+[06:00:58] seed 2 step 90/500 acc 15.46
+[06:01:02] seed 2 step 100/500 acc 16.43
+[06:01:18] seed 2 step 150/500 acc 21.00
+[06:01:34] seed 2 step 200/500 acc 24.39
+[06:01:50] seed 2 step 250/500 acc 26.09
+[06:02:07] seed 2 step 300/500 acc 26.59
+[06:02:23] seed 2 step 350/500 acc 27.85
+[06:02:39] seed 2 step 400/500 acc 28.50
+[06:02:55] seed 2 step 450/500 acc 28.57
+[06:03:12] seed 2 step 500/500 acc 28.74
+[06:03:12] seed 2: steps to 64.1% = None | AUC 22.63

@@ -1,0 +1,41 @@
+
+===== 2026-12-08 02:45:51 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\expert_resnet10_infograph_s0.pt --name expert-infograph --target real --seeds 1 2 --tag v2_s12
+[02:46:29] seed 1 step 10/500 acc 33.42
+[02:46:32] seed 1 step 20/500 acc 33.48
+[02:46:35] seed 1 step 30/500 acc 34.70
+[02:46:39] seed 1 step 40/500 acc 36.40
+[02:46:42] seed 1 step 50/500 acc 38.09
+[02:46:45] seed 1 step 60/500 acc 39.18
+[02:46:49] seed 1 step 70/500 acc 41.03
+[02:46:52] seed 1 step 80/500 acc 43.08
+[02:46:55] seed 1 step 90/500 acc 44.90
+[02:46:58] seed 1 step 100/500 acc 46.41
+[02:47:11] seed 1 step 150/500 acc 50.51
+[02:47:24] seed 1 step 200/500 acc 52.37
+[02:47:37] seed 1 step 250/500 acc 53.85
+[02:47:50] seed 1 step 300/500 acc 53.75
+[02:48:03] seed 1 step 350/500 acc 54.76
+[02:48:16] seed 1 step 400/500 acc 54.74
+[02:48:29] seed 1 step 450/500 acc 54.89
+[02:48:42] seed 1 step 500/500 acc 54.94
+[02:48:42] seed 1: steps to 76.3% = None | AUC 50.2
+[02:48:50] seed 2 step 10/500 acc 33.26
+[02:48:54] seed 2 step 20/500 acc 33.54
+[02:48:58] seed 2 step 30/500 acc 34.50
+[02:49:02] seed 2 step 40/500 acc 36.33
+[02:49:06] seed 2 step 50/500 acc 38.42
+[02:49:09] seed 2 step 60/500 acc 39.95
+[02:49:13] seed 2 step 70/500 acc 41.33
+[02:49:17] seed 2 step 80/500 acc 43.67
+[02:49:21] seed 2 step 90/500 acc 44.81
+[02:49:25] seed 2 step 100/500 acc 45.88
+[02:49:41] seed 2 step 150/500 acc 50.15
+[02:49:56] seed 2 step 200/500 acc 52.24
+[02:50:12] seed 2 step 250/500 acc 53.39
+[02:50:28] seed 2 step 300/500 acc 54.48
+[02:50:44] seed 2 step 350/500 acc 54.81
+[02:50:59] seed 2 step 400/500 acc 55.24
+[02:51:15] seed 2 step 450/500 acc 55.56
+[02:51:31] seed 2 step 500/500 acc 55.66
+[02:51:31] seed 2: steps to 76.3% = None | AUC 50.34

@@ -1,0 +1,22 @@
+
+===== 2026-12-08 09:06:58 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init resnet10 --name resnet10-lpft --target quickdraw --lpft --seeds 0
+[09:07:23] seed 0 step 10/500 acc 7.54
+[09:07:25] seed 0 step 20/500 acc 4.14
+[09:07:27] seed 0 step 30/500 acc 4.78
+[09:07:29] seed 0 step 40/500 acc 7.59
+[09:07:31] seed 0 step 50/500 acc 10.39
+[09:07:33] seed 0 step 60/500 acc 11.39
+[09:07:36] seed 0 step 70/500 acc 12.43
+[09:07:38] seed 0 step 80/500 acc 13.75
+[09:07:40] seed 0 step 90/500 acc 15.58
+[09:07:42] seed 0 step 100/500 acc 16.17
+[09:07:49] seed 0 step 150/500 acc 19.26
+[09:07:56] seed 0 step 200/500 acc 20.65
+[09:08:04] seed 0 step 250/500 acc 22.07
+[09:08:11] seed 0 step 300/500 acc 23.07
+[09:08:19] seed 0 step 350/500 acc 23.81
+[09:08:26] seed 0 step 400/500 acc 23.78
+[09:08:33] seed 0 step 450/500 acc 24.01
+[09:08:41] seed 0 step 500/500 acc 24.25
+[09:08:41] seed 0: steps to 60.1% = None | AUC 19.87

@@ -1,0 +1,19 @@
+
+===== 2026-12-07 21:13:07 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain quickdraw
+[21:13:32] expert_resnet10_quickdraw_s0 step 20/2690 loss 5.978 | 4.67 it/s | ~10 min left
+[21:13:58] expert_resnet10_quickdraw_s0 step 200/2690 loss 5.291 | 6.60 it/s | ~6 min left
+[21:14:26] expert_resnet10_quickdraw_s0 step 400/2690 loss 3.788 | 6.76 it/s | ~6 min left
+[21:14:55] expert_resnet10_quickdraw_s0 step 600/2690 loss 3.135 | 6.82 it/s | ~5 min left
+[21:15:24] expert_resnet10_quickdraw_s0 step 800/2690 loss 3.010 | 6.84 it/s | ~5 min left
+[21:15:53] expert_resnet10_quickdraw_s0 step 1000/2690 loss 2.710 | 6.86 it/s | ~4 min left
+[21:16:22] expert_resnet10_quickdraw_s0 step 1200/2690 loss 2.423 | 6.86 it/s | ~4 min left
+[21:16:51] expert_resnet10_quickdraw_s0 step 1400/2690 loss 2.556 | 6.88 it/s | ~3 min left
+[21:17:20] expert_resnet10_quickdraw_s0 step 1600/2690 loss 1.919 | 6.88 it/s | ~3 min left
+[21:17:49] expert_resnet10_quickdraw_s0 step 1800/2690 loss 2.225 | 6.89 it/s | ~2 min left
+[21:18:18] expert_resnet10_quickdraw_s0 step 2000/2690 loss 2.178 | 6.89 it/s | ~2 min left
+[21:18:46] expert_resnet10_quickdraw_s0 step 2200/2690 loss 1.898 | 6.89 it/s | ~1 min left
+[21:19:15] expert_resnet10_quickdraw_s0 step 2400/2690 loss 2.485 | 6.90 it/s | ~1 min left
+[21:19:44] expert_resnet10_quickdraw_s0 step 2600/2690 loss 1.768 | 6.90 it/s | ~0 min left
+[21:19:57] expert_resnet10_quickdraw_s0 step 2690/2690 loss 1.901 | 6.90 it/s | ~0 min left
+[21:22:10] eval {'clipart': 1.65, 'infograph': 0.3, 'painting': 0.35, 'quickdraw': 48.42, 'real': 1.0, 'sketch': 2.1}

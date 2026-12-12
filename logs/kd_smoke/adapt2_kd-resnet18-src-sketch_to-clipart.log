@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:09:42 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\logs\kd_smoke\models\kd-kd-resnet18_resnet10_src-sketch_s0.pt --name kd-resnet18-src-sketch --target clipart --seeds 0
+[20:09:49] seed 0 step 6/6 acc 0.78
+[20:09:49] seed 0: steps to 73.3% = None | AUC 0.39

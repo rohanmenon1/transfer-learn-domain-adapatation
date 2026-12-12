@@ -1,0 +1,22 @@
+
+===== 2026-12-08 00:35:53 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\expert_resnet10_clipart_s0.pt --name expert-clipart --target infograph --seeds 0
+[00:36:45] seed 0 step 10/500 acc 10.77
+[00:36:50] seed 0 step 20/500 acc 10.55
+[00:36:54] seed 0 step 30/500 acc 11.00
+[00:36:58] seed 0 step 40/500 acc 11.59
+[00:37:03] seed 0 step 50/500 acc 11.82
+[00:37:07] seed 0 step 60/500 acc 12.70
+[00:37:11] seed 0 step 70/500 acc 12.70
+[00:37:15] seed 0 step 80/500 acc 13.95
+[00:37:20] seed 0 step 90/500 acc 13.88
+[00:37:24] seed 0 step 100/500 acc 14.19
+[00:37:42] seed 0 step 150/500 acc 15.96
+[00:38:00] seed 0 step 200/500 acc 16.86
+[00:38:18] seed 0 step 250/500 acc 18.31
+[00:38:36] seed 0 step 300/500 acc 18.44
+[00:38:55] seed 0 step 350/500 acc 18.48
+[00:39:13] seed 0 step 400/500 acc 18.52
+[00:39:31] seed 0 step 450/500 acc 18.66
+[00:39:49] seed 0 step 500/500 acc 18.66
+[00:39:49] seed 0: steps to 40.9% = None | AUC 16.58

@@ -1,0 +1,30 @@
+
+===== 2026-12-08 17:12:41 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py lodo-student --method erm --teacher none --target infograph
+[17:13:25] erm_resnet10_lodo-infograph_5k_s0 step 20/5000 loss 6.015 | 3.04 it/s | ~27 min left
+[17:14:09] erm_resnet10_lodo-infograph_5k_s0 step 200/5000 loss 5.766 | 3.93 it/s | ~20 min left
+[17:14:56] erm_resnet10_lodo-infograph_5k_s0 step 400/5000 loss 5.501 | 4.07 it/s | ~19 min left
+[17:15:48] erm_resnet10_lodo-infograph_5k_s0 step 600/5000 loss 4.903 | 4.02 it/s | ~18 min left
+[17:16:41] erm_resnet10_lodo-infograph_5k_s0 step 800/5000 loss 4.167 | 3.94 it/s | ~18 min left
+[17:17:33] erm_resnet10_lodo-infograph_5k_s0 step 1000/5000 loss 3.820 | 3.92 it/s | ~17 min left
+[17:18:26] erm_resnet10_lodo-infograph_5k_s0 step 1200/5000 loss 3.231 | 3.90 it/s | ~16 min left
+[17:19:20] erm_resnet10_lodo-infograph_5k_s0 step 1400/5000 loss 3.035 | 3.87 it/s | ~16 min left
+[17:20:13] erm_resnet10_lodo-infograph_5k_s0 step 1600/5000 loss 2.479 | 3.86 it/s | ~15 min left
+[17:21:06] erm_resnet10_lodo-infograph_5k_s0 step 1800/5000 loss 2.890 | 3.85 it/s | ~14 min left
+[17:21:59] erm_resnet10_lodo-infograph_5k_s0 step 2000/5000 loss 2.791 | 3.84 it/s | ~13 min left
+[17:22:51] erm_resnet10_lodo-infograph_5k_s0 step 2200/5000 loss 2.573 | 3.84 it/s | ~12 min left
+[17:23:45] erm_resnet10_lodo-infograph_5k_s0 step 2400/5000 loss 2.757 | 3.83 it/s | ~11 min left
+[17:24:39] erm_resnet10_lodo-infograph_5k_s0 step 2600/5000 loss 2.459 | 3.82 it/s | ~10 min left
+[17:25:32] erm_resnet10_lodo-infograph_5k_s0 step 2800/5000 loss 2.469 | 3.81 it/s | ~10 min left
+[17:26:25] erm_resnet10_lodo-infograph_5k_s0 step 3000/5000 loss 2.049 | 3.81 it/s | ~9 min left
+[17:27:17] erm_resnet10_lodo-infograph_5k_s0 step 3200/5000 loss 2.903 | 3.81 it/s | ~8 min left
+[17:28:06] erm_resnet10_lodo-infograph_5k_s0 step 3400/5000 loss 2.980 | 3.83 it/s | ~7 min left
+[17:28:54] erm_resnet10_lodo-infograph_5k_s0 step 3600/5000 loss 2.233 | 3.85 it/s | ~6 min left
+[17:29:41] erm_resnet10_lodo-infograph_5k_s0 step 3800/5000 loss 1.840 | 3.87 it/s | ~5 min left
+[17:30:28] erm_resnet10_lodo-infograph_5k_s0 step 4000/5000 loss 2.446 | 3.88 it/s | ~4 min left
+[17:31:14] erm_resnet10_lodo-infograph_5k_s0 step 4200/5000 loss 2.048 | 3.90 it/s | ~3 min left
+[17:32:01] erm_resnet10_lodo-infograph_5k_s0 step 4400/5000 loss 2.026 | 3.92 it/s | ~3 min left
+[17:32:50] erm_resnet10_lodo-infograph_5k_s0 step 4600/5000 loss 2.682 | 3.93 it/s | ~2 min left
+[17:33:38] erm_resnet10_lodo-infograph_5k_s0 step 4800/5000 loss 2.305 | 3.94 it/s | ~1 min left
+[17:34:29] erm_resnet10_lodo-infograph_5k_s0 step 5000/5000 loss 1.961 | 3.94 it/s | ~0 min left
+[17:36:58] eval {'clipart': 53.35, 'infograph': 14.68, 'painting': 46.5, 'quickdraw': 35.9, 'real': 62.9, 'sketch': 41.8}

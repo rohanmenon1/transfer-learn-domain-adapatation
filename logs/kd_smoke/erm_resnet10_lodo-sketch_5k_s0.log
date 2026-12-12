@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:14:26 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py lodo-student --method erm --teacher none --target sketch
+[20:14:56] erm_resnet10_lodo-sketch_5k_s0 step 6/6 loss 6.159 | 2.24 it/s | ~0 min left
+[20:15:04] eval {'clipart': 2.0, 'infograph': 0.5, 'painting': 0.5, 'quickdraw': 0.5, 'real': 0.5, 'sketch': 0.0}

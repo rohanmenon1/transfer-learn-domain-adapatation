@@ -1,0 +1,23 @@
+{
+ "kind": "student",
+ "target": "sketch",
+ "seed": 0,
+ "heldout": 0.0,
+ "acc": {
+  "clipart": 1.0,
+  "infograph": 0.0,
+  "painting": 0.5,
+  "quickdraw": 0.0,
+  "real": 1.0,
+  "sketch": 0.0
+ },
+ "source_mean": 0.5,
+ "n_train": 1512,
+ "method": "kd",
+ "teacher": "resnet18",
+ "steps_total": 5000,
+ "steps": 6,
+ "train_sec": 3.2,
+ "sec": 24,
+ "complete": true
+}

@@ -113,6 +113,29 @@ def parse_args():
         default=True,
         help="Also plot summary comparison of steps/epochs to reach 95% peak accuracy (default: True)",
     )
+    parser.add_argument(
+        "--pattern",
+        type=str,
+        default=None,
+        help="Optional glob pattern inside --results-dir (e.g. 'maml_ft_*_resnet18_pretrained_pc50_s0.json')",
+    )
+    parser.add_argument(
+        "--no-csv",
+        action="store_true",
+        help="Do not read adaptation_trajectories.csv; load JSON files directly",
+    )
+    parser.add_argument(
+        "--title-prefix",
+        type=str,
+        default="",
+        help="Optional prefix for plot titles (e.g. 'MAML (Pretrained ResNet-18)')",
+    )
+    parser.add_argument(
+        "--no-plot-summary",
+        dest="plot_summary",
+        action="store_false",
+        help="Skip generating time_to_95_peak_summary.png",
+    )
     return parser.parse_args()
 
 
@@ -187,22 +210,28 @@ def load_runs(
     results_dir: Path,
     csv_path: Optional[Path] = None,
     epochs_csv: Optional[Path] = None,
+    pattern: Optional[str] = None,
+    use_csv: bool = True,
 ) -> Dict[str, List[Dict[str, Any]]]:
     """
     Loads all fine-tuning result files and groups them by target domain.
-    Prefers CSV if available, otherwise falls back to JSON files.
+    Prefers CSV if available (unless pattern is specified or use_csv=False), otherwise falls back to JSON files.
     """
-    if csv_path and csv_path.exists():
-        print(f"Loading results from CSV: {csv_path}")
-        return load_runs_from_csv(csv_path, epochs_csv)
+    if use_csv and not pattern:
+        if csv_path and csv_path.exists():
+            print(f"Loading results from CSV: {csv_path}")
+            return load_runs_from_csv(csv_path, epochs_csv)
 
-    default_csv = results_dir / "adaptation_trajectories.csv"
-    if default_csv.exists():
-        print(f"Loading results from CSV: {default_csv}")
-        return load_runs_from_csv(default_csv, epochs_csv or (results_dir / "epochs_to_95_peak.csv"))
+        default_csv = results_dir / "adaptation_trajectories.csv"
+        if default_csv.exists():
+            print(f"Loading results from CSV: {default_csv}")
+            return load_runs_from_csv(default_csv, epochs_csv or (results_dir / "epochs_to_95_peak.csv"))
 
     by_target: Dict[str, List[Dict[str, Any]]] = {d: [] for d in DOMAINS}
-    json_paths = sorted(list(results_dir.glob("ft_*.json")) + list(results_dir.glob("maml_ft_*.json")))
+    if pattern:
+        json_paths = sorted(results_dir.glob(pattern))
+    else:
+        json_paths = sorted(list(results_dir.glob("ft_*.json")) + list(results_dir.glob("maml_ft_*.json")))
 
     for json_path in json_paths:
         try:
@@ -324,6 +353,7 @@ def plot_target_adaptation(
     include_init: bool = False,
     save_svg: bool = False,
     dpi: int = 200,
+    title_prefix: str = "",
 ):
     plt.rcParams.update({
         "font.family": "DejaVu Sans",
@@ -334,8 +364,9 @@ def plot_target_adaptation(
 
     fig, axes = plt.subplots(2, 3, figsize=(17, 9.2), sharey=True)
     pct_label = f"{threshold * 100:.0f}%" if threshold == int(threshold * 100) / 100 else f"{threshold * 100:.1f}%"
+    prefix = f"{title_prefix} — " if title_prefix else ""
     fig.suptitle(
-        f"Target adaptation: dots mark first observed {x_axis[:-1] if x_axis == 'steps' else 'epoch'} ≥{pct_label} of run best",
+        f"{prefix}Target adaptation: dots mark first observed {x_axis[:-1] if x_axis == 'steps' else 'epoch'} ≥{pct_label} of run best",
         fontsize=13,
         fontweight="normal",
         y=0.985,
@@ -371,7 +402,7 @@ def plot_target_adaptation(
 
             for h in history:
                 if has_step_logging and "step" in h:
-                    x_val = float(h["step"]) if x_axis == "steps" else float(h.get("epoch", h["step"] / steps_per_ep))
+                    x_val = float(h["step"]) if x_axis == "steps" else float(h["step"]) / steps_per_ep
                 else:
                     ep = float(h.get("epoch", 0))
                     x_val = (ep * steps_per_ep) if x_axis == "steps" else ep
@@ -476,6 +507,7 @@ def plot_time_to_95_summary(
     threshold: float = 0.95,
     save_svg: bool = False,
     dpi: int = 200,
+    title_prefix: str = "",
 ):
     """
     Generates a dedicated summary visualization for the time (optimizer steps and epochs)
@@ -539,8 +571,9 @@ def plot_time_to_95_summary(
             })
 
     fig, axes = plt.subplots(1, 2, figsize=(15, 6), gridspec_kw={"width_ratios": [1.15, 1]})
+    prefix = f"{title_prefix}: " if title_prefix else ""
     fig.suptitle(
-        f"Time to Reach {pct_label} of Peak Accuracy across DomainNet Target Domains",
+        f"{prefix}Time to Reach {pct_label} of Peak Accuracy across DomainNet Target Domains",
         fontsize=13.5,
         fontweight="bold",
         y=0.98,
@@ -622,7 +655,10 @@ def plot_time_to_95_summary(
     ax1.set_ylabel(f"Optimizer Steps to reach {pct_label} Peak Accuracy", fontsize=10.5)
     ax1.set_title(f"A. Optimizer Steps to {pct_label} Peak (Mean ± Std & Individual Pairs)", fontsize=11.5, pad=10)
     ax1.grid(axis="y", linestyle="--", alpha=0.5, zorder=0)
-    ax1.set_ylim(0, 1650)
+    all_pts = [it["step"] for d in DOMAINS for it in summary_data[d] if it["step"] is not None]
+    max_bar_top = max((m + s for m, s in zip(means_steps, stds_steps)), default=1400)
+    max_pt = max(all_pts, default=1400)
+    ax1.set_ylim(0, max(1650, max(max_bar_top + 220, max_pt + 160)))
 
     # Panel 2: Epochs Distribution
     ax2 = axes[1]
@@ -653,9 +689,10 @@ def plot_time_to_95_summary(
     ax2.set_xticklabels([d.capitalize() for d in DOMAINS], fontsize=11, fontweight="medium")
     ax2.set_ylabel("Number of Source Pairs (out of 10)", fontsize=10.5)
     ax2.set_yticks(list(range(0, 11, 2)))
+    ax2.set_ylim(0, 13.8)
     ax2.set_title(f"B. Epochs Required to Reach {pct_label} Peak Accuracy", fontsize=11.5, pad=10)
     ax2.grid(axis="y", linestyle="--", alpha=0.5, zorder=0)
-    ax2.legend(title="Epochs to 95%", loc="upper right", framealpha=0.92)
+    ax2.legend(title="Epochs to 95%", loc="upper right", framealpha=0.92, ncol=2 if len(all_epochs) > 5 else 1)
 
     plt.tight_layout(rect=[0.02, 0.02, 0.98, 0.94])
 
@@ -676,7 +713,13 @@ def main():
     if not args.results_dir.exists():
         raise FileNotFoundError(f"Results dir not found: {args.results_dir}")
 
-    by_target = load_runs(args.results_dir, csv_path=args.csv, epochs_csv=args.epochs_csv)
+    by_target = load_runs(
+        args.results_dir,
+        csv_path=args.csv,
+        epochs_csv=args.epochs_csv,
+        pattern=args.pattern,
+        use_csv=not args.no_csv,
+    )
     total_runs = sum(len(v) for v in by_target.values())
     print(f"Loaded {total_runs} runs across {len(DOMAINS)} target domains.")
 
@@ -692,6 +735,7 @@ def main():
         include_init=args.include_init,
         save_svg=args.save_svg,
         dpi=args.dpi,
+        title_prefix=args.title_prefix,
     )
 
     if args.plot_summary:
@@ -701,6 +745,7 @@ def main():
             threshold=args.threshold,
             save_svg=args.save_svg,
             dpi=args.dpi,
+            title_prefix=args.title_prefix,
         )
 
 

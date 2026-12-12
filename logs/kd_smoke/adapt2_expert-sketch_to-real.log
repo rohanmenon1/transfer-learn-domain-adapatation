@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:12:42 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\logs\kd_smoke\models\expert_resnet10_sketch_s0.pt --name expert-sketch --target real --seeds 0
+[20:12:56] seed 0 step 6/6 acc 0.78
+[20:12:56] seed 0: steps to 76.3% = None | AUC 0.39

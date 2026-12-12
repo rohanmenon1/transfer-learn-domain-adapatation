@@ -1,0 +1,17 @@
+
+===== 2026-12-07 21:00:10 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain painting
+[21:00:35] expert_resnet10_painting_s0 step 20/2370 loss 5.880 | 3.02 it/s | ~13 min left
+[21:01:23] expert_resnet10_painting_s0 step 200/2370 loss 4.710 | 3.65 it/s | ~10 min left
+[21:02:15] expert_resnet10_painting_s0 step 400/2370 loss 2.974 | 3.73 it/s | ~9 min left
+[21:03:08] expert_resnet10_painting_s0 step 600/2370 loss 2.141 | 3.75 it/s | ~8 min left
+[21:04:01] expert_resnet10_painting_s0 step 800/2370 loss 1.724 | 3.76 it/s | ~7 min left
+[21:04:54] expert_resnet10_painting_s0 step 1000/2370 loss 1.676 | 3.76 it/s | ~6 min left
+[21:05:47] expert_resnet10_painting_s0 step 1200/2370 loss 1.428 | 3.76 it/s | ~5 min left
+[21:06:40] expert_resnet10_painting_s0 step 1400/2370 loss 1.743 | 3.77 it/s | ~4 min left
+[21:07:33] expert_resnet10_painting_s0 step 1600/2370 loss 1.501 | 3.77 it/s | ~3 min left
+[21:08:25] expert_resnet10_painting_s0 step 1800/2370 loss 1.334 | 3.77 it/s | ~3 min left
+[21:09:18] expert_resnet10_painting_s0 step 2000/2370 loss 1.218 | 3.77 it/s | ~2 min left
+[21:10:11] expert_resnet10_painting_s0 step 2200/2370 loss 1.400 | 3.77 it/s | ~1 min left
+[21:10:56] expert_resnet10_painting_s0 step 2370/2370 loss 1.069 | 3.77 it/s | ~0 min left
+[21:13:00] eval {'clipart': 19.15, 'infograph': 9.65, 'painting': 50.89, 'quickdraw': 0.7, 'real': 41.45, 'sketch': 15.45}

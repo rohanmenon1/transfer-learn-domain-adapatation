@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:06:08 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain infograph
+[20:06:29] expert_resnet10_infograph_s0 step 6/6 loss 5.717 | 1.62 it/s | ~0 min left
+[20:06:37] eval {'clipart': 1.0, 'infograph': 0.0, 'painting': 0.5, 'quickdraw': 0.5, 'real': 0.5, 'sketch': 0.0}

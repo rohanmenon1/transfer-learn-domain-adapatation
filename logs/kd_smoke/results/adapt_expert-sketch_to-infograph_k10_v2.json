@@ -1,0 +1,71 @@
+{
+ "kind": "adapt",
+ "init": "C:\\Users\\nolan\\School\\2026-27\\Sem 1\\CS 573\\transfer-learn-domain-adapatation\\logs\\kd_smoke\\models\\expert_resnet10_sketch_s0.pt",
+ "name": "expert-sketch",
+ "target": "infograph",
+ "k": 10,
+ "threshold": 40.95,
+ "threshold_def": "0.95 x ceiling 43.1",
+ "eval_images": 128,
+ "steps": 500,
+ "lpft": false,
+ "thresholds": [
+  0.8,
+  0.9,
+  0.95
+ ],
+ "runs": [
+  {
+   "seed": 0,
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     6,
+     0.0
+    ]
+   ],
+   "init_load": {
+    "loaded": 86,
+    "missing": [],
+    "skipped_shape": [],
+    "unexpected": []
+   },
+   "n_shots": 65,
+   "sec": 2,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 0.0,
+   "start": 0.0,
+   "end": 0.0
+  }
+ ],
+ "complete": true,
+ "mean_curve": [
+  [
+   0,
+   0.0
+  ],
+  [
+   6,
+   0.0
+  ]
+ ],
+ "auc_mean": 0.0,
+ "auc_sd": 0.0,
+ "start_mean": 0.0,
+ "steps_to_thr_median": null,
+ "n_reached": 0,
+ "steps_to_median": {
+  "0.8": null,
+  "0.9": null,
+  "0.95": null
+ }
+}

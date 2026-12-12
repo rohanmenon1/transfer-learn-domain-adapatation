@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:18:36 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py src-student --domain sketch --T 2.0 --wkd 0.5
+[20:18:57] kdsweep-resnet18_resnet10_src-sketch_T2_w0.5_s0 step 6/6 loss 2.910 | 2.04 it/s | ~0 min left
+[20:19:05] eval {'clipart': 1.0, 'infograph': 0.0, 'painting': 2.0, 'quickdraw': 0.0, 'real': 0.0, 'sketch': 0.5}

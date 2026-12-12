@@ -1,0 +1,21 @@
+{
+ "kind": "expert",
+ "domain": "clipart",
+ "seed": 0,
+ "in_domain": 2.0,
+ "acc": {
+  "clipart": 2.0,
+  "infograph": 0.0,
+  "painting": 0.0,
+  "quickdraw": 0.5,
+  "real": 0.5,
+  "sketch": 0.0
+ },
+ "ceiling": 77.2,
+ "cross_mean": 0.2,
+ "n_train": 301,
+ "steps": 6,
+ "train_sec": 2.7,
+ "sec": 24,
+ "complete": true
+}

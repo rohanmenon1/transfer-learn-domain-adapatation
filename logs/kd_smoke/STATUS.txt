@@ -1,0 +1,130 @@
+12-07 20:05 runner started (pid 391592, SMOKE)
+12-07 20:05 start expert_resnet10_clipart_s0 | 2/71 done | all remaining ~16h30m (finish ~Tue 12:35)
+12-07 20:06   done expert_resnet10_clipart_s0 in 0h00m | in-domain 2.0% (ceiling 77.2)
+12-07 20:06 start expert_resnet10_infograph_s0 | 3/71 done | all remaining ~0h19m (finish ~Mon 20:25)
+12-07 20:06   done expert_resnet10_infograph_s0 in 0h00m | in-domain 0.0% (ceiling 43.1)
+12-07 20:06 start expert_resnet10_painting_s0 | 4/71 done | all remaining ~0h18m (finish ~Mon 20:25)
+12-07 20:07   done expert_resnet10_painting_s0 in 0h00m | in-domain 0.0% (ceiling 71.7)
+12-07 20:07 start expert_resnet10_quickdraw_s0 | 5/71 done | all remaining ~0h18m (finish ~Mon 20:25)
+12-07 20:07   done expert_resnet10_quickdraw_s0 in 0h00m | in-domain 0.0% (ceiling 63.3)
+12-07 20:07 start expert_resnet10_real_s0 | 6/71 done | all remaining ~0h17m (finish ~Mon 20:25)
+12-07 20:08   done expert_resnet10_real_s0 in 0h00m | in-domain 0.5% (ceiling 80.3)
+12-07 20:08 start teacher-resnet18_resnet10_src-sketch_s0 | 7/71 done | all remaining ~0h16m (finish ~Mon 20:25)
+12-07 20:08   done teacher-resnet18_resnet10_src-sketch_s0 in 0h00m | in-domain 0.0%, mean on other 5 0.6%
+12-07 20:08 start kd-kd-resnet18_resnet10_src-sketch_s0 | 8/71 done | all remaining ~0h15m (finish ~Mon 20:24)
+12-07 20:09   done kd-kd-resnet18_resnet10_src-sketch_s0 in 0h00m | in-domain 0.5%, mean on other 5 0.3%
+12-07 20:09 start adapt2_expert-sketch_to-clipart | 9/71 done | all remaining ~0h16m (finish ~Mon 20:25)
+12-07 20:09   done adapt2_expert-sketch_to-clipart in 0h00m | start 0.0%, AUC 0.0
+12-07 20:09 start adapt2s12_expert-sketch_to-clipart | 10/71 done | all remaining ~0h16m (finish ~Mon 20:25)
+12-07 20:09   done adapt2s12_expert-sketch_to-clipart in 0h00m | 
+12-07 20:09 start adapt2_kd-resnet18-src-sketch_to-clipart | 11/71 done | all remaining ~0h15m (finish ~Mon 20:25)
+12-07 20:09   done adapt2_kd-resnet18-src-sketch_to-clipart in 0h00m | start 0.0%, AUC 0.39
+12-07 20:09 start adapt2s12_kd-resnet18-src-sketch_to-clipart | 12/71 done | all remaining ~0h15m (finish ~Mon 20:25)
+12-07 20:10   done adapt2s12_kd-resnet18-src-sketch_to-clipart in 0h00m | 
+12-07 20:10 start adapt2_expert-sketch_to-infograph | 13/71 done | all remaining ~0h15m (finish ~Mon 20:25)
+12-07 20:10   done adapt2_expert-sketch_to-infograph in 0h00m | start 0.0%, AUC 0.0
+12-07 20:10 start adapt2s12_expert-sketch_to-infograph | 14/71 done | all remaining ~0h15m (finish ~Mon 20:25)
+12-07 20:10   done adapt2s12_expert-sketch_to-infograph in 0h00m | 
+12-07 20:10 start adapt2_kd-resnet18-src-sketch_to-infograph | 15/71 done | all remaining ~0h15m (finish ~Mon 20:26)
+12-07 20:10   done adapt2_kd-resnet18-src-sketch_to-infograph in 0h00m | start 0.78%, AUC 1.56
+12-07 20:10 start adapt2s12_kd-resnet18-src-sketch_to-infograph | 16/71 done | all remaining ~0h15m (finish ~Mon 20:26)
+12-07 20:11   done adapt2s12_kd-resnet18-src-sketch_to-infograph in 0h00m | 
+12-07 20:11 start adapt2_expert-sketch_to-painting | 17/71 done | all remaining ~0h15m (finish ~Mon 20:26)
+12-07 20:11   done adapt2_expert-sketch_to-painting in 0h00m | start 0.0%, AUC 1.56
+12-07 20:11 start adapt2s12_expert-sketch_to-painting | 18/71 done | all remaining ~0h15m (finish ~Mon 20:26)
+12-07 20:11   done adapt2s12_expert-sketch_to-painting in 0h00m | 
+12-07 20:11 start adapt2_kd-resnet18-src-sketch_to-painting | 19/71 done | all remaining ~0h15m (finish ~Mon 20:26)
+12-07 20:11   done adapt2_kd-resnet18-src-sketch_to-painting in 0h00m | start 2.34%, AUC 4.69
+12-07 20:11 start adapt2s12_kd-resnet18-src-sketch_to-painting | 20/71 done | all remaining ~0h15m (finish ~Mon 20:27)
+12-07 20:12   done adapt2s12_kd-resnet18-src-sketch_to-painting in 0h00m | 
+12-07 20:12 start adapt2_expert-sketch_to-quickdraw | 21/71 done | all remaining ~0h15m (finish ~Mon 20:27)
+12-07 20:12   done adapt2_expert-sketch_to-quickdraw in 0h00m | start 0.0%, AUC 0.0
+12-07 20:12 start adapt2s12_expert-sketch_to-quickdraw | 22/71 done | all remaining ~0h14m (finish ~Mon 20:27)
+12-07 20:12   done adapt2s12_expert-sketch_to-quickdraw in 0h00m | 
+12-07 20:12 start adapt2_kd-resnet18-src-sketch_to-quickdraw | 23/71 done | all remaining ~0h14m (finish ~Mon 20:26)
+12-07 20:12   done adapt2_kd-resnet18-src-sketch_to-quickdraw in 0h00m | start 0.0%, AUC 0.0
+12-07 20:12 start adapt2s12_kd-resnet18-src-sketch_to-quickdraw | 24/71 done | all remaining ~0h14m (finish ~Mon 20:26)
+12-07 20:12   done adapt2s12_kd-resnet18-src-sketch_to-quickdraw in 0h00m | 
+12-07 20:12 start adapt2_expert-sketch_to-real | 25/71 done | all remaining ~0h13m (finish ~Mon 20:26)
+12-07 20:12   done adapt2_expert-sketch_to-real in 0h00m | start 0.0%, AUC 0.39
+12-07 20:12 start adapt2s12_expert-sketch_to-real | 26/71 done | all remaining ~0h14m (finish ~Mon 20:27)
+12-07 20:13   done adapt2s12_expert-sketch_to-real in 0h00m | 
+12-07 20:13 start adapt2_kd-resnet18-src-sketch_to-real | 27/71 done | all remaining ~0h13m (finish ~Mon 20:27)
+12-07 20:13   done adapt2_kd-resnet18-src-sketch_to-real in 0h00m | start 0.0%, AUC 1.96
+12-07 20:13 start adapt2s12_kd-resnet18-src-sketch_to-real | 28/71 done | all remaining ~0h14m (finish ~Mon 20:27)
+12-07 20:13   done adapt2s12_kd-resnet18-src-sketch_to-real in 0h00m | 
+12-07 20:13 start adapt2_resnet10-lpft_to-sketch | 29/71 done | all remaining ~0h13m (finish ~Mon 20:27)
+12-07 20:14   done adapt2_resnet10-lpft_to-sketch in 0h00m | start 12.5%, AUC 13.67
+12-07 20:14 start adapt2s12_resnet10-lpft_to-sketch | 30/71 done | all remaining ~0h13m (finish ~Mon 20:28)
+12-07 20:14   done adapt2s12_resnet10-lpft_to-sketch in 0h00m | 
+12-07 20:14 start erm_resnet10_lodo-sketch_5k_s0 | 31/71 done | all remaining ~0h13m (finish ~Mon 20:28)
+12-07 20:15   done erm_resnet10_lodo-sketch_5k_s0 in 0h00m | held-out 0.0%
+12-07 20:15 start adapt2_erm-5k_to-sketch | 32/71 done | all remaining ~0h12m (finish ~Mon 20:27)
+12-07 20:15   done adapt2_erm-5k_to-sketch in 0h00m | start 0.0%, AUC 0.0
+12-07 20:15 start adapt2s12_erm-5k_to-sketch | 33/71 done | all remaining ~0h12m (finish ~Mon 20:27)
+12-07 20:15   done adapt2s12_erm-5k_to-sketch in 0h00m | 
+12-07 20:15 start kd-kd-experts_resnet10_lodo-sketch_5k_s0 | 34/71 done | all remaining ~0h11m (finish ~Mon 20:27)
+12-07 20:16   done kd-kd-experts_resnet10_lodo-sketch_5k_s0 in 0h00m | held-out 0.5%
+12-07 20:16 start adapt2_kd-experts-5k_to-sketch | 35/71 done | all remaining ~0h10m (finish ~Mon 20:27)
+12-07 20:16   done adapt2_kd-experts-5k_to-sketch in 0h00m | start 0.0%, AUC 0.0
+12-07 20:16 start adapt2s12_kd-experts-5k_to-sketch | 36/71 done | all remaining ~0h10m (finish ~Mon 20:27)
+12-07 20:16   done adapt2s12_kd-experts-5k_to-sketch in 0h00m | 
+12-07 20:16 start teacher-resnet18_resnet10_lodo-sketch_5k_s0 | 37/71 done | all remaining ~0h10m (finish ~Mon 20:27)
+12-07 20:17   done teacher-resnet18_resnet10_lodo-sketch_5k_s0 in 0h00m | teacher held-out 0.0%
+12-07 20:17 start kd-kd-resnet18_resnet10_lodo-sketch_5k_s0 | 38/71 done | all remaining ~0h08m (finish ~Mon 20:25)
+12-07 20:18   done kd-kd-resnet18_resnet10_lodo-sketch_5k_s0 in 0h00m | held-out 0.0%
+12-07 20:18 start adapt2_kd-resnet18-5k_to-sketch | 39/71 done | all remaining ~0h07m (finish ~Mon 20:25)
+12-07 20:18   done adapt2_kd-resnet18-5k_to-sketch in 0h00m | start 0.0%, AUC 0.0
+12-07 20:18 start adapt2s12_kd-resnet18-5k_to-sketch | 40/71 done | all remaining ~0h07m (finish ~Mon 20:25)
+12-07 20:18   done adapt2s12_kd-resnet18-5k_to-sketch in 0h00m | 
+12-07 20:18 start kdsweep-resnet18_resnet10_src-sketch_T2_w0.5_s0 | 41/71 done | all remaining ~0h07m (finish ~Mon 20:25)
+12-07 20:19   done kdsweep-resnet18_resnet10_src-sketch_T2_w0.5_s0 in 0h00m | in-domain 0.5%, mean on other 5 0.6%
+12-07 20:19 start adapt2_kdsweep-T2w0.5-src-sketch_to-clipart | 42/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:19   done adapt2_kdsweep-T2w0.5-src-sketch_to-clipart in 0h00m | start 0.0%, AUC 0.0
+12-07 20:19 start adapt2_kdsweep-T2w0.5-src-sketch_to-infograph | 43/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:19   done adapt2_kdsweep-T2w0.5-src-sketch_to-infograph in 0h00m | start 0.0%, AUC 0.78
+12-07 20:19 start adapt2_kdsweep-T2w0.5-src-sketch_to-painting | 44/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:19   done adapt2_kdsweep-T2w0.5-src-sketch_to-painting in 0h00m | start 0.0%, AUC 1.56
+12-07 20:19 start adapt2_kdsweep-T2w0.5-src-sketch_to-quickdraw | 45/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:19   done adapt2_kdsweep-T2w0.5-src-sketch_to-quickdraw in 0h00m | start 0.0%, AUC 0.0
+12-07 20:19 start adapt2_kdsweep-T2w0.5-src-sketch_to-real | 46/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:20   done adapt2_kdsweep-T2w0.5-src-sketch_to-real in 0h00m | start 0.0%, AUC 1.96
+12-07 20:20 start kdsweep-resnet18_resnet10_src-sketch_T4_w0.5_s0 | 47/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:20   done kdsweep-resnet18_resnet10_src-sketch_T4_w0.5_s0 in 0h00m | in-domain 0.5%, mean on other 5 0.2%
+12-07 20:20 start adapt2_kdsweep-T4w0.5-src-sketch_to-clipart | 48/71 done | all remaining ~0h06m (finish ~Mon 20:26)
+12-07 20:20   done adapt2_kdsweep-T4w0.5-src-sketch_to-clipart in 0h00m | start 0.0%, AUC 1.17
+12-07 20:20 start adapt2_kdsweep-T4w0.5-src-sketch_to-infograph | 49/71 done | all remaining ~0h06m (finish ~Mon 20:27)
+12-07 20:21   done adapt2_kdsweep-T4w0.5-src-sketch_to-infograph in 0h00m | start 1.56%, AUC 2.34
+12-07 20:21 start adapt2_kdsweep-T4w0.5-src-sketch_to-painting | 50/71 done | all remaining ~0h06m (finish ~Mon 20:27)
+12-07 20:21   done adapt2_kdsweep-T4w0.5-src-sketch_to-painting in 0h00m | start 1.56%, AUC 2.74
+12-07 20:21 start adapt2_kdsweep-T4w0.5-src-sketch_to-quickdraw | 51/71 done | all remaining ~0h05m (finish ~Mon 20:27)
+12-07 20:21   done adapt2_kdsweep-T4w0.5-src-sketch_to-quickdraw in 0h00m | start 0.0%, AUC 2.73
+12-07 20:21 start adapt2_kdsweep-T4w0.5-src-sketch_to-real | 52/71 done | all remaining ~0h05m (finish ~Mon 20:27)
+12-07 20:21   done adapt2_kdsweep-T4w0.5-src-sketch_to-real in 0h00m | start 0.0%, AUC 1.17
+12-07 20:21 start kdsweep-resnet18_resnet10_src-sketch_T2_w0.9_s0 | 53/71 done | all remaining ~0h05m (finish ~Mon 20:27)
+12-07 20:22   done kdsweep-resnet18_resnet10_src-sketch_T2_w0.9_s0 in 0h00m | in-domain 0.0%, mean on other 5 0.5%
+12-07 20:22 start adapt2_kdsweep-T2w0.9-src-sketch_to-clipart | 54/71 done | all remaining ~0h05m (finish ~Mon 20:27)
+12-07 20:22   done adapt2_kdsweep-T2w0.9-src-sketch_to-clipart in 0h00m | start 0.0%, AUC 1.17
+12-07 20:22 start adapt2_kdsweep-T2w0.9-src-sketch_to-infograph | 55/71 done | all remaining ~0h05m (finish ~Mon 20:27)
+12-07 20:22   done adapt2_kdsweep-T2w0.9-src-sketch_to-infograph in 0h00m | start 0.78%, AUC 1.95
+12-07 20:22 start adapt2_kdsweep-T2w0.9-src-sketch_to-painting | 56/71 done | all remaining ~0h05m (finish ~Mon 20:27)
+12-07 20:23   done adapt2_kdsweep-T2w0.9-src-sketch_to-painting in 0h00m | start 1.56%, AUC 1.56
+12-07 20:23 start adapt2_kdsweep-T2w0.9-src-sketch_to-quickdraw | 57/71 done | all remaining ~0h05m (finish ~Mon 20:28)
+12-07 20:23   done adapt2_kdsweep-T2w0.9-src-sketch_to-quickdraw in 0h00m | start 0.0%, AUC 0.0
+12-07 20:23 start adapt2_kdsweep-T2w0.9-src-sketch_to-real | 58/71 done | all remaining ~0h04m (finish ~Mon 20:28)
+12-07 20:23   done adapt2_kdsweep-T2w0.9-src-sketch_to-real in 0h00m | start 1.56%, AUC 3.9
+12-07 20:23 start kdsweep-resnet18_resnet10_src-sketch_T4_w0.9_s0 | 59/71 done | all remaining ~0h04m (finish ~Mon 20:28)
+12-07 20:24   done kdsweep-resnet18_resnet10_src-sketch_T4_w0.9_s0 in 0h00m | in-domain 0.5%, mean on other 5 0.1%
+12-07 20:24 start adapt2_kdsweep-T4w0.9-src-sketch_to-clipart | 60/71 done | all remaining ~0h04m (finish ~Mon 20:28)
+12-07 20:24   done adapt2_kdsweep-T4w0.9-src-sketch_to-clipart in 0h00m | start 0.0%, AUC 0.0
+12-07 20:24 start adapt2_kdsweep-T4w0.9-src-sketch_to-infograph | 61/71 done | all remaining ~0h04m (finish ~Mon 20:28)
+12-07 20:24   done adapt2_kdsweep-T4w0.9-src-sketch_to-infograph in 0h00m | start 0.0%, AUC 0.39
+12-07 20:24 start adapt2_kdsweep-T4w0.9-src-sketch_to-painting | 62/71 done | all remaining ~0h04m (finish ~Mon 20:28)
+12-07 20:24   done adapt2_kdsweep-T4w0.9-src-sketch_to-painting in 0h00m | start 0.0%, AUC 0.0
+12-07 20:24 start adapt2_kdsweep-T4w0.9-src-sketch_to-quickdraw | 63/71 done | all remaining ~0h04m (finish ~Mon 20:28)
+12-07 20:24   done adapt2_kdsweep-T4w0.9-src-sketch_to-quickdraw in 0h00m | start 3.91%, AUC 2.35
+12-07 20:24 start adapt2_kdsweep-T4w0.9-src-sketch_to-real | 64/71 done | all remaining ~0h03m (finish ~Mon 20:28)
+12-07 20:25   done adapt2_kdsweep-T4w0.9-src-sketch_to-real in 0h00m | start 0.0%, AUC 0.0
+12-07 20:25 start erm_resnet10_all6_10ep_s0 | 65/71 done | all remaining ~0h03m (finish ~Mon 20:28)
+12-07 20:25   done erm_resnet10_all6_10ep_s0 in 0h00m | 
+12-07 20:25 ALL DONE: 66 done, 0 failed/skipped: none

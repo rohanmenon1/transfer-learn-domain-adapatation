@@ -1,0 +1,30 @@
+
+===== 2026-12-08 16:10:14 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py lodo-teacher --target painting --accum 1
+[16:10:36] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 20/5000 loss 5.852 | 3.21 it/s | ~26 min left
+[16:11:22] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 200/5000 loss 5.800 | 3.78 it/s | ~21 min left
+[16:12:13] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 400/5000 loss 5.688 | 3.86 it/s | ~20 min left
+[16:13:05] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 600/5000 loss 5.371 | 3.87 it/s | ~19 min left
+[16:13:56] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 800/5000 loss 5.011 | 3.88 it/s | ~18 min left
+[16:14:48] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 1000/5000 loss 4.132 | 3.87 it/s | ~17 min left
+[16:15:40] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 1200/5000 loss 3.677 | 3.86 it/s | ~16 min left
+[16:16:31] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 1400/5000 loss 3.822 | 3.87 it/s | ~15 min left
+[16:17:22] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 1600/5000 loss 3.146 | 3.88 it/s | ~15 min left
+[16:18:12] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 1800/5000 loss 3.328 | 3.89 it/s | ~14 min left
+[16:19:04] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 2000/5000 loss 3.498 | 3.89 it/s | ~13 min left
+[16:19:54] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 2200/5000 loss 3.521 | 3.89 it/s | ~12 min left
+[16:20:45] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 2400/5000 loss 3.492 | 3.90 it/s | ~11 min left
+[16:21:36] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 2600/5000 loss 3.242 | 3.90 it/s | ~10 min left
+[16:22:29] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 2800/5000 loss 3.158 | 3.89 it/s | ~9 min left
+[16:23:23] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 3000/5000 loss 2.556 | 3.88 it/s | ~9 min left
+[16:24:17] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 3200/5000 loss 2.833 | 3.87 it/s | ~8 min left
+[16:25:11] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 3400/5000 loss 2.758 | 3.86 it/s | ~7 min left
+[16:26:05] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 3600/5000 loss 2.804 | 3.85 it/s | ~6 min left
+[16:26:59] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 3800/5000 loss 2.877 | 3.84 it/s | ~5 min left
+[16:27:53] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 4000/5000 loss 2.421 | 3.84 it/s | ~4 min left
+[16:28:45] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 4200/5000 loss 2.365 | 3.83 it/s | ~3 min left
+[16:29:37] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 4400/5000 loss 2.986 | 3.83 it/s | ~3 min left
+[16:30:31] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 4600/5000 loss 2.658 | 3.83 it/s | ~2 min left
+[16:31:21] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 4800/5000 loss 3.029 | 3.84 it/s | ~1 min left
+[16:32:15] teacher-resnet18_resnet10_lodo-painting_5k_s0 step 5000/5000 loss 2.844 | 3.83 it/s | ~0 min left
+[16:34:29] eval {'clipart': 52.35, 'infograph': 23.85, 'painting': 40.2, 'quickdraw': 28.85, 'real': 63.25, 'sketch': 41.8}

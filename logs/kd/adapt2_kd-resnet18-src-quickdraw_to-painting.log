@@ -1,0 +1,22 @@
+
+===== 2026-12-08 05:28:19 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\kd-kd-resnet18_resnet10_src-quickdraw_s0.pt --name kd-resnet18-src-quickdraw --target painting --seeds 0
+[05:28:53] seed 0 step 10/500 acc 3.14
+[05:28:57] seed 0 step 20/500 acc 5.11
+[05:29:00] seed 0 step 30/500 acc 5.84
+[05:29:03] seed 0 step 40/500 acc 6.66
+[05:29:07] seed 0 step 50/500 acc 7.29
+[05:29:10] seed 0 step 60/500 acc 8.63
+[05:29:14] seed 0 step 70/500 acc 10.28
+[05:29:17] seed 0 step 80/500 acc 12.58
+[05:29:20] seed 0 step 90/500 acc 13.71
+[05:29:24] seed 0 step 100/500 acc 14.58
+[05:29:38] seed 0 step 150/500 acc 20.53
+[05:29:52] seed 0 step 200/500 acc 24.12
+[05:30:06] seed 0 step 250/500 acc 27.03
+[05:30:20] seed 0 step 300/500 acc 27.89
+[05:30:33] seed 0 step 350/500 acc 28.42
+[05:30:47] seed 0 step 400/500 acc 29.02
+[05:31:01] seed 0 step 450/500 acc 28.97
+[05:31:15] seed 0 step 500/500 acc 29.07
+[05:31:15] seed 0: steps to 68.1% = None | AUC 22.4

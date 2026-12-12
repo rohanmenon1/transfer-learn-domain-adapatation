@@ -1,0 +1,21 @@
+{
+ "kind": "expert",
+ "domain": "real",
+ "seed": 0,
+ "in_domain": 0.5,
+ "acc": {
+  "clipart": 0.5,
+  "infograph": 0.0,
+  "painting": 0.5,
+  "quickdraw": 0.0,
+  "real": 0.5,
+  "sketch": 0.0
+ },
+ "ceiling": 80.3,
+ "cross_mean": 0.2,
+ "n_train": 302,
+ "steps": 6,
+ "train_sec": 2.7,
+ "sec": 23,
+ "complete": true
+}

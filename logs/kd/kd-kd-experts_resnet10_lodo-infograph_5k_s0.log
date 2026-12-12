@@ -1,0 +1,30 @@
+
+===== 2026-12-08 17:48:44 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py lodo-student --method kd --teacher experts --target infograph
+[17:49:19] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 20/5000 loss 4.182 | 3.06 it/s | ~27 min left
+[17:50:05] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 200/5000 loss 3.869 | 3.75 it/s | ~21 min left
+[17:50:57] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 400/5000 loss 3.318 | 3.80 it/s | ~20 min left
+[17:51:49] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 600/5000 loss 2.704 | 3.82 it/s | ~19 min left
+[17:52:41] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 800/5000 loss 2.356 | 3.83 it/s | ~18 min left
+[17:53:32] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 1000/5000 loss 2.128 | 3.84 it/s | ~17 min left
+[17:54:24] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 1200/5000 loss 1.968 | 3.85 it/s | ~16 min left
+[17:55:15] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 1400/5000 loss 1.953 | 3.86 it/s | ~16 min left
+[17:56:07] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 1600/5000 loss 1.692 | 3.86 it/s | ~15 min left
+[17:56:58] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 1800/5000 loss 1.844 | 3.86 it/s | ~14 min left
+[17:57:50] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 2000/5000 loss 1.856 | 3.86 it/s | ~13 min left
+[17:58:41] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 2200/5000 loss 1.840 | 3.87 it/s | ~12 min left
+[17:59:32] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 2400/5000 loss 1.804 | 3.87 it/s | ~11 min left
+[18:00:24] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 2600/5000 loss 1.737 | 3.87 it/s | ~10 min left
+[18:01:16] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 2800/5000 loss 1.749 | 3.87 it/s | ~9 min left
+[18:02:07] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 3000/5000 loss 1.546 | 3.87 it/s | ~9 min left
+[18:02:59] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 3200/5000 loss 1.894 | 3.87 it/s | ~8 min left
+[18:03:50] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 3400/5000 loss 1.897 | 3.87 it/s | ~7 min left
+[18:04:41] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 3600/5000 loss 1.626 | 3.88 it/s | ~6 min left
+[18:05:33] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 3800/5000 loss 1.464 | 3.88 it/s | ~5 min left
+[18:06:24] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 4000/5000 loss 1.715 | 3.88 it/s | ~4 min left
+[18:07:15] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 4200/5000 loss 1.518 | 3.88 it/s | ~3 min left
+[18:08:06] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 4400/5000 loss 1.563 | 3.88 it/s | ~3 min left
+[18:08:58] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 4600/5000 loss 1.811 | 3.88 it/s | ~2 min left
+[18:09:49] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 4800/5000 loss 1.693 | 3.88 it/s | ~1 min left
+[18:10:40] kd-kd-experts_resnet10_lodo-infograph_5k_s0 step 5000/5000 loss 1.450 | 3.88 it/s | ~0 min left
+[18:13:01] eval {'clipart': 48.75, 'infograph': 12.28, 'painting': 41.65, 'quickdraw': 23.3, 'real': 58.6, 'sketch': 38.15}

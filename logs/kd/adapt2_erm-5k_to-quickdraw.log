@@ -1,0 +1,22 @@
+
+===== 2026-12-08 13:26:16 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\erm_resnet10_lodo-quickdraw_5k_s0.pt --name erm-5k --target quickdraw --seeds 0
+[13:26:37] seed 0 step 10/500 acc 5.71
+[13:26:39] seed 0 step 20/500 acc 5.94
+[13:26:41] seed 0 step 30/500 acc 6.58
+[13:26:43] seed 0 step 40/500 acc 7.93
+[13:26:45] seed 0 step 50/500 acc 9.84
+[13:26:47] seed 0 step 60/500 acc 10.75
+[13:26:49] seed 0 step 70/500 acc 12.41
+[13:26:52] seed 0 step 80/500 acc 13.35
+[13:26:54] seed 0 step 90/500 acc 14.52
+[13:26:56] seed 0 step 100/500 acc 15.86
+[13:27:05] seed 0 step 150/500 acc 18.87
+[13:27:13] seed 0 step 200/500 acc 22.30
+[13:27:21] seed 0 step 250/500 acc 24.39
+[13:27:28] seed 0 step 300/500 acc 25.23
+[13:27:36] seed 0 step 350/500 acc 26.67
+[13:27:44] seed 0 step 400/500 acc 27.49
+[13:27:52] seed 0 step 450/500 acc 27.71
+[13:28:00] seed 0 step 500/500 acc 27.33
+[13:28:00] seed 0: steps to 60.1% = None | AUC 21.37

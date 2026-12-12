@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:06:40 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain painting
+[20:07:00] expert_resnet10_painting_s0 step 6/6 loss 5.748 | 2.24 it/s | ~0 min left
+[20:07:09] eval {'clipart': 1.0, 'infograph': 0.0, 'painting': 0.0, 'quickdraw': 1.0, 'real': 0.0, 'sketch': 0.5}

@@ -1,0 +1,19 @@
+
+===== 2026-12-07 21:22:14 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain real
+[21:22:37] expert_resnet10_real_s0 step 20/2680 loss 5.920 | 3.25 it/s | ~14 min left
+[21:23:22] expert_resnet10_real_s0 step 200/2680 loss 3.899 | 3.91 it/s | ~11 min left
+[21:24:12] expert_resnet10_real_s0 step 400/2680 loss 1.645 | 3.95 it/s | ~10 min left
+[21:25:02] expert_resnet10_real_s0 step 600/2680 loss 1.318 | 3.97 it/s | ~9 min left
+[21:25:52] expert_resnet10_real_s0 step 800/2680 loss 1.215 | 3.98 it/s | ~8 min left
+[21:26:42] expert_resnet10_real_s0 step 1000/2680 loss 1.264 | 3.99 it/s | ~7 min left
+[21:27:31] expert_resnet10_real_s0 step 1200/2680 loss 0.923 | 4.00 it/s | ~6 min left
+[21:28:21] expert_resnet10_real_s0 step 1400/2680 loss 0.723 | 4.00 it/s | ~5 min left
+[21:29:11] expert_resnet10_real_s0 step 1600/2680 loss 0.622 | 4.00 it/s | ~5 min left
+[21:30:01] expert_resnet10_real_s0 step 1800/2680 loss 0.337 | 4.00 it/s | ~4 min left
+[21:30:51] expert_resnet10_real_s0 step 2000/2680 loss 0.626 | 4.00 it/s | ~3 min left
+[21:31:40] expert_resnet10_real_s0 step 2200/2680 loss 0.564 | 4.00 it/s | ~2 min left
+[21:32:29] expert_resnet10_real_s0 step 2400/2680 loss 0.501 | 4.01 it/s | ~1 min left
+[21:33:18] expert_resnet10_real_s0 step 2600/2680 loss 0.546 | 4.02 it/s | ~0 min left
+[21:33:38] expert_resnet10_real_s0 step 2680/2680 loss 0.769 | 4.02 it/s | ~0 min left
+[21:37:21] eval {'clipart': 24.0, 'infograph': 10.85, 'painting': 30.2, 'quickdraw': 1.8, 'real': 66.84, 'sketch': 15.3}

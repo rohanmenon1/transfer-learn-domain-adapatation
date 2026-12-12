@@ -1,0 +1,19 @@
+
+===== 2026-12-07 23:35:41 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py src-teacher --domain real --accum 1
+[23:36:05] teacher-resnet18_resnet10_src-real_s0 step 20/2680 loss 5.846 | 3.23 it/s | ~14 min left
+[23:36:50] teacher-resnet18_resnet10_src-real_s0 step 200/2680 loss 4.855 | 3.88 it/s | ~11 min left
+[23:37:40] teacher-resnet18_resnet10_src-real_s0 step 400/2680 loss 2.386 | 3.93 it/s | ~10 min left
+[23:38:31] teacher-resnet18_resnet10_src-real_s0 step 600/2680 loss 1.746 | 3.94 it/s | ~9 min left
+[23:39:21] teacher-resnet18_resnet10_src-real_s0 step 800/2680 loss 1.569 | 3.95 it/s | ~8 min left
+[23:40:12] teacher-resnet18_resnet10_src-real_s0 step 1000/2680 loss 1.714 | 3.95 it/s | ~7 min left
+[23:41:02] teacher-resnet18_resnet10_src-real_s0 step 1200/2680 loss 1.290 | 3.96 it/s | ~6 min left
+[23:41:52] teacher-resnet18_resnet10_src-real_s0 step 1400/2680 loss 1.059 | 3.96 it/s | ~5 min left
+[23:42:42] teacher-resnet18_resnet10_src-real_s0 step 1600/2680 loss 0.997 | 3.96 it/s | ~5 min left
+[23:43:33] teacher-resnet18_resnet10_src-real_s0 step 1800/2680 loss 0.606 | 3.96 it/s | ~4 min left
+[23:44:23] teacher-resnet18_resnet10_src-real_s0 step 2000/2680 loss 0.972 | 3.97 it/s | ~3 min left
+[23:45:13] teacher-resnet18_resnet10_src-real_s0 step 2200/2680 loss 1.037 | 3.97 it/s | ~2 min left
+[23:46:03] teacher-resnet18_resnet10_src-real_s0 step 2400/2680 loss 0.949 | 3.97 it/s | ~1 min left
+[23:46:53] teacher-resnet18_resnet10_src-real_s0 step 2600/2680 loss 0.667 | 3.97 it/s | ~0 min left
+[23:47:13] teacher-resnet18_resnet10_src-real_s0 step 2680/2680 loss 1.239 | 3.97 it/s | ~0 min left
+[23:51:04] eval {'clipart': 27.65, 'infograph': 12.0, 'painting': 34.8, 'quickdraw': 1.4, 'real': 68.94, 'sketch': 19.2}

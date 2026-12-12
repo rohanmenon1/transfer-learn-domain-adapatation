@@ -1,0 +1,22 @@
+
+===== 2026-12-08 17:37:10 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\erm_resnet10_lodo-infograph_5k_s0.pt --name erm-5k --target infograph --seeds 0
+[17:38:04] seed 0 step 10/500 acc 16.30
+[17:38:09] seed 0 step 20/500 acc 15.26
+[17:38:13] seed 0 step 30/500 acc 15.03
+[17:38:17] seed 0 step 40/500 acc 16.35
+[17:38:22] seed 0 step 50/500 acc 16.65
+[17:38:26] seed 0 step 60/500 acc 16.71
+[17:38:31] seed 0 step 70/500 acc 17.40
+[17:38:35] seed 0 step 80/500 acc 18.48
+[17:38:39] seed 0 step 90/500 acc 18.74
+[17:38:43] seed 0 step 100/500 acc 19.32
+[17:39:01] seed 0 step 150/500 acc 21.03
+[17:39:19] seed 0 step 200/500 acc 21.44
+[17:39:37] seed 0 step 250/500 acc 22.26
+[17:39:56] seed 0 step 300/500 acc 22.43
+[17:40:14] seed 0 step 350/500 acc 22.84
+[17:40:32] seed 0 step 400/500 acc 22.71
+[17:40:50] seed 0 step 450/500 acc 22.76
+[17:41:08] seed 0 step 500/500 acc 22.87
+[17:41:08] seed 0: steps to 40.9% = None | AUC 21.03

@@ -1,0 +1,28 @@
+
+===== 2026-12-08 18:24:37 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py lodo-teacher --target infograph --accum 1
+[18:24:59] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 20/5000 loss 5.854 | 3.25 it/s | ~26 min left
+[18:25:43] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 200/5000 loss 5.819 | 4.00 it/s | ~20 min left
+[18:26:32] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 400/5000 loss 5.654 | 4.03 it/s | ~19 min left
+[18:27:20] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 600/5000 loss 5.338 | 4.06 it/s | ~18 min left
+[18:28:09] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 800/5000 loss 4.715 | 4.07 it/s | ~17 min left
+[18:28:58] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 1000/5000 loss 4.210 | 4.07 it/s | ~16 min left
+[18:29:47] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 1200/5000 loss 3.637 | 4.08 it/s | ~16 min left
+[18:30:36] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 1400/5000 loss 3.464 | 4.08 it/s | ~15 min left
+[18:31:24] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 1600/5000 loss 2.724 | 4.08 it/s | ~14 min left
+[18:32:13] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 1800/5000 loss 3.080 | 4.09 it/s | ~13 min left
+[18:33:02] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 2000/5000 loss 2.958 | 4.08 it/s | ~12 min left
+[18:33:51] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 2200/5000 loss 2.996 | 4.08 it/s | ~11 min left
+[18:34:40] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 2400/5000 loss 2.986 | 4.08 it/s | ~11 min left
+[18:35:29] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 2600/5000 loss 2.977 | 4.08 it/s | ~10 min left
+[18:36:18] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 2800/5000 loss 2.741 | 4.08 it/s | ~9 min left
+[18:37:07] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 3000/5000 loss 2.567 | 4.09 it/s | ~8 min left
+[18:37:55] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 3200/5000 loss 3.053 | 4.09 it/s | ~7 min left
+[18:38:44] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 3400/5000 loss 3.156 | 4.09 it/s | ~7 min left
+[18:39:32] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 3600/5000 loss 2.448 | 4.09 it/s | ~6 min left
+[18:40:19] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 3800/5000 loss 2.013 | 4.10 it/s | ~5 min left
+[18:41:05] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 4000/5000 loss 2.523 | 4.11 it/s | ~4 min left
+[18:41:50] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 4200/5000 loss 2.268 | 4.13 it/s | ~3 min left
+[18:42:38] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 4400/5000 loss 2.414 | 4.13 it/s | ~2 min left
+[18:43:27] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 4600/5000 loss 2.869 | 4.13 it/s | ~2 min left
+[18:44:15] teacher-resnet18_resnet10_lodo-infograph_5k_s0 step 4800/5000 loss 2.663 | 4.13 it/s | ~1 min left

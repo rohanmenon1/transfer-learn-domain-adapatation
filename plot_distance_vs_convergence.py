@@ -89,12 +89,19 @@ def plot_single_method(
     print(f"Saved standalone plot to: {out_path}")
 
 
-def plot_side_by_side(df: pd.DataFrame, out_path: Path, dpi: int = 250):
+def plot_side_by_side(
+    df: pd.DataFrame,
+    out_path: Path,
+    dpi: int = 250,
+    ft_label: str = "Fine-Tuning",
+    maml_label: str = "MAML",
+    title_suffix: str = "",
+):
     fig, axes = plt.subplots(1, 2, figsize=(15, 6.5))
 
     configs = [
-        ("fine-tuning", "Fine-Tuning", "#0072B2", "o", axes[0]),
-        ("maml", "MAML", "#CC79A7", "s", axes[1]),
+        ("fine-tuning", ft_label, "#0072B2", "o", axes[0]),
+        ("maml", maml_label, "#CC79A7", "s", axes[1]),
     ]
 
     all_x = df["joint_otdd"].values
@@ -151,7 +158,8 @@ def plot_side_by_side(df: pd.DataFrame, out_path: Path, dpi: int = 250):
         ax.grid(True, linestyle="--", alpha=0.45, zorder=1)
         ax.legend(frameon=True, facecolor="white", edgecolor="#cccccc", fontsize=10.5, loc="upper left")
 
-    plt.suptitle("Time to Converge vs. Domain Distance", fontsize=15, fontweight="bold", y=0.98)
+    suffix = f" ({title_suffix})" if title_suffix else ""
+    plt.suptitle(f"Time to Converge vs. Domain Distance{suffix}", fontsize=15, fontweight="bold", y=0.98)
     plt.tight_layout(rect=[0, 0, 1, 0.95])
     fig.savefig(str(out_path.resolve()), dpi=dpi)
     plt.close(fig)
@@ -162,6 +170,9 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--input-csv", type=Path, default=Path("results/distances_with_adaptation_metrics.csv"))
     p.add_argument("--out-dir", type=Path, default=Path("results/early_stop"))
+    p.add_argument("--ft-label", type=str, default="Fine-Tuning")
+    p.add_argument("--maml-label", type=str, default="MAML")
+    p.add_argument("--title-suffix", type=str, default="")
     p.add_argument("--dpi", type=int, default=250)
     args = p.parse_args()
 
@@ -174,15 +185,15 @@ def main():
 
     # 1. Standalone Fine-Tuning
     ft_path = args.out_dir / "ft_convergence_vs_distance.png"
-    plot_single_method(df, "fine-tuning", "Fine-Tuning", "#0072B2", "o", ft_path, args.dpi)
+    plot_single_method(df, "fine-tuning", args.ft_label, "#0072B2", "o", ft_path, args.dpi)
 
     # 2. Standalone MAML
     maml_path = args.out_dir / "maml_convergence_vs_distance.png"
-    plot_single_method(df, "maml", "MAML", "#CC79A7", "s", maml_path, args.dpi)
+    plot_single_method(df, "maml", args.maml_label, "#CC79A7", "s", maml_path, args.dpi)
 
     # 3. Side-by-side 1x2 comparative figure
     sbs_path = args.out_dir / "ft_and_maml_convergence_vs_distance.png"
-    plot_side_by_side(df, sbs_path, args.dpi)
+    plot_side_by_side(df, sbs_path, args.dpi, ft_label=args.ft_label, maml_label=args.maml_label, title_suffix=args.title_suffix)
 
 
 if __name__ == "__main__":

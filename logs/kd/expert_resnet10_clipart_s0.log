@@ -1,0 +1,18 @@
+
+===== 2026-12-07 20:32:10 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py expert --domain clipart
+[20:32:33] expert_resnet10_clipart_s0 step 20/2480 loss 5.931 | 3.33 it/s | ~12 min left
+[20:33:16] expert_resnet10_clipart_s0 step 200/2480 loss 4.689 | 4.03 it/s | ~9 min left
+[20:34:05] expert_resnet10_clipart_s0 step 400/2480 loss 3.047 | 4.07 it/s | ~9 min left
+[20:34:53] expert_resnet10_clipart_s0 step 600/2480 loss 1.850 | 4.10 it/s | ~8 min left
+[20:35:41] expert_resnet10_clipart_s0 step 800/2480 loss 1.944 | 4.11 it/s | ~7 min left
+[20:36:29] expert_resnet10_clipart_s0 step 1000/2480 loss 1.724 | 4.12 it/s | ~6 min left
+[20:37:18] expert_resnet10_clipart_s0 step 1200/2480 loss 1.591 | 4.12 it/s | ~5 min left
+[20:38:06] expert_resnet10_clipart_s0 step 1400/2480 loss 1.457 | 4.12 it/s | ~4 min left
+[20:38:54] expert_resnet10_clipart_s0 step 1600/2480 loss 0.751 | 4.12 it/s | ~4 min left
+[20:39:43] expert_resnet10_clipart_s0 step 1800/2480 loss 1.108 | 4.13 it/s | ~3 min left
+[20:40:31] expert_resnet10_clipart_s0 step 2000/2480 loss 0.868 | 4.13 it/s | ~2 min left
+[20:41:19] expert_resnet10_clipart_s0 step 2200/2480 loss 1.014 | 4.13 it/s | ~1 min left
+[20:42:07] expert_resnet10_clipart_s0 step 2400/2480 loss 0.785 | 4.14 it/s | ~0 min left
+[20:42:26] expert_resnet10_clipart_s0 step 2480/2480 loss 0.936 | 4.14 it/s | ~0 min left
+[20:43:59] eval {'clipart': 55.0, 'infograph': 9.95, 'painting': 17.45, 'quickdraw': 3.7, 'real': 31.75, 'sketch': 19.45}

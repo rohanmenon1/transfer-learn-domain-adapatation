@@ -1,0 +1,30 @@
+
+===== 2026-12-08 15:34:53 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py lodo-student --method kd --teacher experts --target painting
+[15:35:34] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 20/5000 loss 4.007 | 2.77 it/s | ~30 min left
+[15:36:24] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 200/5000 loss 3.746 | 3.46 it/s | ~23 min left
+[15:37:20] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 400/5000 loss 3.385 | 3.52 it/s | ~22 min left
+[15:38:16] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 600/5000 loss 2.683 | 3.54 it/s | ~21 min left
+[15:39:12] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 800/5000 loss 2.560 | 3.55 it/s | ~20 min left
+[15:40:07] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 1000/5000 loss 2.106 | 3.57 it/s | ~19 min left
+[15:41:04] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 1200/5000 loss 2.114 | 3.56 it/s | ~18 min left
+[15:42:00] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 1400/5000 loss 2.030 | 3.56 it/s | ~17 min left
+[15:42:56] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 1600/5000 loss 1.889 | 3.56 it/s | ~16 min left
+[15:43:52] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 1800/5000 loss 1.997 | 3.56 it/s | ~15 min left
+[15:44:47] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 2000/5000 loss 2.091 | 3.57 it/s | ~14 min left
+[15:45:43] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 2200/5000 loss 2.185 | 3.57 it/s | ~13 min left
+[15:46:40] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 2400/5000 loss 2.045 | 3.57 it/s | ~12 min left
+[15:47:35] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 2600/5000 loss 1.901 | 3.57 it/s | ~11 min left
+[15:48:31] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 2800/5000 loss 2.028 | 3.57 it/s | ~10 min left
+[15:49:26] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 3000/5000 loss 1.656 | 3.57 it/s | ~9 min left
+[15:50:21] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 3200/5000 loss 1.871 | 3.58 it/s | ~8 min left
+[15:51:17] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 3400/5000 loss 1.656 | 3.58 it/s | ~7 min left
+[15:52:13] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 3600/5000 loss 1.860 | 3.58 it/s | ~7 min left
+[15:53:08] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 3800/5000 loss 1.873 | 3.58 it/s | ~6 min left
+[15:54:04] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 4000/5000 loss 1.554 | 3.58 it/s | ~5 min left
+[15:54:59] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 4200/5000 loss 1.601 | 3.58 it/s | ~4 min left
+[15:55:55] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 4400/5000 loss 1.802 | 3.58 it/s | ~3 min left
+[15:56:50] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 4600/5000 loss 1.730 | 3.58 it/s | ~2 min left
+[15:57:45] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 4800/5000 loss 1.783 | 3.59 it/s | ~1 min left
+[15:58:40] kd-kd-experts_resnet10_lodo-painting_5k_s0 step 5000/5000 loss 1.879 | 3.59 it/s | ~0 min left
+[16:00:51] eval {'clipart': 48.4, 'infograph': 18.95, 'painting': 30.73, 'quickdraw': 25.9, 'real': 59.05, 'sketch': 37.25}

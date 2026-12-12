@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:13:55 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init resnet10 --name resnet10-lpft --target sketch --lpft --seeds 0
+[20:14:06] seed 0 step 6/6 acc 14.84
+[20:14:06] seed 0: steps to 64.1% = None | AUC 13.67

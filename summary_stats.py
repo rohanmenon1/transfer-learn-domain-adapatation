@@ -51,21 +51,55 @@ def parse_args():
         default=Path("results/maml_vs_ft_summary.json"),
         help="Path to export comparative summary statistics as JSON",
     )
+    parser.add_argument(
+        "--ft-pattern",
+        type=str,
+        default="ft_*.json",
+        help="Glob pattern for Fine-Tuning JSON files (default: ft_*.json)",
+    )
+    parser.add_argument(
+        "--maml-pattern",
+        type=str,
+        default="maml_ft_*.json",
+        help="Glob pattern for MAML JSON files (default: maml_ft_*.json)",
+    )
+    parser.add_argument(
+        "--ft-name",
+        type=str,
+        default="Fine-Tuning (FT)",
+        help="Display name for Fine-Tuning",
+    )
+    parser.add_argument(
+        "--maml-name",
+        type=str,
+        default="MAML",
+        help="Display name for MAML",
+    )
+    parser.add_argument(
+        "--ignore-compiled",
+        action="store_true",
+        help="Ignore epochs_to_95_peak.json and scan matching JSON files directly",
+    )
     return parser.parse_args()
 
 
-def load_runs_from_dir(dir_path: Path, prefix_filter: Optional[str] = None) -> List[Dict[str, Any]]:
+def load_runs_from_dir(
+    dir_path: Path,
+    prefix_filter: Optional[str] = None,
+    glob_pattern: str = "*.json",
+    ignore_compiled: bool = False,
+) -> List[Dict[str, Any]]:
     """
     Loads adaptation run data from a directory, checking:
-    1. epochs_to_95_peak.json (if present)
-    2. individual JSON files (*.json)
+    1. epochs_to_95_peak.json (if present and ignore_compiled is False)
+    2. individual JSON files matching glob_pattern
     """
     if not dir_path.exists():
         return []
 
     # Check for compiled summary JSON first
     compiled_json = dir_path / "epochs_to_95_peak.json"
-    if compiled_json.exists():
+    if not ignore_compiled and compiled_json.exists():
         try:
             data = json.loads(compiled_json.read_text(encoding="utf-8"))
             if isinstance(data, list) and len(data) > 0 and "target" in data[0]:
@@ -75,8 +109,7 @@ def load_runs_from_dir(dir_path: Path, prefix_filter: Optional[str] = None) -> L
 
     # Fallback to scanning individual per-pair JSONs
     runs = []
-    pattern = "*.json"
-    for json_file in sorted(dir_path.glob(pattern)):
+    for json_file in sorted(dir_path.glob(glob_pattern)):
         if json_file.name in ("epochs_to_95_peak.json", "all_pairs_results.json", "all_pairs_checkpoint.json"):
             continue
         if prefix_filter and not json_file.name.startswith(prefix_filter):
@@ -117,16 +150,29 @@ def load_runs_from_dir(dir_path: Path, prefix_filter: Optional[str] = None) -> L
         thresh_95 = 0.95 * peak_acc
         steps_to_95 = d.get("converged_at_step")
         epochs_to_95 = None
+        steps_per_ep = d.get("steps_per_epoch", 250)
 
-        if steps_to_95 is None and history:
+        if history:
             for h in history:
                 acc = h.get("test_accuracy", 0.0)
                 if acc > 1.0:
                     acc /= 100.0
                 if acc >= thresh_95:
-                    steps_to_95 = h.get("step")
+                    if steps_to_95 is None:
+                        steps_to_95 = h.get("step")
                     epochs_to_95 = h.get("epoch")
                     break
+        elif d.get("curve"):
+            for s, acc in d["curve"]:
+                if acc > 1.0:
+                    acc /= 100.0
+                if acc >= thresh_95:
+                    if steps_to_95 is None:
+                        steps_to_95 = s
+                    break
+
+        if epochs_to_95 is None and steps_to_95 is not None and steps_per_ep:
+            epochs_to_95 = steps_to_95 / steps_per_ep
 
         runs.append({
             "source_1": s1,
@@ -346,8 +392,8 @@ def export_comparison_csv(
 def main():
     args = parse_args()
 
-    ft_runs = load_runs_from_dir(args.ft_dir, prefix_filter="ft_")
-    maml_runs = load_runs_from_dir(args.maml_dir, prefix_filter="maml_ft_")
+    ft_runs = load_runs_from_dir(args.ft_dir, glob_pattern=args.ft_pattern, ignore_compiled=args.ignore_compiled)
+    maml_runs = load_runs_from_dir(args.maml_dir, glob_pattern=args.maml_pattern, ignore_compiled=args.ignore_compiled)
 
     print(f"Loaded {len(ft_runs)} Fine-Tuning runs from: {args.ft_dir}")
     print(f"Loaded {len(maml_runs)} MAML runs from: {args.maml_dir}")
@@ -362,8 +408,8 @@ def main():
     ft_summary = summarize_dataset(ft_runs)
     maml_summary = summarize_dataset(maml_runs)
 
-    print_single_summary("Fine-Tuning (FT) on DINOv3", ft_summary)
-    print_single_summary("MAML on DINOv3", maml_summary)
+    print_single_summary(args.ft_name, ft_summary)
+    print_single_summary(args.maml_name, maml_summary)
     print_comparison_table(ft_summary, maml_summary)
 
     if args.save_csv:

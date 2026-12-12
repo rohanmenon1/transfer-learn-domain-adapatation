@@ -1,0 +1,25 @@
+{
+ "kind": "all6-erm",
+ "seed": 0,
+ "acc_full_test": {
+  "clipart": 0.0,
+  "infograph": 0.5,
+  "painting": 0.5,
+  "quickdraw": 1.0,
+  "real": 0.0,
+  "sketch": 0.0
+ },
+ "acc_adapt_subset_20pc": {
+  "clipart": 0.78,
+  "infograph": 0.0,
+  "painting": 0.78,
+  "quickdraw": 0.78,
+  "real": 0.78,
+  "sketch": 0.0
+ },
+ "n_train": 1816,
+ "steps": 6,
+ "train_sec": 2.4,
+ "sec": 33,
+ "complete": true
+}

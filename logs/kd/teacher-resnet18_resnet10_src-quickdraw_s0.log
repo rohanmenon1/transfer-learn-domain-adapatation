@@ -1,0 +1,19 @@
+
+===== 2026-12-07 23:17:11 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py src-teacher --domain quickdraw --accum 1
+[23:17:33] teacher-resnet18_resnet10_src-quickdraw_s0 step 20/2690 loss 5.875 | 4.60 it/s | ~10 min left
+[23:17:59] teacher-resnet18_resnet10_src-quickdraw_s0 step 200/2690 loss 5.689 | 6.58 it/s | ~6 min left
+[23:18:29] teacher-resnet18_resnet10_src-quickdraw_s0 step 400/2690 loss 4.785 | 6.72 it/s | ~6 min left
+[23:18:58] teacher-resnet18_resnet10_src-quickdraw_s0 step 600/2690 loss 4.176 | 6.77 it/s | ~5 min left
+[23:19:27] teacher-resnet18_resnet10_src-quickdraw_s0 step 800/2690 loss 3.690 | 6.78 it/s | ~5 min left
+[23:19:56] teacher-resnet18_resnet10_src-quickdraw_s0 step 1000/2690 loss 3.473 | 6.80 it/s | ~4 min left
+[23:20:25] teacher-resnet18_resnet10_src-quickdraw_s0 step 1200/2690 loss 3.045 | 6.81 it/s | ~4 min left
+[23:20:54] teacher-resnet18_resnet10_src-quickdraw_s0 step 1400/2690 loss 3.204 | 6.82 it/s | ~3 min left
+[23:21:23] teacher-resnet18_resnet10_src-quickdraw_s0 step 1600/2690 loss 2.747 | 6.83 it/s | ~3 min left
+[23:21:52] teacher-resnet18_resnet10_src-quickdraw_s0 step 1800/2690 loss 2.942 | 6.84 it/s | ~2 min left
+[23:22:21] teacher-resnet18_resnet10_src-quickdraw_s0 step 2000/2690 loss 2.638 | 6.85 it/s | ~2 min left
+[23:22:50] teacher-resnet18_resnet10_src-quickdraw_s0 step 2200/2690 loss 2.557 | 6.86 it/s | ~1 min left
+[23:23:19] teacher-resnet18_resnet10_src-quickdraw_s0 step 2400/2690 loss 3.026 | 6.86 it/s | ~1 min left
+[23:23:48] teacher-resnet18_resnet10_src-quickdraw_s0 step 2600/2690 loss 2.293 | 6.86 it/s | ~0 min left
+[23:24:01] teacher-resnet18_resnet10_src-quickdraw_s0 step 2690/2690 loss 2.588 | 6.87 it/s | ~0 min left
+[23:26:14] eval {'clipart': 1.7, 'infograph': 0.3, 'painting': 0.25, 'quickdraw': 42.59, 'real': 0.35, 'sketch': 1.7}

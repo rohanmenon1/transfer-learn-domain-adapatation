@@ -1,0 +1,102 @@
+{
+ "kind": "adapt",
+ "init": "C:\\Users\\nolan\\School\\2026-27\\Sem 1\\CS 573\\transfer-learn-domain-adapatation\\logs\\kd_smoke\\models\\kd-kd-resnet18_resnet10_src-sketch_s0.pt",
+ "name": "kd-resnet18-src-sketch",
+ "target": "infograph",
+ "k": 10,
+ "threshold": 40.95,
+ "threshold_def": "0.95 x ceiling 43.1",
+ "eval_images": 128,
+ "steps": 500,
+ "lpft": false,
+ "thresholds": [
+  0.8,
+  0.9,
+  0.95
+ ],
+ "runs": [
+  {
+   "seed": 1,
+   "curve": [
+    [
+     0,
+     0.78
+    ],
+    [
+     6,
+     3.12
+    ]
+   ],
+   "init_load": {
+    "loaded": 86,
+    "missing": [],
+    "skipped_shape": [],
+    "unexpected": []
+   },
+   "n_shots": 65,
+   "sec": 2,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 1.95,
+   "start": 0.78,
+   "end": 3.12
+  },
+  {
+   "seed": 2,
+   "curve": [
+    [
+     0,
+     0.78
+    ],
+    [
+     6,
+     0.78
+    ]
+   ],
+   "init_load": {
+    "loaded": 86,
+    "missing": [],
+    "skipped_shape": [],
+    "unexpected": []
+   },
+   "n_shots": 65,
+   "sec": 2,
+   "steps_to_thr": null,
+   "censored": true,
+   "steps_to": {
+    "0.8": null,
+    "0.9": null,
+    "0.95": null
+   },
+   "auc": 0.78,
+   "start": 0.78,
+   "end": 0.78
+  }
+ ],
+ "complete": true,
+ "mean_curve": [
+  [
+   0,
+   0.78
+  ],
+  [
+   6,
+   1.95
+  ]
+ ],
+ "auc_mean": 1.36,
+ "auc_sd": 0.83,
+ "start_mean": 0.78,
+ "steps_to_thr_median": null,
+ "n_reached": 0,
+ "steps_to_median": {
+  "0.8": null,
+  "0.9": null,
+  "0.95": null
+ }
+}

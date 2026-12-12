@@ -1,0 +1,5 @@
+
+===== 2026-12-07 20:25:08 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_train.py all6-erm
+[20:25:28] erm_resnet10_all6_10ep_s0 step 6/6 loss 5.956 | 2.49 it/s | ~0 min left
+[20:25:45] full test {'clipart': 0.0, 'infograph': 0.5, 'painting': 0.5, 'quickdraw': 1.0, 'real': 0.0, 'sketch': 0.0} | adaptation test subset {'clipart': 0.78, 'infograph': 0.0, 'painting': 0.78, 'quickdraw': 0.78, 'real': 0.78, 'sketch': 0.0}

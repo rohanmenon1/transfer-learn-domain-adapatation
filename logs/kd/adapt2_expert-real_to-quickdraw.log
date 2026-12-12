@@ -1,0 +1,22 @@
+
+===== 2026-12-08 07:08:15 attempt 1
+C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\.venv\Scripts\python.exe kd_adapt.py --init C:\Users\nolan\School\2026-27\Sem 1\CS 573\transfer-learn-domain-adapatation\models\expert_resnet10_real_s0.pt --name expert-real --target quickdraw --seeds 0
+[07:08:33] seed 0 step 10/500 acc 2.14
+[07:08:35] seed 0 step 20/500 acc 2.68
+[07:08:37] seed 0 step 30/500 acc 3.01
+[07:08:39] seed 0 step 40/500 acc 3.71
+[07:08:41] seed 0 step 50/500 acc 5.71
+[07:08:43] seed 0 step 60/500 acc 6.26
+[07:08:45] seed 0 step 70/500 acc 7.01
+[07:08:48] seed 0 step 80/500 acc 8.32
+[07:08:50] seed 0 step 90/500 acc 9.48
+[07:08:52] seed 0 step 100/500 acc 9.75
+[07:08:59] seed 0 step 150/500 acc 13.35
+[07:09:07] seed 0 step 200/500 acc 16.36
+[07:09:14] seed 0 step 250/500 acc 19.13
+[07:09:22] seed 0 step 300/500 acc 20.77
+[07:09:29] seed 0 step 350/500 acc 21.97
+[07:09:37] seed 0 step 400/500 acc 22.43
+[07:09:44] seed 0 step 450/500 acc 22.86
+[07:09:52] seed 0 step 500/500 acc 22.65
+[07:09:52] seed 0: steps to 60.1% = None | AUC 16.39
